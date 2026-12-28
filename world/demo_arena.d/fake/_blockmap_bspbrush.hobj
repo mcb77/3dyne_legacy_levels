@@ -1,0 +1,4603 @@
+obj "bspbrushes" "bspbrushes"
+{
+	obj "bspbrush" "#60243"
+	{
+		obj "surface" "#60249"
+		{
+			"ref" "plane" "#50465"
+		}
+		obj "surface" "#60248"
+		{
+			"ref" "plane" "#50547"
+		}
+		obj "surface" "#60247"
+		{
+			"ref" "plane" "#50585"
+		}
+		obj "surface" "#60246"
+		{
+			"ref" "plane" "#50535"
+		}
+		obj "surface" "#60245"
+		{
+			"ref" "plane" "#50576"
+		}
+		obj "surface" "#60244"
+		{
+			"ref" "plane" "#50567"
+		}
+		"vec3d" "max" "160.000000 -64.000000 160.000000"
+		"vec3d" "min" "-160.000000 -80.000000 -160.000000"
+	}
+	obj "bspbrush" "#60235"
+	{
+		obj "surface" "#60241"
+		{
+			"ref" "plane" "#50126"
+		}
+		obj "surface" "#60240"
+		{
+			"ref" "plane" "#50465"
+		}
+		obj "surface" "#60239"
+		{
+			"ref" "plane" "#50547"
+		}
+		obj "surface" "#60238"
+		{
+			"ref" "plane" "#50536"
+		}
+		obj "surface" "#60237"
+		{
+			"ref" "plane" "#50576"
+		}
+		obj "surface" "#60236"
+		{
+			"ref" "plane" "#50150"
+		}
+		"vec3d" "max" "-128.000000 -32.000000 160.000000"
+		"vec3d" "min" "-160.000000 -64.000000 -160.000000"
+	}
+	obj "bspbrush" "#60228"
+	{
+		obj "surface" "#60234"
+		{
+			"ref" "plane" "#50301"
+		}
+		obj "surface" "#60233"
+		{
+			"ref" "plane" "#50638"
+		}
+		obj "surface" "#60232"
+		{
+			"ref" "plane" "#50127"
+		}
+		obj "surface" "#60231"
+		{
+			"ref" "plane" "#50028"
+		}
+		obj "surface" "#60230"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#60229"
+		{
+			"ref" "plane" "#50150"
+		}
+		"vec3d" "max" "-128.000000 0.000000 166.131378"
+		"vec3d" "min" "-416.000000 -32.000000 -416.000000"
+	}
+	obj "bspbrush" "#60220"
+	{
+		obj "surface" "#60226"
+		{
+			"ref" "plane" "#50126"
+		}
+		obj "surface" "#60225"
+		{
+			"ref" "plane" "#50465"
+		}
+		obj "surface" "#60224"
+		{
+			"ref" "plane" "#50527"
+		}
+		obj "surface" "#60223"
+		{
+			"ref" "plane" "#50536"
+		}
+		obj "surface" "#60222"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#60221"
+		{
+			"ref" "plane" "#50142"
+		}
+		"vec3d" "max" "128.000000 -32.000000 -128.000000"
+		"vec3d" "min" "-128.000000 -64.000000 -160.000000"
+	}
+	obj "bspbrush" "#60213"
+	{
+		obj "surface" "#60219"
+		{
+			"ref" "plane" "#50638"
+		}
+		obj "surface" "#60218"
+		{
+			"ref" "plane" "#50527"
+		}
+		obj "surface" "#60217"
+		{
+			"ref" "plane" "#50127"
+		}
+		obj "surface" "#60216"
+		{
+			"ref" "plane" "#50028"
+		}
+		obj "surface" "#60215"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#60214"
+		{
+			"ref" "plane" "#50142"
+		}
+		"vec3d" "max" "128.000000 0.000000 -128.000000"
+		"vec3d" "min" "-128.000000 -32.000000 -416.000000"
+	}
+	obj "bspbrush" "#60205"
+	{
+		obj "surface" "#60211"
+		{
+			"ref" "plane" "#50127"
+		}
+		obj "surface" "#60210"
+		{
+			"ref" "plane" "#50528"
+		}
+		obj "surface" "#60209"
+		{
+			"ref" "plane" "#50532"
+		}
+		obj "surface" "#60208"
+		{
+			"ref" "plane" "#50539"
+		}
+		obj "surface" "#60207"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#60206"
+		{
+			"ref" "plane" "#50142"
+		}
+		"vec3d" "max" "128.000000 -16.000000 128.000000"
+		"vec3d" "min" "-128.000000 -32.000000 -128.000000"
+	}
+	obj "bspbrush" "#60194"
+	{
+		obj "surface" "#60200"
+		{
+			"ref" "plane" "#50515"
+		}
+		obj "surface" "#60199"
+		{
+			"ref" "plane" "#50517"
+		}
+		obj "surface" "#60198"
+		{
+			"ref" "plane" "#50521"
+		}
+		obj "surface" "#60197"
+		{
+			"ref" "plane" "#50028"
+		}
+		obj "surface" "#60196"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#60195"
+		{
+			"ref" "plane" "#50142"
+		}
+		"vec3d" "max" "128.000000 0.000000 32.000000"
+		"vec3d" "min" "-128.000000 -12.000000 -32.000000"
+	}
+	obj "bspbrush" "#60182"
+	{
+		obj "surface" "#60188"
+		{
+			"ref" "plane" "#50126"
+		}
+		obj "surface" "#60187"
+		{
+			"ref" "plane" "#50533"
+		}
+		obj "surface" "#60186"
+		{
+			"ref" "plane" "#50547"
+		}
+		obj "surface" "#60185"
+		{
+			"ref" "plane" "#50536"
+		}
+		obj "surface" "#60184"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#60183"
+		{
+			"ref" "plane" "#50142"
+		}
+		"vec3d" "max" "128.000000 -32.000000 160.000000"
+		"vec3d" "min" "-128.000000 -64.000000 128.000000"
+	}
+	obj "bspbrush" "#60175"
+	{
+		obj "surface" "#60181"
+		{
+			"ref" "plane" "#50301"
+		}
+		obj "surface" "#60180"
+		{
+			"ref" "plane" "#50533"
+		}
+		obj "surface" "#60179"
+		{
+			"ref" "plane" "#50127"
+		}
+		obj "surface" "#60178"
+		{
+			"ref" "plane" "#50028"
+		}
+		obj "surface" "#60177"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#60176"
+		{
+			"ref" "plane" "#50142"
+		}
+		"vec3d" "max" "128.000000 0.000000 166.131378"
+		"vec3d" "min" "-128.000000 -32.000000 128.000000"
+	}
+	obj "bspbrush" "#60164"
+	{
+		obj "surface" "#60170"
+		{
+			"ref" "plane" "#50126"
+		}
+		obj "surface" "#60169"
+		{
+			"ref" "plane" "#50465"
+		}
+		obj "surface" "#60168"
+		{
+			"ref" "plane" "#50547"
+		}
+		obj "surface" "#60167"
+		{
+			"ref" "plane" "#50536"
+		}
+		obj "surface" "#60166"
+		{
+			"ref" "plane" "#50143"
+		}
+		obj "surface" "#60165"
+		{
+			"ref" "plane" "#50567"
+		}
+		"vec3d" "max" "160.000000 -32.000000 160.000000"
+		"vec3d" "min" "128.000000 -64.000000 -160.000000"
+	}
+	obj "bspbrush" "#60157"
+	{
+		obj "surface" "#60163"
+		{
+			"ref" "plane" "#50301"
+		}
+		obj "surface" "#60162"
+		{
+			"ref" "plane" "#50638"
+		}
+		obj "surface" "#60161"
+		{
+			"ref" "plane" "#50127"
+		}
+		obj "surface" "#60160"
+		{
+			"ref" "plane" "#50028"
+		}
+		obj "surface" "#60159"
+		{
+			"ref" "plane" "#50143"
+		}
+		obj "surface" "#60158"
+		{
+			"ref" "plane" "#50600"
+		}
+		"vec3d" "max" "416.000000 0.000000 166.131378"
+		"vec3d" "min" "128.000000 -32.000000 -416.000000"
+	}
+	obj "bspbrush" "#60147"
+	{
+		obj "surface" "#60153"
+		{
+			"ref" "plane" "#50369"
+		}
+		obj "surface" "#60152"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#60151"
+		{
+			"ref" "plane" "#50638"
+		}
+		obj "surface" "#60150"
+		{
+			"ref" "plane" "#50505"
+		}
+		obj "surface" "#60149"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#60148"
+		{
+			"ref" "plane" "#50609"
+		}
+		"vec3d" "max" "-228.000000 256.000000 -384.000000"
+		"vec3d" "min" "-416.000000 -0.000000 -416.000000"
+	}
+	obj "bspbrush" "#60139"
+	{
+		obj "surface" "#60145"
+		{
+			"ref" "plane" "#50434"
+		}
+		obj "surface" "#60144"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#60143"
+		{
+			"ref" "plane" "#50506"
+		}
+		obj "surface" "#60142"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#60141"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#60140"
+		{
+			"ref" "plane" "#50238"
+		}
+		"vec3d" "max" "-384.000000 256.000000 -224.000000"
+		"vec3d" "min" "-416.000000 0.000000 -384.000000"
+	}
+	obj "bspbrush" "#60131"
+	{
+		obj "surface" "#60137"
+		{
+			"ref" "plane" "#50369"
+		}
+		obj "surface" "#60136"
+		{
+			"ref" "plane" "#50506"
+		}
+		obj "surface" "#60135"
+		{
+			"ref" "plane" "#50434"
+		}
+		obj "surface" "#60134"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#60133"
+		{
+			"ref" "plane" "#50446"
+		}
+		obj "surface" "#60132"
+		{
+			"ref" "plane" "#50239"
+		}
+		"vec3d" "max" "-228.000000 96.000000 -224.000000"
+		"vec3d" "min" "-384.000000 -0.000000 -384.000000"
+	}
+	obj "bspbrush" "#60119"
+	{
+		obj "surface" "#60125"
+		{
+			"ref" "plane" "#50435"
+		}
+		obj "surface" "#60124"
+		{
+			"ref" "plane" "#50453"
+		}
+		obj "surface" "#60123"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#60122"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#60121"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#60120"
+		{
+			"ref" "plane" "#50238"
+		}
+		"vec3d" "max" "-384.000000 256.000000 -181.333328"
+		"vec3d" "min" "-416.000000 0.000000 -224.000000"
+	}
+	obj "bspbrush" "#60111"
+	{
+		obj "surface" "#60117"
+		{
+			"ref" "plane" "#50435"
+		}
+		obj "surface" "#60116"
+		{
+			"ref" "plane" "#50442"
+		}
+		obj "surface" "#60115"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#60114"
+		{
+			"ref" "plane" "#50446"
+		}
+		obj "surface" "#60113"
+		{
+			"ref" "plane" "#50239"
+		}
+		obj "surface" "#60112"
+		{
+			"ref" "plane" "#50065"
+		}
+		"vec3d" "max" "-256.000000 96.000000 -202.666672"
+		"vec3d" "min" "-384.000000 0.000000 -224.000000"
+	}
+	obj "bspbrush" "#60099"
+	{
+		obj "surface" "#60105"
+		{
+			"ref" "plane" "#50443"
+		}
+		obj "surface" "#60104"
+		{
+			"ref" "plane" "#50453"
+		}
+		obj "surface" "#60103"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#60102"
+		{
+			"ref" "plane" "#50457"
+		}
+		obj "surface" "#60101"
+		{
+			"ref" "plane" "#50239"
+		}
+		obj "surface" "#60100"
+		{
+			"ref" "plane" "#50065"
+		}
+		"vec3d" "max" "-256.000000 80.000000 -181.333328"
+		"vec3d" "min" "-384.000000 0.000000 -202.666672"
+	}
+	obj "bspbrush" "#60084"
+	{
+		obj "surface" "#60090"
+		{
+			"ref" "plane" "#50475"
+		}
+		obj "surface" "#60089"
+		{
+			"ref" "plane" "#50454"
+		}
+		obj "surface" "#60088"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#60087"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#60086"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#60085"
+		{
+			"ref" "plane" "#50238"
+		}
+		"vec3d" "max" "-384.000000 256.000000 -138.666672"
+		"vec3d" "min" "-416.000000 0.000000 -181.333328"
+	}
+	obj "bspbrush" "#60076"
+	{
+		obj "surface" "#60082"
+		{
+			"ref" "plane" "#50454"
+		}
+		obj "surface" "#60081"
+		{
+			"ref" "plane" "#50464"
+		}
+		obj "surface" "#60080"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#60079"
+		{
+			"ref" "plane" "#50468"
+		}
+		obj "surface" "#60078"
+		{
+			"ref" "plane" "#50239"
+		}
+		obj "surface" "#60077"
+		{
+			"ref" "plane" "#50065"
+		}
+		"vec3d" "max" "-256.000000 64.000000 -160.000000"
+		"vec3d" "min" "-384.000000 0.000000 -181.333328"
+	}
+	obj "bspbrush" "#60064"
+	{
+		obj "surface" "#60070"
+		{
+			"ref" "plane" "#50465"
+		}
+		obj "surface" "#60069"
+		{
+			"ref" "plane" "#50475"
+		}
+		obj "surface" "#60068"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#60067"
+		{
+			"ref" "plane" "#50479"
+		}
+		obj "surface" "#60066"
+		{
+			"ref" "plane" "#50239"
+		}
+		obj "surface" "#60065"
+		{
+			"ref" "plane" "#50065"
+		}
+		"vec3d" "max" "-256.000000 48.000000 -138.666672"
+		"vec3d" "min" "-384.000000 0.000000 -160.000000"
+	}
+	obj "bspbrush" "#60050"
+	{
+		obj "surface" "#60056"
+		{
+			"ref" "plane" "#50476"
+		}
+		obj "surface" "#60055"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#60054"
+		{
+			"ref" "plane" "#50301"
+		}
+		obj "surface" "#60053"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#60052"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#60051"
+		{
+			"ref" "plane" "#50238"
+		}
+		"vec3d" "max" "-384.000000 256.000000 166.131378"
+		"vec3d" "min" "-416.000000 0.000000 -138.666672"
+	}
+	obj "bspbrush" "#60042"
+	{
+		obj "surface" "#60048"
+		{
+			"ref" "plane" "#50476"
+		}
+		obj "surface" "#60047"
+		{
+			"ref" "plane" "#50486"
+		}
+		obj "surface" "#60046"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#60045"
+		{
+			"ref" "plane" "#50032"
+		}
+		obj "surface" "#60044"
+		{
+			"ref" "plane" "#50239"
+		}
+		obj "surface" "#60043"
+		{
+			"ref" "plane" "#50065"
+		}
+		"vec3d" "max" "-256.000000 32.000000 -117.333336"
+		"vec3d" "min" "-384.000000 0.000000 -138.666672"
+	}
+	obj "bspbrush" "#60030"
+	{
+		obj "surface" "#60036"
+		{
+			"ref" "plane" "#50487"
+		}
+		obj "surface" "#60035"
+		{
+			"ref" "plane" "#50495"
+		}
+		obj "surface" "#60034"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#60033"
+		{
+			"ref" "plane" "#50499"
+		}
+		obj "surface" "#60032"
+		{
+			"ref" "plane" "#50239"
+		}
+		obj "surface" "#60031"
+		{
+			"ref" "plane" "#50065"
+		}
+		"vec3d" "max" "-256.000000 16.000000 -96.000000"
+		"vec3d" "min" "-384.000000 0.000000 -117.333336"
+	}
+	obj "bspbrush" "#60012"
+	{
+		obj "surface" "#60018"
+		{
+			"ref" "plane" "#50277"
+		}
+		obj "surface" "#60017"
+		{
+			"ref" "plane" "#50370"
+		}
+		obj "surface" "#60016"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#60015"
+		{
+			"ref" "plane" "#50638"
+		}
+		obj "surface" "#60014"
+		{
+			"ref" "plane" "#50505"
+		}
+		obj "surface" "#60013"
+		{
+			"ref" "plane" "#50029"
+		}
+		"vec3d" "max" "156.000000 256.000000 -384.000000"
+		"vec3d" "min" "-228.000000 -0.000000 -416.000000"
+	}
+	obj "bspbrush" "#60004"
+	{
+		obj "surface" "#60010"
+		{
+			"ref" "plane" "#50277"
+		}
+		obj "surface" "#60009"
+		{
+			"ref" "plane" "#50370"
+		}
+		obj "surface" "#60008"
+		{
+			"ref" "plane" "#50506"
+		}
+		obj "surface" "#60007"
+		{
+			"ref" "plane" "#50434"
+		}
+		obj "surface" "#60006"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#60005"
+		{
+			"ref" "plane" "#50446"
+		}
+		"vec3d" "max" "156.000000 96.000000 -224.000000"
+		"vec3d" "min" "-228.000000 -0.000000 -384.000000"
+	}
+	obj "bspbrush" "#59993"
+	{
+		obj "surface" "#59999"
+		{
+			"ref" "plane" "#50435"
+		}
+		obj "surface" "#59998"
+		{
+			"ref" "plane" "#50327"
+		}
+		obj "surface" "#59997"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#59996"
+		{
+			"ref" "plane" "#50287"
+		}
+		obj "surface" "#59995"
+		{
+			"ref" "plane" "#50370"
+		}
+		obj "surface" "#59994"
+		{
+			"ref" "plane" "#50372"
+		}
+		"vec3d" "max" "-156.000000 24.000000 -156.000000"
+		"vec3d" "min" "-228.000000 0.000000 -224.000000"
+	}
+	obj "bspbrush" "#59982"
+	{
+		obj "surface" "#59988"
+		{
+			"ref" "plane" "#50301"
+		}
+		obj "surface" "#59987"
+		{
+			"ref" "plane" "#50268"
+		}
+		obj "surface" "#59986"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#59985"
+		{
+			"ref" "plane" "#50287"
+		}
+		obj "surface" "#59984"
+		{
+			"ref" "plane" "#50370"
+		}
+		obj "surface" "#59983"
+		{
+			"ref" "plane" "#50372"
+		}
+		"vec3d" "max" "-156.000000 24.000000 166.131378"
+		"vec3d" "min" "-228.000000 0.000000 156.000000"
+	}
+	obj "bspbrush" "#59962"
+	{
+		obj "surface" "#59972"
+		{
+			"ref" "plane" "#50288"
+		}
+		obj "surface" "#59971"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#59970"
+		{
+			"ref" "plane" "#50383"
+		}
+		obj "surface" "#59969"
+		{
+			"ref" "plane" "#50298"
+		}
+		obj "surface" "#59968"
+		{
+			"ref" "plane" "#50347"
+		}
+		obj "surface" "#59967"
+		{
+			"ref" "plane" "#50420"
+		}
+		obj "surface" "#59966"
+		{
+			"ref" "plane" "#50392"
+		}
+		obj "surface" "#59965"
+		{
+			"ref" "plane" "#50312"
+		}
+		obj "surface" "#59964"
+		{
+			"ref" "plane" "#50356"
+		}
+		obj "surface" "#59963"
+		{
+			"ref" "plane" "#50425"
+		}
+		"vec3d" "max" "-166.131378 256.000000 -166.131378"
+		"vec3d" "min" "-217.868622 24.000000 -217.868622"
+	}
+	obj "bspbrush" "#59940"
+	{
+		obj "surface" "#59946"
+		{
+			"ref" "plane" "#50278"
+		}
+		obj "surface" "#59945"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#59944"
+		{
+			"ref" "plane" "#50638"
+		}
+		obj "surface" "#59943"
+		{
+			"ref" "plane" "#50505"
+		}
+		obj "surface" "#59942"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#59941"
+		{
+			"ref" "plane" "#50600"
+		}
+		"vec3d" "max" "416.000000 256.000000 -384.000000"
+		"vec3d" "min" "156.000000 -0.000000 -416.000000"
+	}
+	obj "bspbrush" "#59932"
+	{
+		obj "surface" "#59938"
+		{
+			"ref" "plane" "#50278"
+		}
+		obj "surface" "#59937"
+		{
+			"ref" "plane" "#50506"
+		}
+		obj "surface" "#59936"
+		{
+			"ref" "plane" "#50434"
+		}
+		obj "surface" "#59935"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#59934"
+		{
+			"ref" "plane" "#50446"
+		}
+		obj "surface" "#59933"
+		{
+			"ref" "plane" "#50241"
+		}
+		"vec3d" "max" "384.000000 96.000000 -224.000000"
+		"vec3d" "min" "156.000000 -0.000000 -384.000000"
+	}
+	obj "bspbrush" "#59922"
+	{
+		obj "surface" "#59928"
+		{
+			"ref" "plane" "#50434"
+		}
+		obj "surface" "#59927"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#59926"
+		{
+			"ref" "plane" "#50506"
+		}
+		obj "surface" "#59925"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#59924"
+		{
+			"ref" "plane" "#50242"
+		}
+		obj "surface" "#59923"
+		{
+			"ref" "plane" "#50600"
+		}
+		"vec3d" "max" "416.000000 256.000000 -224.000000"
+		"vec3d" "min" "384.000000 0.000000 -384.000000"
+	}
+	obj "bspbrush" "#59912"
+	{
+		obj "surface" "#59918"
+		{
+			"ref" "plane" "#50435"
+		}
+		obj "surface" "#59917"
+		{
+			"ref" "plane" "#50327"
+		}
+		obj "surface" "#59916"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#59915"
+		{
+			"ref" "plane" "#50287"
+		}
+		obj "surface" "#59914"
+		{
+			"ref" "plane" "#50278"
+		}
+		obj "surface" "#59913"
+		{
+			"ref" "plane" "#50280"
+		}
+		"vec3d" "max" "228.000000 24.000000 -156.000000"
+		"vec3d" "min" "156.000000 0.000000 -224.000000"
+	}
+	obj "bspbrush" "#59902"
+	{
+		obj "surface" "#59908"
+		{
+			"ref" "plane" "#50301"
+		}
+		obj "surface" "#59907"
+		{
+			"ref" "plane" "#50268"
+		}
+		obj "surface" "#59906"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#59905"
+		{
+			"ref" "plane" "#50287"
+		}
+		obj "surface" "#59904"
+		{
+			"ref" "plane" "#50278"
+		}
+		obj "surface" "#59903"
+		{
+			"ref" "plane" "#50280"
+		}
+		"vec3d" "max" "228.000000 24.000000 166.131378"
+		"vec3d" "min" "156.000000 0.000000 156.000000"
+	}
+	obj "bspbrush" "#59885"
+	{
+		obj "surface" "#59895"
+		{
+			"ref" "plane" "#50288"
+		}
+		obj "surface" "#59894"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#59893"
+		{
+			"ref" "plane" "#50293"
+		}
+		obj "surface" "#59892"
+		{
+			"ref" "plane" "#50343"
+		}
+		obj "surface" "#59891"
+		{
+			"ref" "plane" "#50347"
+		}
+		obj "surface" "#59890"
+		{
+			"ref" "plane" "#50350"
+		}
+		obj "surface" "#59889"
+		{
+			"ref" "plane" "#50309"
+		}
+		obj "surface" "#59888"
+		{
+			"ref" "plane" "#50354"
+		}
+		obj "surface" "#59887"
+		{
+			"ref" "plane" "#50356"
+		}
+		obj "surface" "#59886"
+		{
+			"ref" "plane" "#50359"
+		}
+		"vec3d" "max" "217.868622 256.000000 -166.131378"
+		"vec3d" "min" "166.131378 24.000000 -217.868622"
+	}
+	obj "bspbrush" "#59864"
+	{
+		obj "surface" "#59869"
+		{
+			"ref" "plane" "#50431"
+		}
+		obj "surface" "#59868"
+		{
+			"ref" "plane" "#50435"
+		}
+		obj "surface" "#59867"
+		{
+			"ref" "plane" "#50050"
+		}
+		obj "surface" "#59866"
+		{
+			"ref" "plane" "#50241"
+		}
+		obj "surface" "#59865"
+		{
+			"ref" "plane" "#50029"
+		}
+		"vec3d" "max" "384.000000 96.001953 -63.996094"
+		"vec3d" "min" "256.000000 -0.000000 -224.000000"
+	}
+	obj "bspbrush" "#59853"
+	{
+		obj "surface" "#59859"
+		{
+			"ref" "plane" "#50435"
+		}
+		obj "surface" "#59858"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#59857"
+		{
+			"ref" "plane" "#50301"
+		}
+		obj "surface" "#59856"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#59855"
+		{
+			"ref" "plane" "#50242"
+		}
+		obj "surface" "#59854"
+		{
+			"ref" "plane" "#50600"
+		}
+		"vec3d" "max" "416.000000 256.000000 166.131378"
+		"vec3d" "min" "384.000000 0.000000 -224.000000"
+	}
+	obj "bspbrush" "#59839"
+	{
+		obj "surface" "#59845"
+		{
+			"ref" "plane" "#50273"
+		}
+		obj "surface" "#59844"
+		{
+			"ref" "plane" "#50372"
+		}
+		obj "surface" "#59843"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59842"
+		{
+			"ref" "plane" "#50638"
+		}
+		obj "surface" "#59841"
+		{
+			"ref" "plane" "#50505"
+		}
+		obj "surface" "#59840"
+		{
+			"ref" "plane" "#50609"
+		}
+		"vec3d" "max" "-156.000000 264.000000 -384.000000"
+		"vec3d" "min" "-416.000000 256.000000 -416.000000"
+	}
+	obj "bspbrush" "#59831"
+	{
+		obj "surface" "#59837"
+		{
+			"ref" "plane" "#50259"
+		}
+		obj "surface" "#59836"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59835"
+		{
+			"ref" "plane" "#50506"
+		}
+		obj "surface" "#59834"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#59833"
+		{
+			"ref" "plane" "#50238"
+		}
+		obj "surface" "#59832"
+		{
+			"ref" "plane" "#50273"
+		}
+		"vec3d" "max" "-384.000000 264.000000 -176.000000"
+		"vec3d" "min" "-416.000000 256.000000 -384.000000"
+	}
+	obj "bspbrush" "#59821"
+	{
+		obj "surface" "#59827"
+		{
+			"ref" "plane" "#50256"
+		}
+		obj "surface" "#59826"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59825"
+		{
+			"ref" "plane" "#50273"
+		}
+		obj "surface" "#59824"
+		{
+			"ref" "plane" "#50298"
+		}
+		obj "surface" "#59823"
+		{
+			"ref" "plane" "#50347"
+		}
+		obj "surface" "#59822"
+		{
+			"ref" "plane" "#50420"
+		}
+		"vec3d" "max" "-171.414062 264.000000 -208.000000"
+		"vec3d" "min" "-212.583649 256.000000 -217.868622"
+	}
+	obj "bspbrush" "#59809"
+	{
+		obj "surface" "#59815"
+		{
+			"ref" "plane" "#50273"
+		}
+		obj "surface" "#59814"
+		{
+			"ref" "plane" "#50372"
+		}
+		obj "surface" "#59813"
+		{
+			"ref" "plane" "#50257"
+		}
+		obj "surface" "#59812"
+		{
+			"ref" "plane" "#50259"
+		}
+		obj "surface" "#59811"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59810"
+		{
+			"ref" "plane" "#50239"
+		}
+		"vec3d" "max" "-156.000000 264.000000 -176.000000"
+		"vec3d" "min" "-384.000000 256.000000 -208.000000"
+	}
+	obj "bspbrush" "#59798"
+	{
+		obj "surface" "#59804"
+		{
+			"ref" "plane" "#50274"
+		}
+		obj "surface" "#59803"
+		{
+			"ref" "plane" "#50372"
+		}
+		obj "surface" "#59802"
+		{
+			"ref" "plane" "#50638"
+		}
+		obj "surface" "#59801"
+		{
+			"ref" "plane" "#50505"
+		}
+		obj "surface" "#59800"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59799"
+		{
+			"ref" "plane" "#50609"
+		}
+		"vec3d" "max" "-156.000000 288.000000 -384.000000"
+		"vec3d" "min" "-416.000000 264.000000 -416.000000"
+	}
+	obj "bspbrush" "#59790"
+	{
+		obj "surface" "#59796"
+		{
+			"ref" "plane" "#50259"
+		}
+		obj "surface" "#59795"
+		{
+			"ref" "plane" "#50506"
+		}
+		obj "surface" "#59794"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59793"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#59792"
+		{
+			"ref" "plane" "#50238"
+		}
+		obj "surface" "#59791"
+		{
+			"ref" "plane" "#50274"
+		}
+		"vec3d" "max" "-384.000000 288.000000 -176.000000"
+		"vec3d" "min" "-416.000000 264.000000 -384.000000"
+	}
+	obj "bspbrush" "#59780"
+	{
+		obj "surface" "#59786"
+		{
+			"ref" "plane" "#50256"
+		}
+		obj "surface" "#59785"
+		{
+			"ref" "plane" "#50325"
+		}
+		obj "surface" "#59784"
+		{
+			"ref" "plane" "#50274"
+		}
+		obj "surface" "#59783"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59782"
+		{
+			"ref" "plane" "#50370"
+		}
+		obj "surface" "#59781"
+		{
+			"ref" "plane" "#50372"
+		}
+		"vec3d" "max" "-156.000000 288.000000 -208.000000"
+		"vec3d" "min" "-228.000000 264.000000 -228.000000"
+	}
+	obj "bspbrush" "#59770"
+	{
+		obj "surface" "#59776"
+		{
+			"ref" "plane" "#50274"
+		}
+		obj "surface" "#59775"
+		{
+			"ref" "plane" "#50372"
+		}
+		obj "surface" "#59774"
+		{
+			"ref" "plane" "#50257"
+		}
+		obj "surface" "#59773"
+		{
+			"ref" "plane" "#50259"
+		}
+		obj "surface" "#59772"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59771"
+		{
+			"ref" "plane" "#50239"
+		}
+		"vec3d" "max" "-156.000000 288.000000 -176.000000"
+		"vec3d" "min" "-384.000000 264.000000 -208.000000"
+	}
+	obj "bspbrush" "#59759"
+	{
+		obj "surface" "#59765"
+		{
+			"ref" "plane" "#50259"
+		}
+		obj "surface" "#59764"
+		{
+			"ref" "plane" "#50638"
+		}
+		obj "surface" "#59763"
+		{
+			"ref" "plane" "#50220"
+		}
+		obj "surface" "#59762"
+		{
+			"ref" "plane" "#50649"
+		}
+		obj "surface" "#59761"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#59760"
+		{
+			"ref" "plane" "#50372"
+		}
+		"vec3d" "max" "-156.000000 320.000000 -176.000000"
+		"vec3d" "min" "-416.000000 288.000000 -416.000000"
+	}
+	obj "bspbrush" "#59749"
+	{
+		obj "surface" "#59755"
+		{
+			"ref" "plane" "#50273"
+		}
+		obj "surface" "#59754"
+		{
+			"ref" "plane" "#50373"
+		}
+		obj "surface" "#59753"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59752"
+		{
+			"ref" "plane" "#50638"
+		}
+		obj "surface" "#59751"
+		{
+			"ref" "plane" "#50505"
+		}
+		obj "surface" "#59750"
+		{
+			"ref" "plane" "#50600"
+		}
+		"vec3d" "max" "416.000000 264.000000 -384.000000"
+		"vec3d" "min" "-156.000000 256.000000 -416.000000"
+	}
+	obj "bspbrush" "#59739"
+	{
+		obj "surface" "#59745"
+		{
+			"ref" "plane" "#50256"
+		}
+		obj "surface" "#59744"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59743"
+		{
+			"ref" "plane" "#50273"
+		}
+		obj "surface" "#59742"
+		{
+			"ref" "plane" "#50343"
+		}
+		obj "surface" "#59741"
+		{
+			"ref" "plane" "#50347"
+		}
+		obj "surface" "#59740"
+		{
+			"ref" "plane" "#50350"
+		}
+		"vec3d" "max" "212.585938 264.000000 -208.000000"
+		"vec3d" "min" "171.416245 256.000000 -217.868622"
+	}
+	obj "bspbrush" "#59727"
+	{
+		obj "surface" "#59733"
+		{
+			"ref" "plane" "#50273"
+		}
+		obj "surface" "#59732"
+		{
+			"ref" "plane" "#50373"
+		}
+		obj "surface" "#59731"
+		{
+			"ref" "plane" "#50257"
+		}
+		obj "surface" "#59730"
+		{
+			"ref" "plane" "#50259"
+		}
+		obj "surface" "#59729"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59728"
+		{
+			"ref" "plane" "#50241"
+		}
+		"vec3d" "max" "384.000000 264.000000 -176.000000"
+		"vec3d" "min" "-156.000000 256.000000 -208.000000"
+	}
+	obj "bspbrush" "#59718"
+	{
+		obj "surface" "#59724"
+		{
+			"ref" "plane" "#50259"
+		}
+		obj "surface" "#59723"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59722"
+		{
+			"ref" "plane" "#50506"
+		}
+		obj "surface" "#59721"
+		{
+			"ref" "plane" "#50242"
+		}
+		obj "surface" "#59720"
+		{
+			"ref" "plane" "#50600"
+		}
+		obj "surface" "#59719"
+		{
+			"ref" "plane" "#50273"
+		}
+		"vec3d" "max" "416.000000 264.000000 -176.000000"
+		"vec3d" "min" "384.000000 256.000000 -384.000000"
+	}
+	obj "bspbrush" "#59708"
+	{
+		obj "surface" "#59714"
+		{
+			"ref" "plane" "#50274"
+		}
+		obj "surface" "#59713"
+		{
+			"ref" "plane" "#50373"
+		}
+		obj "surface" "#59712"
+		{
+			"ref" "plane" "#50638"
+		}
+		obj "surface" "#59711"
+		{
+			"ref" "plane" "#50505"
+		}
+		obj "surface" "#59710"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59709"
+		{
+			"ref" "plane" "#50600"
+		}
+		"vec3d" "max" "416.000000 288.000000 -384.000000"
+		"vec3d" "min" "-156.000000 264.000000 -416.000000"
+	}
+	obj "bspbrush" "#59698"
+	{
+		obj "surface" "#59704"
+		{
+			"ref" "plane" "#50256"
+		}
+		obj "surface" "#59703"
+		{
+			"ref" "plane" "#50325"
+		}
+		obj "surface" "#59702"
+		{
+			"ref" "plane" "#50274"
+		}
+		obj "surface" "#59701"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59700"
+		{
+			"ref" "plane" "#50278"
+		}
+		obj "surface" "#59699"
+		{
+			"ref" "plane" "#50280"
+		}
+		"vec3d" "max" "228.000000 288.000000 -208.000000"
+		"vec3d" "min" "156.000000 264.000000 -228.000000"
+	}
+	obj "bspbrush" "#59686"
+	{
+		obj "surface" "#59692"
+		{
+			"ref" "plane" "#50274"
+		}
+		obj "surface" "#59691"
+		{
+			"ref" "plane" "#50373"
+		}
+		obj "surface" "#59690"
+		{
+			"ref" "plane" "#50257"
+		}
+		obj "surface" "#59689"
+		{
+			"ref" "plane" "#50259"
+		}
+		obj "surface" "#59688"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59687"
+		{
+			"ref" "plane" "#50241"
+		}
+		"vec3d" "max" "384.000000 288.000000 -176.000000"
+		"vec3d" "min" "-156.000000 264.000000 -208.000000"
+	}
+	obj "bspbrush" "#59677"
+	{
+		obj "surface" "#59683"
+		{
+			"ref" "plane" "#50259"
+		}
+		obj "surface" "#59682"
+		{
+			"ref" "plane" "#50506"
+		}
+		obj "surface" "#59681"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59680"
+		{
+			"ref" "plane" "#50242"
+		}
+		obj "surface" "#59679"
+		{
+			"ref" "plane" "#50600"
+		}
+		obj "surface" "#59678"
+		{
+			"ref" "plane" "#50274"
+		}
+		"vec3d" "max" "416.000000 288.000000 -176.000000"
+		"vec3d" "min" "384.000000 264.000000 -384.000000"
+	}
+	obj "bspbrush" "#59667"
+	{
+		obj "surface" "#59673"
+		{
+			"ref" "plane" "#50259"
+		}
+		obj "surface" "#59672"
+		{
+			"ref" "plane" "#50638"
+		}
+		obj "surface" "#59671"
+		{
+			"ref" "plane" "#50220"
+		}
+		obj "surface" "#59670"
+		{
+			"ref" "plane" "#50649"
+		}
+		obj "surface" "#59669"
+		{
+			"ref" "plane" "#50600"
+		}
+		obj "surface" "#59668"
+		{
+			"ref" "plane" "#50373"
+		}
+		"vec3d" "max" "416.000000 320.000000 -176.000000"
+		"vec3d" "min" "-156.000000 288.000000 -416.000000"
+	}
+	obj "bspbrush" "#59656"
+	{
+		obj "surface" "#59662"
+		{
+			"ref" "plane" "#50245"
+		}
+		obj "surface" "#59661"
+		{
+			"ref" "plane" "#50260"
+		}
+		obj "surface" "#59660"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59659"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59658"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#59657"
+		{
+			"ref" "plane" "#50238"
+		}
+		"vec3d" "max" "-384.000000 288.000000 -16.000000"
+		"vec3d" "min" "-416.000000 256.000000 -176.000000"
+	}
+	obj "bspbrush" "#59645"
+	{
+		obj "surface" "#59651"
+		{
+			"ref" "plane" "#50260"
+		}
+		obj "surface" "#59650"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59649"
+		{
+			"ref" "plane" "#50273"
+		}
+		obj "surface" "#59648"
+		{
+			"ref" "plane" "#50312"
+		}
+		obj "surface" "#59647"
+		{
+			"ref" "plane" "#50356"
+		}
+		obj "surface" "#59646"
+		{
+			"ref" "plane" "#50425"
+		}
+		"vec3d" "max" "-171.416138 264.000000 -166.131378"
+		"vec3d" "min" "-212.585938 256.000000 -176.000000"
+	}
+	obj "bspbrush" "#59632"
+	{
+		obj "surface" "#59638"
+		{
+			"ref" "plane" "#50260"
+		}
+		obj "surface" "#59637"
+		{
+			"ref" "plane" "#50327"
+		}
+		obj "surface" "#59636"
+		{
+			"ref" "plane" "#50274"
+		}
+		obj "surface" "#59635"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59634"
+		{
+			"ref" "plane" "#50370"
+		}
+		obj "surface" "#59633"
+		{
+			"ref" "plane" "#50372"
+		}
+		"vec3d" "max" "-156.000000 288.000000 -156.000000"
+		"vec3d" "min" "-228.000000 264.000000 -176.000000"
+	}
+	obj "bspbrush" "#59617"
+	{
+		obj "surface" "#59623"
+		{
+			"ref" "plane" "#50245"
+		}
+		obj "surface" "#59622"
+		{
+			"ref" "plane" "#50208"
+		}
+		obj "surface" "#59621"
+		{
+			"ref" "plane" "#50216"
+		}
+		obj "surface" "#59620"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59619"
+		{
+			"ref" "plane" "#50223"
+		}
+		obj "surface" "#59618"
+		{
+			"ref" "plane" "#50226"
+		}
+		"vec3d" "max" "48.000000 288.000000 -16.000000"
+		"vec3d" "min" "-48.000000 280.000000 -48.000000"
+	}
+	obj "bspbrush" "#59605"
+	{
+		obj "surface" "#59611"
+		{
+			"ref" "plane" "#50226"
+		}
+		obj "surface" "#59610"
+		{
+			"ref" "plane" "#50260"
+		}
+		obj "surface" "#59609"
+		{
+			"ref" "plane" "#50220"
+		}
+		obj "surface" "#59608"
+		{
+			"ref" "plane" "#50649"
+		}
+		obj "surface" "#59607"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#59606"
+		{
+			"ref" "plane" "#50245"
+		}
+		"vec3d" "max" "48.000000 320.000000 -16.000000"
+		"vec3d" "min" "-416.000000 288.000000 -176.000000"
+	}
+	obj "bspbrush" "#59596"
+	{
+		obj "surface" "#59602"
+		{
+			"ref" "plane" "#50246"
+		}
+		obj "surface" "#59601"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59600"
+		{
+			"ref" "plane" "#50301"
+		}
+		obj "surface" "#59599"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59598"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#59597"
+		{
+			"ref" "plane" "#50238"
+		}
+		"vec3d" "max" "-384.000000 288.000000 166.131378"
+		"vec3d" "min" "-416.000000 256.000000 -16.000000"
+	}
+	obj "bspbrush" "#59588"
+	{
+		obj "surface" "#59594"
+		{
+			"ref" "plane" "#50372"
+		}
+		obj "surface" "#59593"
+		{
+			"ref" "plane" "#50246"
+		}
+		obj "surface" "#59592"
+		{
+			"ref" "plane" "#50248"
+		}
+		obj "surface" "#59591"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59590"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59589"
+		{
+			"ref" "plane" "#50239"
+		}
+		"vec3d" "max" "-156.000000 288.000000 16.000000"
+		"vec3d" "min" "-384.000000 256.000000 -16.000000"
+	}
+	obj "bspbrush" "#59576"
+	{
+		obj "surface" "#59582"
+		{
+			"ref" "plane" "#50301"
+		}
+		obj "surface" "#59581"
+		{
+			"ref" "plane" "#50268"
+		}
+		obj "surface" "#59580"
+		{
+			"ref" "plane" "#50274"
+		}
+		obj "surface" "#59579"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59578"
+		{
+			"ref" "plane" "#50370"
+		}
+		obj "surface" "#59577"
+		{
+			"ref" "plane" "#50372"
+		}
+		"vec3d" "max" "-156.000000 288.000000 166.131378"
+		"vec3d" "min" "-228.000000 264.000000 156.000000"
+	}
+	obj "bspbrush" "#59564"
+	{
+		obj "surface" "#59570"
+		{
+			"ref" "plane" "#50373"
+		}
+		obj "surface" "#59569"
+		{
+			"ref" "plane" "#50226"
+		}
+		obj "surface" "#59568"
+		{
+			"ref" "plane" "#50246"
+		}
+		obj "surface" "#59567"
+		{
+			"ref" "plane" "#50248"
+		}
+		obj "surface" "#59566"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59565"
+		{
+			"ref" "plane" "#50219"
+		}
+		"vec3d" "max" "48.000000 288.000000 16.000000"
+		"vec3d" "min" "-156.000000 256.000000 -16.000000"
+	}
+	obj "bspbrush" "#59554"
+	{
+		obj "surface" "#59560"
+		{
+			"ref" "plane" "#50249"
+		}
+		obj "surface" "#59559"
+		{
+			"ref" "plane" "#50212"
+		}
+		obj "surface" "#59558"
+		{
+			"ref" "plane" "#50216"
+		}
+		obj "surface" "#59557"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59556"
+		{
+			"ref" "plane" "#50223"
+		}
+		obj "surface" "#59555"
+		{
+			"ref" "plane" "#50226"
+		}
+		"vec3d" "max" "48.000000 288.000000 48.000000"
+		"vec3d" "min" "-48.000000 280.000000 16.000000"
+	}
+	obj "bspbrush" "#59540"
+	{
+		obj "surface" "#59546"
+		{
+			"ref" "plane" "#50226"
+		}
+		obj "surface" "#59545"
+		{
+			"ref" "plane" "#50301"
+		}
+		obj "surface" "#59544"
+		{
+			"ref" "plane" "#50220"
+		}
+		obj "surface" "#59543"
+		{
+			"ref" "plane" "#50649"
+		}
+		obj "surface" "#59542"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#59541"
+		{
+			"ref" "plane" "#50246"
+		}
+		"vec3d" "max" "48.000000 320.000000 166.131378"
+		"vec3d" "min" "-416.000000 288.000000 -16.000000"
+	}
+	obj "bspbrush" "#59529"
+	{
+		obj "surface" "#59535"
+		{
+			"ref" "plane" "#50260"
+		}
+		obj "surface" "#59534"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59533"
+		{
+			"ref" "plane" "#50273"
+		}
+		obj "surface" "#59532"
+		{
+			"ref" "plane" "#50354"
+		}
+		obj "surface" "#59531"
+		{
+			"ref" "plane" "#50356"
+		}
+		obj "surface" "#59530"
+		{
+			"ref" "plane" "#50359"
+		}
+		"vec3d" "max" "212.583755 264.000000 -166.131378"
+		"vec3d" "min" "171.414062 256.000000 -176.000000"
+	}
+	obj "bspbrush" "#59515"
+	{
+		obj "surface" "#59521"
+		{
+			"ref" "plane" "#50260"
+		}
+		obj "surface" "#59520"
+		{
+			"ref" "plane" "#50327"
+		}
+		obj "surface" "#59519"
+		{
+			"ref" "plane" "#50274"
+		}
+		obj "surface" "#59518"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59517"
+		{
+			"ref" "plane" "#50278"
+		}
+		obj "surface" "#59516"
+		{
+			"ref" "plane" "#50280"
+		}
+		"vec3d" "max" "228.000000 288.000000 -156.000000"
+		"vec3d" "min" "156.000000 264.000000 -176.000000"
+	}
+	obj "bspbrush" "#59504"
+	{
+		obj "surface" "#59510"
+		{
+			"ref" "plane" "#50327"
+		}
+		obj "surface" "#59509"
+		{
+			"ref" "plane" "#50260"
+		}
+		obj "surface" "#59508"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59507"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59506"
+		{
+			"ref" "plane" "#50242"
+		}
+		obj "surface" "#59505"
+		{
+			"ref" "plane" "#50600"
+		}
+		"vec3d" "max" "416.000000 288.000000 -156.000000"
+		"vec3d" "min" "384.000000 256.000000 -176.000000"
+	}
+	obj "bspbrush" "#59494"
+	{
+		obj "surface" "#59500"
+		{
+			"ref" "plane" "#50227"
+		}
+		obj "surface" "#59499"
+		{
+			"ref" "plane" "#50260"
+		}
+		obj "surface" "#59498"
+		{
+			"ref" "plane" "#50220"
+		}
+		obj "surface" "#59497"
+		{
+			"ref" "plane" "#50649"
+		}
+		obj "surface" "#59496"
+		{
+			"ref" "plane" "#50600"
+		}
+		obj "surface" "#59495"
+		{
+			"ref" "plane" "#50327"
+		}
+		"vec3d" "max" "416.000000 320.000000 -156.000000"
+		"vec3d" "min" "48.000000 288.000000 -176.000000"
+	}
+	obj "bspbrush" "#59484"
+	{
+		obj "surface" "#59490"
+		{
+			"ref" "plane" "#50227"
+		}
+		obj "surface" "#59489"
+		{
+			"ref" "plane" "#50246"
+		}
+		obj "surface" "#59488"
+		{
+			"ref" "plane" "#50248"
+		}
+		obj "surface" "#59487"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59486"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59485"
+		{
+			"ref" "plane" "#50241"
+		}
+		"vec3d" "max" "384.000000 288.000000 16.000000"
+		"vec3d" "min" "48.000000 256.000000 -16.000000"
+	}
+	obj "bspbrush" "#59471"
+	{
+		obj "surface" "#59477"
+		{
+			"ref" "plane" "#50301"
+		}
+		obj "surface" "#59476"
+		{
+			"ref" "plane" "#50268"
+		}
+		obj "surface" "#59475"
+		{
+			"ref" "plane" "#50274"
+		}
+		obj "surface" "#59474"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59473"
+		{
+			"ref" "plane" "#50278"
+		}
+		obj "surface" "#59472"
+		{
+			"ref" "plane" "#50280"
+		}
+		"vec3d" "max" "228.000000 288.000000 166.131378"
+		"vec3d" "min" "156.000000 264.000000 156.000000"
+	}
+	obj "bspbrush" "#59458"
+	{
+		obj "surface" "#59464"
+		{
+			"ref" "plane" "#50328"
+		}
+		obj "surface" "#59463"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59462"
+		{
+			"ref" "plane" "#50301"
+		}
+		obj "surface" "#59461"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59460"
+		{
+			"ref" "plane" "#50242"
+		}
+		obj "surface" "#59459"
+		{
+			"ref" "plane" "#50600"
+		}
+		"vec3d" "max" "416.000000 288.000000 166.131378"
+		"vec3d" "min" "384.000000 256.000000 -156.000000"
+	}
+	obj "bspbrush" "#59449"
+	{
+		obj "surface" "#59455"
+		{
+			"ref" "plane" "#50227"
+		}
+		obj "surface" "#59454"
+		{
+			"ref" "plane" "#50301"
+		}
+		obj "surface" "#59453"
+		{
+			"ref" "plane" "#50220"
+		}
+		obj "surface" "#59452"
+		{
+			"ref" "plane" "#50649"
+		}
+		obj "surface" "#59451"
+		{
+			"ref" "plane" "#50600"
+		}
+		obj "surface" "#59450"
+		{
+			"ref" "plane" "#50328"
+		}
+		"vec3d" "max" "416.000000 320.000000 166.131378"
+		"vec3d" "min" "48.000000 288.000000 -156.000000"
+	}
+	obj "bspbrush" "#59436"
+	{
+		obj "surface" "#59442"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59441"
+		{
+			"ref" "plane" "#50127"
+		}
+		obj "surface" "#59440"
+		{
+			"ref" "plane" "#50028"
+		}
+		obj "surface" "#59439"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#59438"
+		{
+			"ref" "plane" "#50150"
+		}
+		obj "surface" "#59437"
+		{
+			"ref" "plane" "#50135"
+		}
+		"vec3d" "max" "-128.000000 0.000000 384.000000"
+		"vec3d" "min" "-416.000000 -32.000000 166.131378"
+	}
+	obj "bspbrush" "#59428"
+	{
+		obj "surface" "#59434"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59433"
+		{
+			"ref" "plane" "#50135"
+		}
+		obj "surface" "#59432"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#59431"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#59430"
+		{
+			"ref" "plane" "#50238"
+		}
+		obj "surface" "#59429"
+		{
+			"ref" "plane" "#50287"
+		}
+		"vec3d" "max" "-384.000000 24.000000 384.000000"
+		"vec3d" "min" "-416.000000 0.000000 166.131378"
+	}
+	obj "bspbrush" "#59418"
+	{
+		obj "surface" "#59424"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59423"
+		{
+			"ref" "plane" "#50270"
+		}
+		obj "surface" "#59422"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#59421"
+		{
+			"ref" "plane" "#50287"
+		}
+		obj "surface" "#59420"
+		{
+			"ref" "plane" "#50370"
+		}
+		obj "surface" "#59419"
+		{
+			"ref" "plane" "#50372"
+		}
+		"vec3d" "max" "-156.000000 24.000000 228.000000"
+		"vec3d" "min" "-228.000000 0.000000 166.131378"
+	}
+	obj "bspbrush" "#59404"
+	{
+		obj "surface" "#59410"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#59409"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59408"
+		{
+			"ref" "plane" "#50135"
+		}
+		obj "surface" "#59407"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#59406"
+		{
+			"ref" "plane" "#50238"
+		}
+		obj "surface" "#59405"
+		{
+			"ref" "plane" "#50288"
+		}
+		"vec3d" "max" "-384.000000 256.000000 384.000000"
+		"vec3d" "min" "-416.000000 24.000000 166.131378"
+	}
+	obj "bspbrush" "#59388"
+	{
+		obj "surface" "#59398"
+		{
+			"ref" "plane" "#50288"
+		}
+		obj "surface" "#59397"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#59396"
+		{
+			"ref" "plane" "#50383"
+		}
+		obj "surface" "#59395"
+		{
+			"ref" "plane" "#50386"
+		}
+		obj "surface" "#59394"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59393"
+		{
+			"ref" "plane" "#50350"
+		}
+		obj "surface" "#59392"
+		{
+			"ref" "plane" "#50392"
+		}
+		obj "surface" "#59391"
+		{
+			"ref" "plane" "#50395"
+		}
+		obj "surface" "#59390"
+		{
+			"ref" "plane" "#50314"
+		}
+		obj "surface" "#59389"
+		{
+			"ref" "plane" "#50359"
+		}
+		"vec3d" "max" "-166.131378 256.000000 217.868622"
+		"vec3d" "min" "-217.868622 24.000000 166.131378"
+	}
+	obj "bspbrush" "#59368"
+	{
+		obj "surface" "#59374"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59373"
+		{
+			"ref" "plane" "#50171"
+		}
+		obj "surface" "#59372"
+		{
+			"ref" "plane" "#50127"
+		}
+		obj "surface" "#59371"
+		{
+			"ref" "plane" "#50028"
+		}
+		obj "surface" "#59370"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#59369"
+		{
+			"ref" "plane" "#50142"
+		}
+		"vec3d" "max" "128.000000 0.000000 352.000000"
+		"vec3d" "min" "-128.000000 -32.000000 166.131378"
+	}
+	obj "bspbrush" "#59361"
+	{
+		obj "surface" "#59367"
+		{
+			"ref" "plane" "#50172"
+		}
+		obj "surface" "#59366"
+		{
+			"ref" "plane" "#50127"
+		}
+		obj "surface" "#59365"
+		{
+			"ref" "plane" "#50028"
+		}
+		obj "surface" "#59364"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#59363"
+		{
+			"ref" "plane" "#50142"
+		}
+		obj "surface" "#59362"
+		{
+			"ref" "plane" "#50135"
+		}
+		"vec3d" "max" "128.000000 0.000000 384.000000"
+		"vec3d" "min" "-128.000000 -32.000000 352.000000"
+	}
+	obj "bspbrush" "#59352"
+	{
+		obj "surface" "#59358"
+		{
+			"ref" "plane" "#50172"
+		}
+		obj "surface" "#59357"
+		{
+			"ref" "plane" "#50135"
+		}
+		obj "surface" "#59356"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#59355"
+		{
+			"ref" "plane" "#50084"
+		}
+		obj "surface" "#59354"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#59353"
+		{
+			"ref" "plane" "#50088"
+		}
+		"vec3d" "max" "-96.000000 160.000000 384.000000"
+		"vec3d" "min" "-128.000000 0.000000 352.000000"
+	}
+	obj "bspbrush" "#59341"
+	{
+		obj "surface" "#59347"
+		{
+			"ref" "plane" "#50172"
+		}
+		obj "surface" "#59346"
+		{
+			"ref" "plane" "#50135"
+		}
+		obj "surface" "#59345"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#59344"
+		{
+			"ref" "plane" "#50084"
+		}
+		obj "surface" "#59343"
+		{
+			"ref" "plane" "#50092"
+		}
+		obj "surface" "#59342"
+		{
+			"ref" "plane" "#50142"
+		}
+		"vec3d" "max" "128.000000 160.000000 384.000000"
+		"vec3d" "min" "96.000000 0.000000 352.000000"
+	}
+	obj "bspbrush" "#59328"
+	{
+		obj "surface" "#59334"
+		{
+			"ref" "plane" "#50135"
+		}
+		obj "surface" "#59333"
+		{
+			"ref" "plane" "#50091"
+		}
+		obj "surface" "#59332"
+		{
+			"ref" "plane" "#50172"
+		}
+		obj "surface" "#59331"
+		{
+			"ref" "plane" "#50085"
+		}
+		obj "surface" "#59330"
+		{
+			"ref" "plane" "#50190"
+		}
+		obj "surface" "#59329"
+		{
+			"ref" "plane" "#50151"
+		}
+		"vec3d" "max" "96.000000 192.000000 384.000000"
+		"vec3d" "min" "-128.000000 160.000000 352.000000"
+	}
+	obj "bspbrush" "#59321"
+	{
+		obj "surface" "#59327"
+		{
+			"ref" "plane" "#50135"
+		}
+		obj "surface" "#59326"
+		{
+			"ref" "plane" "#50092"
+		}
+		obj "surface" "#59325"
+		{
+			"ref" "plane" "#50172"
+		}
+		obj "surface" "#59324"
+		{
+			"ref" "plane" "#50085"
+		}
+		obj "surface" "#59323"
+		{
+			"ref" "plane" "#50190"
+		}
+		obj "surface" "#59322"
+		{
+			"ref" "plane" "#50142"
+		}
+		"vec3d" "max" "128.000000 192.000000 384.000000"
+		"vec3d" "min" "96.000000 160.000000 352.000000"
+	}
+	obj "bspbrush" "#59309"
+	{
+		obj "surface" "#59315"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59314"
+		{
+			"ref" "plane" "#50127"
+		}
+		obj "surface" "#59313"
+		{
+			"ref" "plane" "#50028"
+		}
+		obj "surface" "#59312"
+		{
+			"ref" "plane" "#50143"
+		}
+		obj "surface" "#59311"
+		{
+			"ref" "plane" "#50600"
+		}
+		obj "surface" "#59310"
+		{
+			"ref" "plane" "#50135"
+		}
+		"vec3d" "max" "416.000000 0.000000 384.000000"
+		"vec3d" "min" "128.000000 -32.000000 166.131378"
+	}
+	obj "bspbrush" "#59300"
+	{
+		obj "surface" "#59306"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59305"
+		{
+			"ref" "plane" "#50270"
+		}
+		obj "surface" "#59304"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#59303"
+		{
+			"ref" "plane" "#50287"
+		}
+		obj "surface" "#59302"
+		{
+			"ref" "plane" "#50278"
+		}
+		obj "surface" "#59301"
+		{
+			"ref" "plane" "#50280"
+		}
+		"vec3d" "max" "228.000000 24.000000 228.000000"
+		"vec3d" "min" "156.000000 0.000000 166.131378"
+	}
+	obj "bspbrush" "#59288"
+	{
+		obj "surface" "#59294"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59293"
+		{
+			"ref" "plane" "#50135"
+		}
+		obj "surface" "#59292"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#59291"
+		{
+			"ref" "plane" "#50242"
+		}
+		obj "surface" "#59290"
+		{
+			"ref" "plane" "#50600"
+		}
+		obj "surface" "#59289"
+		{
+			"ref" "plane" "#50287"
+		}
+		"vec3d" "max" "416.000000 24.000000 384.000000"
+		"vec3d" "min" "384.000000 0.000000 166.131378"
+	}
+	obj "bspbrush" "#59270"
+	{
+		obj "surface" "#59280"
+		{
+			"ref" "plane" "#50288"
+		}
+		obj "surface" "#59279"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#59278"
+		{
+			"ref" "plane" "#50293"
+		}
+		obj "surface" "#59277"
+		{
+			"ref" "plane" "#50298"
+		}
+		obj "surface" "#59276"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59275"
+		{
+			"ref" "plane" "#50306"
+		}
+		obj "surface" "#59274"
+		{
+			"ref" "plane" "#50309"
+		}
+		obj "surface" "#59273"
+		{
+			"ref" "plane" "#50312"
+		}
+		obj "surface" "#59272"
+		{
+			"ref" "plane" "#50314"
+		}
+		obj "surface" "#59271"
+		{
+			"ref" "plane" "#50317"
+		}
+		"vec3d" "max" "217.868622 256.000000 217.868622"
+		"vec3d" "min" "166.131378 24.000000 166.131378"
+	}
+	obj "bspbrush" "#59252"
+	{
+		obj "surface" "#59258"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#59257"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59256"
+		{
+			"ref" "plane" "#50135"
+		}
+		obj "surface" "#59255"
+		{
+			"ref" "plane" "#50242"
+		}
+		obj "surface" "#59254"
+		{
+			"ref" "plane" "#50600"
+		}
+		obj "surface" "#59253"
+		{
+			"ref" "plane" "#50288"
+		}
+		"vec3d" "max" "416.000000 256.000000 384.000000"
+		"vec3d" "min" "384.000000 24.000000 166.131378"
+	}
+	obj "bspbrush" "#59239"
+	{
+		obj "surface" "#59245"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59244"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59243"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59242"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#59241"
+		{
+			"ref" "plane" "#50238"
+		}
+		obj "surface" "#59240"
+		{
+			"ref" "plane" "#50230"
+		}
+		"vec3d" "max" "-384.000000 288.000000 176.000000"
+		"vec3d" "min" "-416.000000 256.000000 166.131378"
+	}
+	obj "bspbrush" "#59228"
+	{
+		obj "surface" "#59234"
+		{
+			"ref" "plane" "#50230"
+		}
+		obj "surface" "#59233"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59232"
+		{
+			"ref" "plane" "#50273"
+		}
+		obj "surface" "#59231"
+		{
+			"ref" "plane" "#50386"
+		}
+		obj "surface" "#59230"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59229"
+		{
+			"ref" "plane" "#50350"
+		}
+		"vec3d" "max" "-171.414062 264.000000 176.000000"
+		"vec3d" "min" "-212.583755 256.000000 166.131378"
+	}
+	obj "bspbrush" "#59217"
+	{
+		obj "surface" "#59223"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59222"
+		{
+			"ref" "plane" "#50230"
+		}
+		obj "surface" "#59221"
+		{
+			"ref" "plane" "#50274"
+		}
+		obj "surface" "#59220"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59219"
+		{
+			"ref" "plane" "#50370"
+		}
+		obj "surface" "#59218"
+		{
+			"ref" "plane" "#50372"
+		}
+		"vec3d" "max" "-156.000000 288.000000 176.000000"
+		"vec3d" "min" "-228.000000 264.000000 166.131378"
+	}
+	obj "bspbrush" "#59204"
+	{
+		obj "surface" "#59210"
+		{
+			"ref" "plane" "#50230"
+		}
+		obj "surface" "#59209"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59208"
+		{
+			"ref" "plane" "#50273"
+		}
+		obj "surface" "#59207"
+		{
+			"ref" "plane" "#50298"
+		}
+		obj "surface" "#59206"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59205"
+		{
+			"ref" "plane" "#50306"
+		}
+		"vec3d" "max" "212.585938 264.000000 176.000000"
+		"vec3d" "min" "171.416138 256.000000 166.131378"
+	}
+	obj "bspbrush" "#59193"
+	{
+		obj "surface" "#59199"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59198"
+		{
+			"ref" "plane" "#50230"
+		}
+		obj "surface" "#59197"
+		{
+			"ref" "plane" "#50274"
+		}
+		obj "surface" "#59196"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59195"
+		{
+			"ref" "plane" "#50278"
+		}
+		obj "surface" "#59194"
+		{
+			"ref" "plane" "#50280"
+		}
+		"vec3d" "max" "228.000000 288.000000 176.000000"
+		"vec3d" "min" "156.000000 264.000000 166.131378"
+	}
+	obj "bspbrush" "#59183"
+	{
+		obj "surface" "#59189"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59188"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59187"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59186"
+		{
+			"ref" "plane" "#50242"
+		}
+		obj "surface" "#59185"
+		{
+			"ref" "plane" "#50600"
+		}
+		obj "surface" "#59184"
+		{
+			"ref" "plane" "#50230"
+		}
+		"vec3d" "max" "416.000000 288.000000 176.000000"
+		"vec3d" "min" "384.000000 256.000000 166.131378"
+	}
+	obj "bspbrush" "#59172"
+	{
+		obj "surface" "#59178"
+		{
+			"ref" "plane" "#50273"
+		}
+		obj "surface" "#59177"
+		{
+			"ref" "plane" "#50150"
+		}
+		obj "surface" "#59176"
+		{
+			"ref" "plane" "#50231"
+		}
+		obj "surface" "#59175"
+		{
+			"ref" "plane" "#50233"
+		}
+		obj "surface" "#59174"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59173"
+		{
+			"ref" "plane" "#50239"
+		}
+		"vec3d" "max" "-128.000000 264.000000 208.000000"
+		"vec3d" "min" "-384.000000 256.000000 176.000000"
+	}
+	obj "bspbrush" "#59165"
+	{
+		obj "surface" "#59171"
+		{
+			"ref" "plane" "#50274"
+		}
+		obj "surface" "#59170"
+		{
+			"ref" "plane" "#50150"
+		}
+		obj "surface" "#59169"
+		{
+			"ref" "plane" "#50231"
+		}
+		obj "surface" "#59168"
+		{
+			"ref" "plane" "#50233"
+		}
+		obj "surface" "#59167"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59166"
+		{
+			"ref" "plane" "#50239"
+		}
+		"vec3d" "max" "-128.000000 288.000000 208.000000"
+		"vec3d" "min" "-384.000000 264.000000 176.000000"
+	}
+	obj "bspbrush" "#59158"
+	{
+		obj "surface" "#59164"
+		{
+			"ref" "plane" "#50142"
+		}
+		obj "surface" "#59163"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#59162"
+		{
+			"ref" "plane" "#50231"
+		}
+		obj "surface" "#59161"
+		{
+			"ref" "plane" "#50233"
+		}
+		obj "surface" "#59160"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59159"
+		{
+			"ref" "plane" "#50219"
+		}
+		"vec3d" "max" "128.000000 288.000000 208.000000"
+		"vec3d" "min" "-128.000000 256.000000 176.000000"
+	}
+	obj "bspbrush" "#59151"
+	{
+		obj "surface" "#59157"
+		{
+			"ref" "plane" "#50273"
+		}
+		obj "surface" "#59156"
+		{
+			"ref" "plane" "#50143"
+		}
+		obj "surface" "#59155"
+		{
+			"ref" "plane" "#50231"
+		}
+		obj "surface" "#59154"
+		{
+			"ref" "plane" "#50233"
+		}
+		obj "surface" "#59153"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59152"
+		{
+			"ref" "plane" "#50241"
+		}
+		"vec3d" "max" "384.000000 264.000000 208.000000"
+		"vec3d" "min" "128.000000 256.000000 176.000000"
+	}
+	obj "bspbrush" "#59144"
+	{
+		obj "surface" "#59150"
+		{
+			"ref" "plane" "#50274"
+		}
+		obj "surface" "#59149"
+		{
+			"ref" "plane" "#50143"
+		}
+		obj "surface" "#59148"
+		{
+			"ref" "plane" "#50231"
+		}
+		obj "surface" "#59147"
+		{
+			"ref" "plane" "#50233"
+		}
+		obj "surface" "#59146"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59145"
+		{
+			"ref" "plane" "#50241"
+		}
+		"vec3d" "max" "384.000000 288.000000 208.000000"
+		"vec3d" "min" "128.000000 264.000000 176.000000"
+	}
+	obj "bspbrush" "#59135"
+	{
+		obj "surface" "#59141"
+		{
+			"ref" "plane" "#50234"
+		}
+		obj "surface" "#59140"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59139"
+		{
+			"ref" "plane" "#50135"
+		}
+		obj "surface" "#59138"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59137"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#59136"
+		{
+			"ref" "plane" "#50238"
+		}
+		"vec3d" "max" "-384.000000 288.000000 384.000000"
+		"vec3d" "min" "-416.000000 256.000000 208.000000"
+	}
+	obj "bspbrush" "#59124"
+	{
+		obj "surface" "#59130"
+		{
+			"ref" "plane" "#50234"
+		}
+		obj "surface" "#59129"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59128"
+		{
+			"ref" "plane" "#50273"
+		}
+		obj "surface" "#59127"
+		{
+			"ref" "plane" "#50395"
+		}
+		obj "surface" "#59126"
+		{
+			"ref" "plane" "#50314"
+		}
+		obj "surface" "#59125"
+		{
+			"ref" "plane" "#50359"
+		}
+		"vec3d" "max" "-171.416245 264.000000 217.868622"
+		"vec3d" "min" "-212.585938 256.000000 208.000000"
+	}
+	obj "bspbrush" "#59111"
+	{
+		obj "surface" "#59117"
+		{
+			"ref" "plane" "#50234"
+		}
+		obj "surface" "#59116"
+		{
+			"ref" "plane" "#50270"
+		}
+		obj "surface" "#59115"
+		{
+			"ref" "plane" "#50274"
+		}
+		obj "surface" "#59114"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59113"
+		{
+			"ref" "plane" "#50370"
+		}
+		obj "surface" "#59112"
+		{
+			"ref" "plane" "#50372"
+		}
+		"vec3d" "max" "-156.000000 288.000000 228.000000"
+		"vec3d" "min" "-228.000000 264.000000 208.000000"
+	}
+	obj "bspbrush" "#59098"
+	{
+		obj "surface" "#59104"
+		{
+			"ref" "plane" "#50234"
+		}
+		obj "surface" "#59103"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59102"
+		{
+			"ref" "plane" "#50273"
+		}
+		obj "surface" "#59101"
+		{
+			"ref" "plane" "#50312"
+		}
+		obj "surface" "#59100"
+		{
+			"ref" "plane" "#50314"
+		}
+		obj "surface" "#59099"
+		{
+			"ref" "plane" "#50317"
+		}
+		"vec3d" "max" "212.583649 264.000000 217.868622"
+		"vec3d" "min" "171.414062 256.000000 208.000000"
+	}
+	obj "bspbrush" "#59084"
+	{
+		obj "surface" "#59090"
+		{
+			"ref" "plane" "#50234"
+		}
+		obj "surface" "#59089"
+		{
+			"ref" "plane" "#50270"
+		}
+		obj "surface" "#59088"
+		{
+			"ref" "plane" "#50274"
+		}
+		obj "surface" "#59087"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59086"
+		{
+			"ref" "plane" "#50278"
+		}
+		obj "surface" "#59085"
+		{
+			"ref" "plane" "#50280"
+		}
+		"vec3d" "max" "228.000000 288.000000 228.000000"
+		"vec3d" "min" "156.000000 264.000000 208.000000"
+	}
+	obj "bspbrush" "#59071"
+	{
+		obj "surface" "#59077"
+		{
+			"ref" "plane" "#50234"
+		}
+		obj "surface" "#59076"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#59075"
+		{
+			"ref" "plane" "#50135"
+		}
+		obj "surface" "#59074"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#59073"
+		{
+			"ref" "plane" "#50242"
+		}
+		obj "surface" "#59072"
+		{
+			"ref" "plane" "#50600"
+		}
+		"vec3d" "max" "416.000000 288.000000 384.000000"
+		"vec3d" "min" "384.000000 256.000000 208.000000"
+	}
+	obj "bspbrush" "#59059"
+	{
+		obj "surface" "#59065"
+		{
+			"ref" "plane" "#50150"
+		}
+		obj "surface" "#59064"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59063"
+		{
+			"ref" "plane" "#50220"
+		}
+		obj "surface" "#59062"
+		{
+			"ref" "plane" "#50649"
+		}
+		obj "surface" "#59061"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#59060"
+		{
+			"ref" "plane" "#50135"
+		}
+		"vec3d" "max" "-128.000000 320.000000 384.000000"
+		"vec3d" "min" "-416.000000 288.000000 166.131378"
+	}
+	obj "bspbrush" "#59052"
+	{
+		obj "surface" "#59058"
+		{
+			"ref" "plane" "#50142"
+		}
+		obj "surface" "#59057"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#59056"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59055"
+		{
+			"ref" "plane" "#50220"
+		}
+		obj "surface" "#59054"
+		{
+			"ref" "plane" "#50649"
+		}
+		obj "surface" "#59053"
+		{
+			"ref" "plane" "#50135"
+		}
+		"vec3d" "max" "128.000000 320.000000 384.000000"
+		"vec3d" "min" "-128.000000 288.000000 166.131378"
+	}
+	obj "bspbrush" "#59045"
+	{
+		obj "surface" "#59051"
+		{
+			"ref" "plane" "#50143"
+		}
+		obj "surface" "#59050"
+		{
+			"ref" "plane" "#50302"
+		}
+		obj "surface" "#59049"
+		{
+			"ref" "plane" "#50220"
+		}
+		obj "surface" "#59048"
+		{
+			"ref" "plane" "#50649"
+		}
+		obj "surface" "#59047"
+		{
+			"ref" "plane" "#50600"
+		}
+		obj "surface" "#59046"
+		{
+			"ref" "plane" "#50135"
+		}
+		"vec3d" "max" "416.000000 320.000000 384.000000"
+		"vec3d" "min" "128.000000 288.000000 166.131378"
+	}
+	obj "bspbrush" "#59035"
+	{
+		obj "surface" "#59041"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#59040"
+		{
+			"ref" "plane" "#50127"
+		}
+		obj "surface" "#59039"
+		{
+			"ref" "plane" "#50028"
+		}
+		obj "surface" "#59038"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#59037"
+		{
+			"ref" "plane" "#50142"
+		}
+		obj "surface" "#59036"
+		{
+			"ref" "plane" "#50136"
+		}
+		"vec3d" "max" "128.000000 0.000000 416.000000"
+		"vec3d" "min" "-128.000000 -32.000000 384.000000"
+	}
+	obj "bspbrush" "#59028"
+	{
+		obj "surface" "#59034"
+		{
+			"ref" "plane" "#50616"
+		}
+		obj "surface" "#59033"
+		{
+			"ref" "plane" "#50080"
+		}
+		obj "surface" "#59032"
+		{
+			"ref" "plane" "#50127"
+		}
+		obj "surface" "#59031"
+		{
+			"ref" "plane" "#50028"
+		}
+		obj "surface" "#59030"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#59029"
+		{
+			"ref" "plane" "#50142"
+		}
+		"vec3d" "max" "128.000000 0.000000 480.000000"
+		"vec3d" "min" "-128.000000 -32.000000 416.000000"
+	}
+	obj "bspbrush" "#59021"
+	{
+		obj "surface" "#59027"
+		{
+			"ref" "plane" "#50036"
+		}
+		obj "surface" "#59026"
+		{
+			"ref" "plane" "#50081"
+		}
+		obj "surface" "#59025"
+		{
+			"ref" "plane" "#50127"
+		}
+		obj "surface" "#59024"
+		{
+			"ref" "plane" "#50028"
+		}
+		obj "surface" "#59023"
+		{
+			"ref" "plane" "#50063"
+		}
+		obj "surface" "#59022"
+		{
+			"ref" "plane" "#50054"
+		}
+		"vec3d" "max" "288.000000 0.000000 512.000000"
+		"vec3d" "min" "-288.000000 -32.000000 480.000000"
+	}
+	obj "bspbrush" "#59013"
+	{
+		obj "surface" "#59019"
+		{
+			"ref" "plane" "#50369"
+		}
+		obj "surface" "#59018"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#59017"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#59016"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#59015"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#59014"
+		{
+			"ref" "plane" "#50084"
+		}
+		"vec3d" "max" "-228.000000 160.000000 416.000000"
+		"vec3d" "min" "-416.000000 -0.000000 384.000000"
+	}
+	obj "bspbrush" "#59006"
+	{
+		obj "surface" "#59012"
+		{
+			"ref" "plane" "#50370"
+		}
+		obj "surface" "#59011"
+		{
+			"ref" "plane" "#50150"
+		}
+		obj "surface" "#59010"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#59009"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#59008"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#59007"
+		{
+			"ref" "plane" "#50084"
+		}
+		"vec3d" "max" "-128.000000 160.000000 416.000000"
+		"vec3d" "min" "-228.000000 -0.000000 384.000000"
+	}
+	obj "bspbrush" "#58999"
+	{
+		obj "surface" "#59005"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#59004"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#59003"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#59002"
+		{
+			"ref" "plane" "#50084"
+		}
+		obj "surface" "#59001"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#59000"
+		{
+			"ref" "plane" "#50088"
+		}
+		"vec3d" "max" "-96.000000 160.000000 416.000000"
+		"vec3d" "min" "-128.000000 0.000000 384.000000"
+	}
+	obj "bspbrush" "#58992"
+	{
+		obj "surface" "#58998"
+		{
+			"ref" "plane" "#50616"
+		}
+		obj "surface" "#58997"
+		{
+			"ref" "plane" "#50080"
+		}
+		obj "surface" "#58996"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#58995"
+		{
+			"ref" "plane" "#50084"
+		}
+		obj "surface" "#58994"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#58993"
+		{
+			"ref" "plane" "#50088"
+		}
+		"vec3d" "max" "-96.000000 160.000000 480.000000"
+		"vec3d" "min" "-128.000000 0.000000 416.000000"
+	}
+	obj "bspbrush" "#58985"
+	{
+		obj "surface" "#58991"
+		{
+			"ref" "plane" "#50084"
+		}
+		obj "surface" "#58990"
+		{
+			"ref" "plane" "#50150"
+		}
+		obj "surface" "#58989"
+		{
+			"ref" "plane" "#50081"
+		}
+		obj "surface" "#58988"
+		{
+			"ref" "plane" "#50036"
+		}
+		obj "surface" "#58987"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#58986"
+		{
+			"ref" "plane" "#50063"
+		}
+		"vec3d" "max" "-128.000000 160.000000 512.000000"
+		"vec3d" "min" "-288.000000 -0.000000 480.000000"
+	}
+	obj "bspbrush" "#58978"
+	{
+		obj "surface" "#58984"
+		{
+			"ref" "plane" "#50084"
+		}
+		obj "surface" "#58983"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#58982"
+		{
+			"ref" "plane" "#50081"
+		}
+		obj "surface" "#58981"
+		{
+			"ref" "plane" "#50036"
+		}
+		obj "surface" "#58980"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#58979"
+		{
+			"ref" "plane" "#50088"
+		}
+		"vec3d" "max" "-96.000000 160.000000 512.000000"
+		"vec3d" "min" "-128.000000 -0.000000 480.000000"
+	}
+	obj "bspbrush" "#58969"
+	{
+		obj "surface" "#58975"
+		{
+			"ref" "plane" "#50084"
+		}
+		obj "surface" "#58974"
+		{
+			"ref" "plane" "#50142"
+		}
+		obj "surface" "#58973"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#58972"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#58971"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#58970"
+		{
+			"ref" "plane" "#50092"
+		}
+		"vec3d" "max" "128.000000 160.000000 416.000000"
+		"vec3d" "min" "96.000000 -0.000000 384.000000"
+	}
+	obj "bspbrush" "#58962"
+	{
+		obj "surface" "#58968"
+		{
+			"ref" "plane" "#50280"
+		}
+		obj "surface" "#58967"
+		{
+			"ref" "plane" "#50143"
+		}
+		obj "surface" "#58966"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#58965"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#58964"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#58963"
+		{
+			"ref" "plane" "#50084"
+		}
+		"vec3d" "max" "228.000000 160.000000 416.000000"
+		"vec3d" "min" "128.000000 -0.000000 384.000000"
+	}
+	obj "bspbrush" "#58955"
+	{
+		obj "surface" "#58961"
+		{
+			"ref" "plane" "#50281"
+		}
+		obj "surface" "#58960"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#58959"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#58958"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#58957"
+		{
+			"ref" "plane" "#50600"
+		}
+		obj "surface" "#58956"
+		{
+			"ref" "plane" "#50084"
+		}
+		"vec3d" "max" "416.000000 160.000000 416.000000"
+		"vec3d" "min" "228.000000 -0.000000 384.000000"
+	}
+	obj "bspbrush" "#58948"
+	{
+		obj "surface" "#58954"
+		{
+			"ref" "plane" "#50616"
+		}
+		obj "surface" "#58953"
+		{
+			"ref" "plane" "#50080"
+		}
+		obj "surface" "#58952"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#58951"
+		{
+			"ref" "plane" "#50084"
+		}
+		obj "surface" "#58950"
+		{
+			"ref" "plane" "#50092"
+		}
+		obj "surface" "#58949"
+		{
+			"ref" "plane" "#50142"
+		}
+		"vec3d" "max" "128.000000 160.000000 480.000000"
+		"vec3d" "min" "96.000000 0.000000 416.000000"
+	}
+	obj "bspbrush" "#58941"
+	{
+		obj "surface" "#58947"
+		{
+			"ref" "plane" "#50084"
+		}
+		obj "surface" "#58946"
+		{
+			"ref" "plane" "#50081"
+		}
+		obj "surface" "#58945"
+		{
+			"ref" "plane" "#50036"
+		}
+		obj "surface" "#58944"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#58943"
+		{
+			"ref" "plane" "#50092"
+		}
+		obj "surface" "#58942"
+		{
+			"ref" "plane" "#50054"
+		}
+		"vec3d" "max" "288.000000 160.000000 512.000000"
+		"vec3d" "min" "96.000000 0.000000 480.000000"
+	}
+	obj "bspbrush" "#58930"
+	{
+		obj "surface" "#58936"
+		{
+			"ref" "plane" "#50085"
+		}
+		obj "surface" "#58935"
+		{
+			"ref" "plane" "#50081"
+		}
+		obj "surface" "#58934"
+		{
+			"ref" "plane" "#50036"
+		}
+		obj "surface" "#58933"
+		{
+			"ref" "plane" "#50046"
+		}
+		obj "surface" "#58932"
+		{
+			"ref" "plane" "#50092"
+		}
+		obj "surface" "#58931"
+		{
+			"ref" "plane" "#50054"
+		}
+		"vec3d" "max" "288.000000 224.000000 512.000000"
+		"vec3d" "min" "96.000000 160.000000 480.000000"
+	}
+	obj "bspbrush" "#58923"
+	{
+		obj "surface" "#58929"
+		{
+			"ref" "plane" "#50191"
+		}
+		obj "surface" "#58928"
+		{
+			"ref" "plane" "#50081"
+		}
+		obj "surface" "#58927"
+		{
+			"ref" "plane" "#50036"
+		}
+		obj "surface" "#58926"
+		{
+			"ref" "plane" "#50046"
+		}
+		obj "surface" "#58925"
+		{
+			"ref" "plane" "#50089"
+		}
+		obj "surface" "#58924"
+		{
+			"ref" "plane" "#50091"
+		}
+		"vec3d" "max" "96.000000 224.000000 512.000000"
+		"vec3d" "min" "-96.000000 192.000000 480.000000"
+	}
+	obj "bspbrush" "#58916"
+	{
+		obj "surface" "#58922"
+		{
+			"ref" "plane" "#50191"
+		}
+		obj "surface" "#58921"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#58920"
+		{
+			"ref" "plane" "#50081"
+		}
+		obj "surface" "#58919"
+		{
+			"ref" "plane" "#50036"
+		}
+		obj "surface" "#58918"
+		{
+			"ref" "plane" "#50046"
+		}
+		obj "surface" "#58917"
+		{
+			"ref" "plane" "#50088"
+		}
+		"vec3d" "max" "-96.000000 224.000000 512.000000"
+		"vec3d" "min" "-128.000000 192.000000 480.000000"
+	}
+	obj "bspbrush" "#58909"
+	{
+		obj "surface" "#58915"
+		{
+			"ref" "plane" "#50036"
+		}
+		obj "surface" "#58914"
+		{
+			"ref" "plane" "#50616"
+		}
+		obj "surface" "#58913"
+		{
+			"ref" "plane" "#50091"
+		}
+		obj "surface" "#58912"
+		{
+			"ref" "plane" "#50085"
+		}
+		obj "surface" "#58911"
+		{
+			"ref" "plane" "#50190"
+		}
+		obj "surface" "#58910"
+		{
+			"ref" "plane" "#50151"
+		}
+		"vec3d" "max" "96.000000 192.000000 512.000000"
+		"vec3d" "min" "-128.000000 160.000000 416.000000"
+	}
+	obj "bspbrush" "#58902"
+	{
+		obj "surface" "#58908"
+		{
+			"ref" "plane" "#50085"
+		}
+		obj "surface" "#58907"
+		{
+			"ref" "plane" "#50150"
+		}
+		obj "surface" "#58906"
+		{
+			"ref" "plane" "#50081"
+		}
+		obj "surface" "#58905"
+		{
+			"ref" "plane" "#50036"
+		}
+		obj "surface" "#58904"
+		{
+			"ref" "plane" "#50046"
+		}
+		obj "surface" "#58903"
+		{
+			"ref" "plane" "#50063"
+		}
+		"vec3d" "max" "-128.000000 224.000000 512.000000"
+		"vec3d" "min" "-288.000000 160.000000 480.000000"
+	}
+	obj "bspbrush" "#58895"
+	{
+		obj "surface" "#58901"
+		{
+			"ref" "plane" "#50281"
+		}
+		obj "surface" "#58900"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#58899"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#58898"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#58897"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#58896"
+		{
+			"ref" "plane" "#50600"
+		}
+		"vec3d" "max" "416.000000 288.000000 416.000000"
+		"vec3d" "min" "228.000000 256.000000 384.000000"
+	}
+	obj "bspbrush" "#58888"
+	{
+		obj "surface" "#58894"
+		{
+			"ref" "plane" "#50280"
+		}
+		obj "surface" "#58893"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#58892"
+		{
+			"ref" "plane" "#50143"
+		}
+		obj "surface" "#58891"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#58890"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#58889"
+		{
+			"ref" "plane" "#50219"
+		}
+		"vec3d" "max" "228.000000 288.000000 416.000000"
+		"vec3d" "min" "128.000000 256.000000 384.000000"
+	}
+	obj "bspbrush" "#58881"
+	{
+		obj "surface" "#58887"
+		{
+			"ref" "plane" "#50281"
+		}
+		obj "surface" "#58886"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#58885"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#58884"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#58883"
+		{
+			"ref" "plane" "#50600"
+		}
+		obj "surface" "#58882"
+		{
+			"ref" "plane" "#50085"
+		}
+		"vec3d" "max" "416.000000 256.000000 416.000000"
+		"vec3d" "min" "228.000000 160.000000 384.000000"
+	}
+	obj "bspbrush" "#58874"
+	{
+		obj "surface" "#58880"
+		{
+			"ref" "plane" "#50280"
+		}
+		obj "surface" "#58879"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#58878"
+		{
+			"ref" "plane" "#50143"
+		}
+		obj "surface" "#58877"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#58876"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#58875"
+		{
+			"ref" "plane" "#50085"
+		}
+		"vec3d" "max" "228.000000 256.000000 416.000000"
+		"vec3d" "min" "128.000000 160.000000 384.000000"
+	}
+	obj "bspbrush" "#58867"
+	{
+		obj "surface" "#58873"
+		{
+			"ref" "plane" "#50085"
+		}
+		obj "surface" "#58872"
+		{
+			"ref" "plane" "#50142"
+		}
+		obj "surface" "#58871"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#58870"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#58869"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#58868"
+		{
+			"ref" "plane" "#50092"
+		}
+		"vec3d" "max" "128.000000 288.000000 416.000000"
+		"vec3d" "min" "96.000000 160.000000 384.000000"
+	}
+	obj "bspbrush" "#58860"
+	{
+		obj "surface" "#58866"
+		{
+			"ref" "plane" "#50191"
+		}
+		obj "surface" "#58865"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#58864"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#58863"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#58862"
+		{
+			"ref" "plane" "#50089"
+		}
+		obj "surface" "#58861"
+		{
+			"ref" "plane" "#50091"
+		}
+		"vec3d" "max" "96.000000 288.000000 416.000000"
+		"vec3d" "min" "-96.000000 192.000000 384.000000"
+	}
+	obj "bspbrush" "#58853"
+	{
+		obj "surface" "#58859"
+		{
+			"ref" "plane" "#50191"
+		}
+		obj "surface" "#58858"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#58857"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#58856"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#58855"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#58854"
+		{
+			"ref" "plane" "#50088"
+		}
+		"vec3d" "max" "-96.000000 288.000000 416.000000"
+		"vec3d" "min" "-128.000000 192.000000 384.000000"
+	}
+	obj "bspbrush" "#58846"
+	{
+		obj "surface" "#58852"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#58851"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#58850"
+		{
+			"ref" "plane" "#50091"
+		}
+		obj "surface" "#58849"
+		{
+			"ref" "plane" "#50085"
+		}
+		obj "surface" "#58848"
+		{
+			"ref" "plane" "#50190"
+		}
+		obj "surface" "#58847"
+		{
+			"ref" "plane" "#50151"
+		}
+		"vec3d" "max" "96.000000 192.000000 416.000000"
+		"vec3d" "min" "-128.000000 160.000000 384.000000"
+	}
+	obj "bspbrush" "#58839"
+	{
+		obj "surface" "#58845"
+		{
+			"ref" "plane" "#50370"
+		}
+		obj "surface" "#58844"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#58843"
+		{
+			"ref" "plane" "#50150"
+		}
+		obj "surface" "#58842"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#58841"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#58840"
+		{
+			"ref" "plane" "#50219"
+		}
+		"vec3d" "max" "-128.000000 288.000000 416.000000"
+		"vec3d" "min" "-228.000000 256.000000 384.000000"
+	}
+	obj "bspbrush" "#58832"
+	{
+		obj "surface" "#58838"
+		{
+			"ref" "plane" "#50369"
+		}
+		obj "surface" "#58837"
+		{
+			"ref" "plane" "#50116"
+		}
+		obj "surface" "#58836"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#58835"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#58834"
+		{
+			"ref" "plane" "#50219"
+		}
+		obj "surface" "#58833"
+		{
+			"ref" "plane" "#50609"
+		}
+		"vec3d" "max" "-228.000000 288.000000 416.000000"
+		"vec3d" "min" "-416.000000 256.000000 384.000000"
+	}
+	obj "bspbrush" "#58825"
+	{
+		obj "surface" "#58831"
+		{
+			"ref" "plane" "#50370"
+		}
+		obj "surface" "#58830"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#58829"
+		{
+			"ref" "plane" "#50150"
+		}
+		obj "surface" "#58828"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#58827"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#58826"
+		{
+			"ref" "plane" "#50085"
+		}
+		"vec3d" "max" "-128.000000 256.000000 416.000000"
+		"vec3d" "min" "-228.000000 160.000000 384.000000"
+	}
+	obj "bspbrush" "#58818"
+	{
+		obj "surface" "#58824"
+		{
+			"ref" "plane" "#50369"
+		}
+		obj "surface" "#58823"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#58822"
+		{
+			"ref" "plane" "#50136"
+		}
+		obj "surface" "#58821"
+		{
+			"ref" "plane" "#50615"
+		}
+		obj "surface" "#58820"
+		{
+			"ref" "plane" "#50609"
+		}
+		obj "surface" "#58819"
+		{
+			"ref" "plane" "#50085"
+		}
+		"vec3d" "max" "-228.000000 256.000000 416.000000"
+		"vec3d" "min" "-416.000000 160.000000 384.000000"
+	}
+	obj "bspbrush" "#58809"
+	{
+		obj "surface" "#58815"
+		{
+			"ref" "plane" "#50156"
+		}
+		obj "surface" "#58814"
+		{
+			"ref" "plane" "#50037"
+		}
+		obj "surface" "#58813"
+		{
+			"ref" "plane" "#50127"
+		}
+		obj "surface" "#58812"
+		{
+			"ref" "plane" "#50028"
+		}
+		obj "surface" "#58811"
+		{
+			"ref" "plane" "#50063"
+		}
+		obj "surface" "#58810"
+		{
+			"ref" "plane" "#50091"
+		}
+		"vec3d" "max" "96.000000 0.000000 544.000000"
+		"vec3d" "min" "-288.000000 -32.000000 512.000000"
+	}
+	obj "bspbrush" "#58801"
+	{
+		obj "surface" "#58807"
+		{
+			"ref" "plane" "#50156"
+		}
+		obj "surface" "#58806"
+		{
+			"ref" "plane" "#50037"
+		}
+		obj "surface" "#58805"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#58804"
+		{
+			"ref" "plane" "#50046"
+		}
+		obj "surface" "#58803"
+		{
+			"ref" "plane" "#50063"
+		}
+		obj "surface" "#58802"
+		{
+			"ref" "plane" "#50065"
+		}
+		"vec3d" "max" "-256.000000 224.000000 544.000000"
+		"vec3d" "min" "-288.000000 0.000000 512.000000"
+	}
+	obj "bspbrush" "#58791"
+	{
+		obj "surface" "#58797"
+		{
+			"ref" "plane" "#50037"
+		}
+		obj "surface" "#58796"
+		{
+			"ref" "plane" "#50156"
+		}
+		obj "surface" "#58795"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#58794"
+		{
+			"ref" "plane" "#50084"
+		}
+		obj "surface" "#58793"
+		{
+			"ref" "plane" "#50151"
+		}
+		obj "surface" "#58792"
+		{
+			"ref" "plane" "#50088"
+		}
+		"vec3d" "max" "-96.000000 160.000000 544.000000"
+		"vec3d" "min" "-128.000000 0.000000 512.000000"
+	}
+	obj "bspbrush" "#58781"
+	{
+		obj "surface" "#58787"
+		{
+			"ref" "plane" "#50037"
+		}
+		obj "surface" "#58786"
+		{
+			"ref" "plane" "#50091"
+		}
+		obj "surface" "#58785"
+		{
+			"ref" "plane" "#50156"
+		}
+		obj "surface" "#58784"
+		{
+			"ref" "plane" "#50085"
+		}
+		obj "surface" "#58783"
+		{
+			"ref" "plane" "#50190"
+		}
+		obj "surface" "#58782"
+		{
+			"ref" "plane" "#50151"
+		}
+		"vec3d" "max" "96.000000 192.000000 544.000000"
+		"vec3d" "min" "-128.000000 160.000000 512.000000"
+	}
+	obj "bspbrush" "#58769"
+	{
+		obj "surface" "#58775"
+		{
+			"ref" "plane" "#50037"
+		}
+		obj "surface" "#58774"
+		{
+			"ref" "plane" "#50047"
+		}
+		obj "surface" "#58773"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#58772"
+		{
+			"ref" "plane" "#50063"
+		}
+		obj "surface" "#58771"
+		{
+			"ref" "plane" "#50091"
+		}
+		obj "surface" "#58770"
+		{
+			"ref" "plane" "#50156"
+		}
+		"vec3d" "max" "96.000000 256.000000 544.000000"
+		"vec3d" "min" "-288.000000 224.000000 512.000000"
+	}
+	obj "bspbrush" "#58759"
+	{
+		obj "surface" "#58765"
+		{
+			"ref" "plane" "#50157"
+		}
+		obj "surface" "#58764"
+		{
+			"ref" "plane" "#50071"
+		}
+		obj "surface" "#58763"
+		{
+			"ref" "plane" "#50127"
+		}
+		obj "surface" "#58762"
+		{
+			"ref" "plane" "#50028"
+		}
+		obj "surface" "#58761"
+		{
+			"ref" "plane" "#50063"
+		}
+		obj "surface" "#58760"
+		{
+			"ref" "plane" "#50091"
+		}
+		"vec3d" "max" "96.000000 0.000000 864.000000"
+		"vec3d" "min" "-288.000000 -32.000000 544.000000"
+	}
+	obj "bspbrush" "#58751"
+	{
+		obj "surface" "#58757"
+		{
+			"ref" "plane" "#50157"
+		}
+		obj "surface" "#58756"
+		{
+			"ref" "plane" "#50041"
+		}
+		obj "surface" "#58755"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#58754"
+		{
+			"ref" "plane" "#50046"
+		}
+		obj "surface" "#58753"
+		{
+			"ref" "plane" "#50063"
+		}
+		obj "surface" "#58752"
+		{
+			"ref" "plane" "#50065"
+		}
+		"vec3d" "max" "-256.000000 224.000000 832.000000"
+		"vec3d" "min" "-288.000000 0.000000 544.000000"
+	}
+	obj "bspbrush" "#58735"
+	{
+		obj "surface" "#58745"
+		{
+			"ref" "plane" "#50001"
+		}
+		obj "surface" "#58744"
+		{
+			"ref" "plane" "#50007"
+		}
+		obj "surface" "#58743"
+		{
+			"ref" "plane" "#50011"
+		}
+		obj "surface" "#58742"
+		{
+			"ref" "plane" "#50014"
+		}
+		obj "surface" "#58741"
+		{
+			"ref" "plane" "#50017"
+		}
+		obj "surface" "#58740"
+		{
+			"ref" "plane" "#50019"
+		}
+		obj "surface" "#58739"
+		{
+			"ref" "plane" "#50022"
+		}
+		obj "surface" "#58738"
+		{
+			"ref" "plane" "#50025"
+		}
+		obj "surface" "#58737"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#58736"
+		{
+			"ref" "plane" "#50032"
+		}
+		"vec3d" "max" "48.000259 32.000000 719.999939"
+		"vec3d" "min" "-48.000977 -0.000000 623.998047"
+	}
+	obj "bspbrush" "#58712"
+	{
+		obj "surface" "#58718"
+		{
+			"ref" "plane" "#50091"
+		}
+		obj "surface" "#58717"
+		{
+			"ref" "plane" "#50042"
+		}
+		obj "surface" "#58716"
+		{
+			"ref" "plane" "#50071"
+		}
+		obj "surface" "#58715"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#58714"
+		{
+			"ref" "plane" "#50046"
+		}
+		obj "surface" "#58713"
+		{
+			"ref" "plane" "#50063"
+		}
+		"vec3d" "max" "96.000000 224.000000 864.000000"
+		"vec3d" "min" "-288.000000 -0.000000 832.000000"
+	}
+	obj "bspbrush" "#58703"
+	{
+		obj "surface" "#58709"
+		{
+			"ref" "plane" "#50071"
+		}
+		obj "surface" "#58708"
+		{
+			"ref" "plane" "#50047"
+		}
+		obj "surface" "#58707"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#58706"
+		{
+			"ref" "plane" "#50063"
+		}
+		obj "surface" "#58705"
+		{
+			"ref" "plane" "#50091"
+		}
+		obj "surface" "#58704"
+		{
+			"ref" "plane" "#50157"
+		}
+		"vec3d" "max" "96.000000 256.000000 864.000000"
+		"vec3d" "min" "-288.000000 224.000000 544.000000"
+	}
+	obj "bspbrush" "#58692"
+	{
+		obj "surface" "#58698"
+		{
+			"ref" "plane" "#50037"
+		}
+		obj "surface" "#58697"
+		{
+			"ref" "plane" "#50071"
+		}
+		obj "surface" "#58696"
+		{
+			"ref" "plane" "#50127"
+		}
+		obj "surface" "#58695"
+		{
+			"ref" "plane" "#50028"
+		}
+		obj "surface" "#58694"
+		{
+			"ref" "plane" "#50054"
+		}
+		obj "surface" "#58693"
+		{
+			"ref" "plane" "#50092"
+		}
+		"vec3d" "max" "288.000000 0.000000 864.000000"
+		"vec3d" "min" "96.000000 -32.000000 512.000000"
+	}
+	obj "bspbrush" "#58684"
+	{
+		obj "surface" "#58690"
+		{
+			"ref" "plane" "#50037"
+		}
+		obj "surface" "#58689"
+		{
+			"ref" "plane" "#50156"
+		}
+		obj "surface" "#58688"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#58687"
+		{
+			"ref" "plane" "#50084"
+		}
+		obj "surface" "#58686"
+		{
+			"ref" "plane" "#50092"
+		}
+		obj "surface" "#58685"
+		{
+			"ref" "plane" "#50142"
+		}
+		"vec3d" "max" "128.000000 160.000000 544.000000"
+		"vec3d" "min" "96.000000 0.000000 512.000000"
+	}
+	obj "bspbrush" "#58677"
+	{
+		obj "surface" "#58683"
+		{
+			"ref" "plane" "#50037"
+		}
+		obj "surface" "#58682"
+		{
+			"ref" "plane" "#50092"
+		}
+		obj "surface" "#58681"
+		{
+			"ref" "plane" "#50156"
+		}
+		obj "surface" "#58680"
+		{
+			"ref" "plane" "#50085"
+		}
+		obj "surface" "#58679"
+		{
+			"ref" "plane" "#50190"
+		}
+		obj "surface" "#58678"
+		{
+			"ref" "plane" "#50142"
+		}
+		"vec3d" "max" "128.000000 192.000000 544.000000"
+		"vec3d" "min" "96.000000 160.000000 512.000000"
+	}
+	obj "bspbrush" "#58664"
+	{
+		obj "surface" "#58670"
+		{
+			"ref" "plane" "#50037"
+		}
+		obj "surface" "#58669"
+		{
+			"ref" "plane" "#50041"
+		}
+		obj "surface" "#58668"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#58667"
+		{
+			"ref" "plane" "#50046"
+		}
+		obj "surface" "#58666"
+		{
+			"ref" "plane" "#50050"
+		}
+		obj "surface" "#58665"
+		{
+			"ref" "plane" "#50054"
+		}
+		"vec3d" "max" "288.000000 224.000000 832.000000"
+		"vec3d" "min" "256.000000 0.000000 512.000000"
+	}
+	obj "bspbrush" "#58654"
+	{
+		obj "surface" "#58660"
+		{
+			"ref" "plane" "#50092"
+		}
+		obj "surface" "#58659"
+		{
+			"ref" "plane" "#50042"
+		}
+		obj "surface" "#58658"
+		{
+			"ref" "plane" "#50071"
+		}
+		obj "surface" "#58657"
+		{
+			"ref" "plane" "#50029"
+		}
+		obj "surface" "#58656"
+		{
+			"ref" "plane" "#50046"
+		}
+		obj "surface" "#58655"
+		{
+			"ref" "plane" "#50054"
+		}
+		"vec3d" "max" "288.000000 224.000000 864.000000"
+		"vec3d" "min" "96.000000 -0.000000 832.000000"
+	}
+	obj "bspbrush" "#58645"
+	{
+		obj "surface" "#58651"
+		{
+			"ref" "plane" "#50037"
+		}
+		obj "surface" "#58650"
+		{
+			"ref" "plane" "#50071"
+		}
+		obj "surface" "#58649"
+		{
+			"ref" "plane" "#50047"
+		}
+		obj "surface" "#58648"
+		{
+			"ref" "plane" "#50115"
+		}
+		obj "surface" "#58647"
+		{
+			"ref" "plane" "#50054"
+		}
+		obj "surface" "#58646"
+		{
+			"ref" "plane" "#50092"
+		}
+		"vec3d" "max" "288.000000 256.000000 864.000000"
+		"vec3d" "min" "96.000000 224.000000 512.000000"
+	}
+}

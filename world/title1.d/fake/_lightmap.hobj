@@ -1,0 +1,2145 @@
+obj "lightmaps" "lightmaps0"
+{
+	obj "lightmap" "#55551"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55169"
+		"int" "type" "0"
+		"int" "ofs" "78168"
+	}
+	obj "lightmap" "#55550"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55161"
+		"int" "type" "0"
+		"int" "ofs" "78048"
+	}
+	obj "lightmap" "#55549"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55157"
+		"int" "type" "0"
+		"int" "ofs" "77324"
+	}
+	obj "lightmap" "#55548"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55154"
+		"int" "type" "0"
+		"int" "ofs" "77188"
+	}
+	obj "lightmap" "#55547"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55150"
+		"int" "type" "0"
+		"int" "ofs" "77052"
+	}
+	obj "lightmap" "#55546"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55148"
+		"int" "type" "0"
+		"int" "ofs" "76848"
+	}
+	obj "lightmap" "#55545"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55146"
+		"int" "type" "0"
+		"int" "ofs" "76804"
+	}
+	obj "lightmap" "#55544"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55144"
+		"int" "type" "0"
+		"int" "ofs" "76760"
+	}
+	obj "lightmap" "#55543"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55142"
+		"int" "type" "0"
+		"int" "ofs" "76744"
+	}
+	obj "lightmap" "#55542"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55140"
+		"int" "type" "0"
+		"int" "ofs" "76608"
+	}
+	obj "lightmap" "#55541"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55134"
+		"int" "type" "0"
+		"int" "ofs" "76580"
+	}
+	obj "lightmap" "#55540"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55130"
+		"int" "type" "0"
+		"int" "ofs" "76540"
+	}
+	obj "lightmap" "#55539"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55127"
+		"int" "type" "0"
+		"int" "ofs" "76436"
+	}
+	obj "lightmap" "#55538"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55125"
+		"int" "type" "0"
+		"int" "ofs" "76408"
+	}
+	obj "lightmap" "#55537"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55123"
+		"int" "type" "0"
+		"int" "ofs" "76380"
+	}
+	obj "lightmap" "#55536"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55121"
+		"int" "type" "0"
+		"int" "ofs" "76336"
+	}
+	obj "lightmap" "#55535"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55119"
+		"int" "type" "0"
+		"int" "ofs" "76272"
+	}
+	obj "lightmap" "#55534"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55117"
+		"int" "type" "0"
+		"int" "ofs" "76228"
+	}
+	obj "lightmap" "#55533"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55115"
+		"int" "type" "0"
+		"int" "ofs" "76176"
+	}
+	obj "lightmap" "#55532"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55113"
+		"int" "type" "0"
+		"int" "ofs" "76124"
+	}
+	obj "lightmap" "#55531"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55111"
+		"int" "type" "0"
+		"int" "ofs" "76092"
+	}
+	obj "lightmap" "#55530"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55109"
+		"int" "type" "0"
+		"int" "ofs" "75308"
+	}
+	obj "lightmap" "#55529"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55107"
+		"int" "type" "0"
+		"int" "ofs" "75264"
+	}
+	obj "lightmap" "#55528"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55105"
+		"int" "type" "1"
+		"int" "ofs" "75060"
+	}
+	obj "lightmap" "#55527"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55105"
+		"int" "type" "0"
+		"int" "ofs" "74856"
+	}
+	obj "lightmap" "#55526"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55103"
+		"int" "type" "1"
+		"int" "ofs" "74132"
+	}
+	obj "lightmap" "#55525"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55103"
+		"int" "type" "0"
+		"int" "ofs" "73408"
+	}
+	obj "lightmap" "#55524"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55065"
+		"int" "type" "0"
+		"int" "ofs" "73088"
+	}
+	obj "lightmap" "#55523"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55063"
+		"int" "type" "0"
+		"int" "ofs" "73044"
+	}
+	obj "lightmap" "#55522"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55061"
+		"int" "type" "0"
+		"int" "ofs" "72992"
+	}
+	obj "lightmap" "#55521"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55059"
+		"int" "type" "0"
+		"int" "ofs" "72964"
+	}
+	obj "lightmap" "#55520"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55057"
+		"int" "type" "0"
+		"int" "ofs" "72936"
+	}
+	obj "lightmap" "#55519"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55055"
+		"int" "type" "0"
+		"int" "ofs" "72884"
+	}
+	obj "lightmap" "#55518"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55053"
+		"int" "type" "0"
+		"int" "ofs" "72860"
+	}
+	obj "lightmap" "#55517"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55051"
+		"int" "type" "0"
+		"int" "ofs" "72836"
+	}
+	obj "lightmap" "#55516"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55049"
+		"int" "type" "0"
+		"int" "ofs" "72292"
+	}
+	obj "lightmap" "#55515"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55047"
+		"int" "type" "0"
+		"int" "ofs" "72116"
+	}
+	obj "lightmap" "#55514"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55045"
+		"int" "type" "0"
+		"int" "ofs" "72044"
+	}
+	obj "lightmap" "#55513"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55042"
+		"int" "type" "0"
+		"int" "ofs" "71924"
+	}
+	obj "lightmap" "#55512"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55002"
+		"int" "type" "1"
+		"int" "ofs" "70804"
+	}
+	obj "lightmap" "#55511"
+	{
+		"ref" "source_id" "#55510"
+		"ref" "shape_id" "#55002"
+		"int" "type" "0"
+		"int" "ofs" "69684"
+	}
+	obj "lightmap" "#55509"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55167"
+		"int" "type" "0"
+		"int" "ofs" "69672"
+	}
+	obj "lightmap" "#55508"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55161"
+		"int" "type" "0"
+		"int" "ofs" "69552"
+	}
+	obj "lightmap" "#55507"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55157"
+		"int" "type" "1"
+		"int" "ofs" "68828"
+	}
+	obj "lightmap" "#55506"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55157"
+		"int" "type" "0"
+		"int" "ofs" "68104"
+	}
+	obj "lightmap" "#55505"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55152"
+		"int" "type" "0"
+		"int" "ofs" "67968"
+	}
+	obj "lightmap" "#55504"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55150"
+		"int" "type" "0"
+		"int" "ofs" "67832"
+	}
+	obj "lightmap" "#55503"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55148"
+		"int" "type" "1"
+		"int" "ofs" "67628"
+	}
+	obj "lightmap" "#55502"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55148"
+		"int" "type" "0"
+		"int" "ofs" "67424"
+	}
+	obj "lightmap" "#55501"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55146"
+		"int" "type" "0"
+		"int" "ofs" "67380"
+	}
+	obj "lightmap" "#55500"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55136"
+		"int" "type" "0"
+		"int" "ofs" "67340"
+	}
+	obj "lightmap" "#55499"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55132"
+		"int" "type" "0"
+		"int" "ofs" "67312"
+	}
+	obj "lightmap" "#55498"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55127"
+		"int" "type" "0"
+		"int" "ofs" "67208"
+	}
+	obj "lightmap" "#55497"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55125"
+		"int" "type" "0"
+		"int" "ofs" "67180"
+	}
+	obj "lightmap" "#55496"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55123"
+		"int" "type" "0"
+		"int" "ofs" "67152"
+	}
+	obj "lightmap" "#55495"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55121"
+		"int" "type" "0"
+		"int" "ofs" "67108"
+	}
+	obj "lightmap" "#55494"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55119"
+		"int" "type" "0"
+		"int" "ofs" "67044"
+	}
+	obj "lightmap" "#55493"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55117"
+		"int" "type" "0"
+		"int" "ofs" "67000"
+	}
+	obj "lightmap" "#55492"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55115"
+		"int" "type" "0"
+		"int" "ofs" "66948"
+	}
+	obj "lightmap" "#55491"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55113"
+		"int" "type" "0"
+		"int" "ofs" "66896"
+	}
+	obj "lightmap" "#55490"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55111"
+		"int" "type" "0"
+		"int" "ofs" "66864"
+	}
+	obj "lightmap" "#55489"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55109"
+		"int" "type" "0"
+		"int" "ofs" "66080"
+	}
+	obj "lightmap" "#55488"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55107"
+		"int" "type" "0"
+		"int" "ofs" "66036"
+	}
+	obj "lightmap" "#55487"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55105"
+		"int" "type" "0"
+		"int" "ofs" "65832"
+	}
+	obj "lightmap" "#55486"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55103"
+		"int" "type" "0"
+		"int" "ofs" "65108"
+	}
+	obj "lightmap" "#55485"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55087"
+		"int" "type" "0"
+		"int" "ofs" "65092"
+	}
+	obj "lightmap" "#55484"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55085"
+		"int" "type" "0"
+		"int" "ofs" "64956"
+	}
+	obj "lightmap" "#55483"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55079"
+		"int" "type" "0"
+		"int" "ofs" "64912"
+	}
+	obj "lightmap" "#55482"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55065"
+		"int" "type" "0"
+		"int" "ofs" "64592"
+	}
+	obj "lightmap" "#55481"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55063"
+		"int" "type" "0"
+		"int" "ofs" "64548"
+	}
+	obj "lightmap" "#55480"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55061"
+		"int" "type" "0"
+		"int" "ofs" "64496"
+	}
+	obj "lightmap" "#55479"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55059"
+		"int" "type" "0"
+		"int" "ofs" "64468"
+	}
+	obj "lightmap" "#55478"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55057"
+		"int" "type" "0"
+		"int" "ofs" "64440"
+	}
+	obj "lightmap" "#55477"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55055"
+		"int" "type" "0"
+		"int" "ofs" "64388"
+	}
+	obj "lightmap" "#55476"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55053"
+		"int" "type" "0"
+		"int" "ofs" "64364"
+	}
+	obj "lightmap" "#55475"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55051"
+		"int" "type" "0"
+		"int" "ofs" "64340"
+	}
+	obj "lightmap" "#55474"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55049"
+		"int" "type" "0"
+		"int" "ofs" "63796"
+	}
+	obj "lightmap" "#55473"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55047"
+		"int" "type" "0"
+		"int" "ofs" "63620"
+	}
+	obj "lightmap" "#55472"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55045"
+		"int" "type" "0"
+		"int" "ofs" "63548"
+	}
+	obj "lightmap" "#55471"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55042"
+		"int" "type" "0"
+		"int" "ofs" "63428"
+	}
+	obj "lightmap" "#55470"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55002"
+		"int" "type" "1"
+		"int" "ofs" "62308"
+	}
+	obj "lightmap" "#55469"
+	{
+		"ref" "source_id" "#55468"
+		"ref" "shape_id" "#55002"
+		"int" "type" "0"
+		"int" "ofs" "61188"
+	}
+	obj "lightmap" "#55467"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55161"
+		"int" "type" "0"
+		"int" "ofs" "61068"
+	}
+	obj "lightmap" "#55466"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55159"
+		"int" "type" "1"
+		"int" "ofs" "60920"
+	}
+	obj "lightmap" "#55465"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55159"
+		"int" "type" "0"
+		"int" "ofs" "60772"
+	}
+	obj "lightmap" "#55464"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55152"
+		"int" "type" "0"
+		"int" "ofs" "60636"
+	}
+	obj "lightmap" "#55463"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55150"
+		"int" "type" "0"
+		"int" "ofs" "60500"
+	}
+	obj "lightmap" "#55462"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55148"
+		"int" "type" "0"
+		"int" "ofs" "60296"
+	}
+	obj "lightmap" "#55461"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55144"
+		"int" "type" "0"
+		"int" "ofs" "60252"
+	}
+	obj "lightmap" "#55460"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55075"
+		"int" "type" "1"
+		"int" "ofs" "60224"
+	}
+	obj "lightmap" "#55459"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55075"
+		"int" "type" "0"
+		"int" "ofs" "60196"
+	}
+	obj "lightmap" "#55458"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55069"
+		"int" "type" "1"
+		"int" "ofs" "60168"
+	}
+	obj "lightmap" "#55457"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55069"
+		"int" "type" "0"
+		"int" "ofs" "60140"
+	}
+	obj "lightmap" "#55456"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55067"
+		"int" "type" "1"
+		"int" "ofs" "59668"
+	}
+	obj "lightmap" "#55455"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55067"
+		"int" "type" "0"
+		"int" "ofs" "59196"
+	}
+	obj "lightmap" "#55454"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55063"
+		"int" "type" "0"
+		"int" "ofs" "59152"
+	}
+	obj "lightmap" "#55453"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55061"
+		"int" "type" "0"
+		"int" "ofs" "59100"
+	}
+	obj "lightmap" "#55452"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55057"
+		"int" "type" "0"
+		"int" "ofs" "59072"
+	}
+	obj "lightmap" "#55451"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55055"
+		"int" "type" "0"
+		"int" "ofs" "59020"
+	}
+	obj "lightmap" "#55450"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55053"
+		"int" "type" "0"
+		"int" "ofs" "58996"
+	}
+	obj "lightmap" "#55449"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55049"
+		"int" "type" "0"
+		"int" "ofs" "58452"
+	}
+	obj "lightmap" "#55448"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55047"
+		"int" "type" "0"
+		"int" "ofs" "58276"
+	}
+	obj "lightmap" "#55447"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55002"
+		"int" "type" "1"
+		"int" "ofs" "57156"
+	}
+	obj "lightmap" "#55446"
+	{
+		"ref" "source_id" "#55445"
+		"ref" "shape_id" "#55002"
+		"int" "type" "0"
+		"int" "ofs" "56036"
+	}
+	obj "lightmap" "#55444"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55154"
+		"int" "type" "0"
+		"int" "ofs" "55900"
+	}
+	obj "lightmap" "#55443"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55150"
+		"int" "type" "0"
+		"int" "ofs" "55764"
+	}
+	obj "lightmap" "#55442"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55105"
+		"int" "type" "0"
+		"int" "ofs" "55560"
+	}
+	obj "lightmap" "#55441"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55079"
+		"int" "type" "0"
+		"int" "ofs" "55516"
+	}
+	obj "lightmap" "#55440"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55077"
+		"int" "type" "1"
+		"int" "ofs" "55496"
+	}
+	obj "lightmap" "#55439"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55077"
+		"int" "type" "0"
+		"int" "ofs" "55476"
+	}
+	obj "lightmap" "#55438"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55073"
+		"int" "type" "1"
+		"int" "ofs" "55428"
+	}
+	obj "lightmap" "#55437"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55073"
+		"int" "type" "0"
+		"int" "ofs" "55380"
+	}
+	obj "lightmap" "#55436"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55071"
+		"int" "type" "1"
+		"int" "ofs" "55136"
+	}
+	obj "lightmap" "#55435"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55071"
+		"int" "type" "0"
+		"int" "ofs" "54892"
+	}
+	obj "lightmap" "#55434"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55067"
+		"int" "type" "0"
+		"int" "ofs" "54420"
+	}
+	obj "lightmap" "#55433"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55065"
+		"int" "type" "0"
+		"int" "ofs" "54100"
+	}
+	obj "lightmap" "#55432"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55055"
+		"int" "type" "0"
+		"int" "ofs" "54048"
+	}
+	obj "lightmap" "#55431"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55051"
+		"int" "type" "0"
+		"int" "ofs" "54024"
+	}
+	obj "lightmap" "#55430"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55049"
+		"int" "type" "0"
+		"int" "ofs" "53480"
+	}
+	obj "lightmap" "#55429"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55045"
+		"int" "type" "0"
+		"int" "ofs" "53408"
+	}
+	obj "lightmap" "#55428"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55042"
+		"int" "type" "1"
+		"int" "ofs" "53288"
+	}
+	obj "lightmap" "#55427"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55042"
+		"int" "type" "0"
+		"int" "ofs" "53168"
+	}
+	obj "lightmap" "#55426"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55002"
+		"int" "type" "1"
+		"int" "ofs" "52048"
+	}
+	obj "lightmap" "#55425"
+	{
+		"ref" "source_id" "#55424"
+		"ref" "shape_id" "#55002"
+		"int" "type" "0"
+		"int" "ofs" "50928"
+	}
+	obj "lightmap" "#55423"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55157"
+		"int" "type" "0"
+		"int" "ofs" "50204"
+	}
+	obj "lightmap" "#55422"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55150"
+		"int" "type" "0"
+		"int" "ofs" "50068"
+	}
+	obj "lightmap" "#55421"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55148"
+		"int" "type" "0"
+		"int" "ofs" "49864"
+	}
+	obj "lightmap" "#55420"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55146"
+		"int" "type" "0"
+		"int" "ofs" "49820"
+	}
+	obj "lightmap" "#55419"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55144"
+		"int" "type" "0"
+		"int" "ofs" "49776"
+	}
+	obj "lightmap" "#55418"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55142"
+		"int" "type" "0"
+		"int" "ofs" "49760"
+	}
+	obj "lightmap" "#55417"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55140"
+		"int" "type" "0"
+		"int" "ofs" "49624"
+	}
+	obj "lightmap" "#55416"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55138"
+		"int" "type" "0"
+		"int" "ofs" "49604"
+	}
+	obj "lightmap" "#55415"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55134"
+		"int" "type" "0"
+		"int" "ofs" "49576"
+	}
+	obj "lightmap" "#55414"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55132"
+		"int" "type" "0"
+		"int" "ofs" "49548"
+	}
+	obj "lightmap" "#55413"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55121"
+		"int" "type" "1"
+		"int" "ofs" "49504"
+	}
+	obj "lightmap" "#55412"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55121"
+		"int" "type" "0"
+		"int" "ofs" "49460"
+	}
+	obj "lightmap" "#55411"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55119"
+		"int" "type" "1"
+		"int" "ofs" "49396"
+	}
+	obj "lightmap" "#55410"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55119"
+		"int" "type" "0"
+		"int" "ofs" "49332"
+	}
+	obj "lightmap" "#55409"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55117"
+		"int" "type" "1"
+		"int" "ofs" "49288"
+	}
+	obj "lightmap" "#55408"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55117"
+		"int" "type" "0"
+		"int" "ofs" "49244"
+	}
+	obj "lightmap" "#55407"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55115"
+		"int" "type" "1"
+		"int" "ofs" "49192"
+	}
+	obj "lightmap" "#55406"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55115"
+		"int" "type" "0"
+		"int" "ofs" "49140"
+	}
+	obj "lightmap" "#55405"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55113"
+		"int" "type" "1"
+		"int" "ofs" "49088"
+	}
+	obj "lightmap" "#55404"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55113"
+		"int" "type" "0"
+		"int" "ofs" "49036"
+	}
+	obj "lightmap" "#55403"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55111"
+		"int" "type" "1"
+		"int" "ofs" "49004"
+	}
+	obj "lightmap" "#55402"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55111"
+		"int" "type" "0"
+		"int" "ofs" "48972"
+	}
+	obj "lightmap" "#55401"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55109"
+		"int" "type" "1"
+		"int" "ofs" "48188"
+	}
+	obj "lightmap" "#55400"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55109"
+		"int" "type" "0"
+		"int" "ofs" "47404"
+	}
+	obj "lightmap" "#55399"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55107"
+		"int" "type" "0"
+		"int" "ofs" "47360"
+	}
+	obj "lightmap" "#55398"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55105"
+		"int" "type" "0"
+		"int" "ofs" "47156"
+	}
+	obj "lightmap" "#55397"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55103"
+		"int" "type" "0"
+		"int" "ofs" "46432"
+	}
+	obj "lightmap" "#55396"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55087"
+		"int" "type" "0"
+		"int" "ofs" "46416"
+	}
+	obj "lightmap" "#55395"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55085"
+		"int" "type" "0"
+		"int" "ofs" "46280"
+	}
+	obj "lightmap" "#55394"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55079"
+		"int" "type" "0"
+		"int" "ofs" "46236"
+	}
+	obj "lightmap" "#55393"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55065"
+		"int" "type" "0"
+		"int" "ofs" "45916"
+	}
+	obj "lightmap" "#55392"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55063"
+		"int" "type" "0"
+		"int" "ofs" "45872"
+	}
+	obj "lightmap" "#55391"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55061"
+		"int" "type" "0"
+		"int" "ofs" "45820"
+	}
+	obj "lightmap" "#55390"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55059"
+		"int" "type" "0"
+		"int" "ofs" "45792"
+	}
+	obj "lightmap" "#55389"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55057"
+		"int" "type" "0"
+		"int" "ofs" "45764"
+	}
+	obj "lightmap" "#55388"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55055"
+		"int" "type" "0"
+		"int" "ofs" "45712"
+	}
+	obj "lightmap" "#55387"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55053"
+		"int" "type" "0"
+		"int" "ofs" "45688"
+	}
+	obj "lightmap" "#55386"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55051"
+		"int" "type" "0"
+		"int" "ofs" "45664"
+	}
+	obj "lightmap" "#55385"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55049"
+		"int" "type" "0"
+		"int" "ofs" "45120"
+	}
+	obj "lightmap" "#55384"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55047"
+		"int" "type" "0"
+		"int" "ofs" "44944"
+	}
+	obj "lightmap" "#55383"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55045"
+		"int" "type" "0"
+		"int" "ofs" "44872"
+	}
+	obj "lightmap" "#55382"
+	{
+		"ref" "source_id" "#55381"
+		"ref" "shape_id" "#55002"
+		"int" "type" "0"
+		"int" "ofs" "43752"
+	}
+	obj "lightmap" "#55380"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55157"
+		"int" "type" "0"
+		"int" "ofs" "43028"
+	}
+	obj "lightmap" "#55379"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55150"
+		"int" "type" "0"
+		"int" "ofs" "42892"
+	}
+	obj "lightmap" "#55378"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55148"
+		"int" "type" "0"
+		"int" "ofs" "42688"
+	}
+	obj "lightmap" "#55377"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55146"
+		"int" "type" "0"
+		"int" "ofs" "42644"
+	}
+	obj "lightmap" "#55376"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55144"
+		"int" "type" "0"
+		"int" "ofs" "42600"
+	}
+	obj "lightmap" "#55375"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55142"
+		"int" "type" "0"
+		"int" "ofs" "42584"
+	}
+	obj "lightmap" "#55374"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55140"
+		"int" "type" "0"
+		"int" "ofs" "42448"
+	}
+	obj "lightmap" "#55373"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55138"
+		"int" "type" "0"
+		"int" "ofs" "42428"
+	}
+	obj "lightmap" "#55372"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55127"
+		"int" "type" "0"
+		"int" "ofs" "42324"
+	}
+	obj "lightmap" "#55371"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55125"
+		"int" "type" "0"
+		"int" "ofs" "42296"
+	}
+	obj "lightmap" "#55370"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55123"
+		"int" "type" "0"
+		"int" "ofs" "42268"
+	}
+	obj "lightmap" "#55369"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55115"
+		"int" "type" "0"
+		"int" "ofs" "42216"
+	}
+	obj "lightmap" "#55368"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55113"
+		"int" "type" "0"
+		"int" "ofs" "42164"
+	}
+	obj "lightmap" "#55367"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55111"
+		"int" "type" "0"
+		"int" "ofs" "42132"
+	}
+	obj "lightmap" "#55366"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55109"
+		"int" "type" "0"
+		"int" "ofs" "41348"
+	}
+	obj "lightmap" "#55365"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55107"
+		"int" "type" "0"
+		"int" "ofs" "41304"
+	}
+	obj "lightmap" "#55364"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55105"
+		"int" "type" "0"
+		"int" "ofs" "41100"
+	}
+	obj "lightmap" "#55363"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55103"
+		"int" "type" "0"
+		"int" "ofs" "40376"
+	}
+	obj "lightmap" "#55362"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55087"
+		"int" "type" "0"
+		"int" "ofs" "40360"
+	}
+	obj "lightmap" "#55361"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55085"
+		"int" "type" "0"
+		"int" "ofs" "40224"
+	}
+	obj "lightmap" "#55360"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55079"
+		"int" "type" "0"
+		"int" "ofs" "40180"
+	}
+	obj "lightmap" "#55359"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55065"
+		"int" "type" "0"
+		"int" "ofs" "39860"
+	}
+	obj "lightmap" "#55358"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55063"
+		"int" "type" "0"
+		"int" "ofs" "39816"
+	}
+	obj "lightmap" "#55357"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55061"
+		"int" "type" "0"
+		"int" "ofs" "39764"
+	}
+	obj "lightmap" "#55356"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55059"
+		"int" "type" "0"
+		"int" "ofs" "39736"
+	}
+	obj "lightmap" "#55355"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55057"
+		"int" "type" "0"
+		"int" "ofs" "39708"
+	}
+	obj "lightmap" "#55354"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55055"
+		"int" "type" "0"
+		"int" "ofs" "39656"
+	}
+	obj "lightmap" "#55353"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55053"
+		"int" "type" "0"
+		"int" "ofs" "39632"
+	}
+	obj "lightmap" "#55352"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55051"
+		"int" "type" "0"
+		"int" "ofs" "39608"
+	}
+	obj "lightmap" "#55351"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55049"
+		"int" "type" "0"
+		"int" "ofs" "39064"
+	}
+	obj "lightmap" "#55350"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55047"
+		"int" "type" "0"
+		"int" "ofs" "38888"
+	}
+	obj "lightmap" "#55349"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55045"
+		"int" "type" "0"
+		"int" "ofs" "38816"
+	}
+	obj "lightmap" "#55348"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55042"
+		"int" "type" "0"
+		"int" "ofs" "38696"
+	}
+	obj "lightmap" "#55347"
+	{
+		"ref" "source_id" "#55346"
+		"ref" "shape_id" "#55002"
+		"int" "type" "0"
+		"int" "ofs" "37576"
+	}
+	obj "lightmap" "#55345"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55152"
+		"int" "type" "0"
+		"int" "ofs" "37440"
+	}
+	obj "lightmap" "#55344"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55127"
+		"int" "type" "0"
+		"int" "ofs" "37336"
+	}
+	obj "lightmap" "#55343"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55125"
+		"int" "type" "0"
+		"int" "ofs" "37308"
+	}
+	obj "lightmap" "#55342"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55123"
+		"int" "type" "0"
+		"int" "ofs" "37280"
+	}
+	obj "lightmap" "#55341"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55103"
+		"int" "type" "0"
+		"int" "ofs" "36556"
+	}
+	obj "lightmap" "#55340"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55095"
+		"int" "type" "0"
+		"int" "ofs" "36420"
+	}
+	obj "lightmap" "#55339"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55093"
+		"int" "type" "0"
+		"int" "ofs" "36260"
+	}
+	obj "lightmap" "#55338"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55091"
+		"int" "type" "0"
+		"int" "ofs" "36036"
+	}
+	obj "lightmap" "#55337"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55089"
+		"int" "type" "0"
+		"int" "ofs" "35812"
+	}
+	obj "lightmap" "#55336"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55087"
+		"int" "type" "0"
+		"int" "ofs" "35796"
+	}
+	obj "lightmap" "#55335"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55085"
+		"int" "type" "0"
+		"int" "ofs" "35660"
+	}
+	obj "lightmap" "#55334"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55073"
+		"int" "type" "0"
+		"int" "ofs" "35612"
+	}
+	obj "lightmap" "#55333"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55071"
+		"int" "type" "0"
+		"int" "ofs" "35368"
+	}
+	obj "lightmap" "#55332"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55067"
+		"int" "type" "0"
+		"int" "ofs" "34896"
+	}
+	obj "lightmap" "#55331"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55065"
+		"int" "type" "0"
+		"int" "ofs" "34576"
+	}
+	obj "lightmap" "#55330"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55063"
+		"int" "type" "0"
+		"int" "ofs" "34532"
+	}
+	obj "lightmap" "#55329"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55061"
+		"int" "type" "0"
+		"int" "ofs" "34480"
+	}
+	obj "lightmap" "#55328"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55059"
+		"int" "type" "0"
+		"int" "ofs" "34452"
+	}
+	obj "lightmap" "#55327"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55057"
+		"int" "type" "0"
+		"int" "ofs" "34424"
+	}
+	obj "lightmap" "#55326"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55055"
+		"int" "type" "0"
+		"int" "ofs" "34372"
+	}
+	obj "lightmap" "#55325"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55053"
+		"int" "type" "0"
+		"int" "ofs" "34348"
+	}
+	obj "lightmap" "#55324"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55049"
+		"int" "type" "0"
+		"int" "ofs" "33804"
+	}
+	obj "lightmap" "#55323"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55045"
+		"int" "type" "0"
+		"int" "ofs" "33732"
+	}
+	obj "lightmap" "#55322"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55042"
+		"int" "type" "0"
+		"int" "ofs" "33612"
+	}
+	obj "lightmap" "#55321"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55002"
+		"int" "type" "0"
+		"int" "ofs" "32492"
+	}
+	obj "lightmap" "#55320"
+	{
+		"ref" "source_id" "#55319"
+		"ref" "shape_id" "#55005"
+		"int" "type" "0"
+		"int" "ofs" "32336"
+	}
+	obj "lightmap" "#55318"
+	{
+		"ref" "source_id" "#55315"
+		"ref" "shape_id" "#55036"
+		"int" "type" "0"
+		"int" "ofs" "29032"
+	}
+	obj "lightmap" "#55317"
+	{
+		"ref" "source_id" "#55315"
+		"ref" "shape_id" "#55010"
+		"int" "type" "0"
+		"int" "ofs" "25596"
+	}
+	obj "lightmap" "#55316"
+	{
+		"ref" "source_id" "#55315"
+		"ref" "shape_id" "#55020"
+		"int" "type" "0"
+		"int" "ofs" "22160"
+	}
+	obj "lightmap" "#55314"
+	{
+		"ref" "source_id" "#55311"
+		"ref" "shape_id" "#55036"
+		"int" "type" "0"
+		"int" "ofs" "18856"
+	}
+	obj "lightmap" "#55313"
+	{
+		"ref" "source_id" "#55311"
+		"ref" "shape_id" "#55010"
+		"int" "type" "0"
+		"int" "ofs" "15420"
+	}
+	obj "lightmap" "#55312"
+	{
+		"ref" "source_id" "#55311"
+		"ref" "shape_id" "#55020"
+		"int" "type" "0"
+		"int" "ofs" "11984"
+	}
+	obj "lightmap" "#55310"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55163"
+		"int" "type" "0"
+		"int" "ofs" "11952"
+	}
+	obj "lightmap" "#55309"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55157"
+		"int" "type" "0"
+		"int" "ofs" "11228"
+	}
+	obj "lightmap" "#55308"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55154"
+		"int" "type" "0"
+		"int" "ofs" "11092"
+	}
+	obj "lightmap" "#55307"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55150"
+		"int" "type" "0"
+		"int" "ofs" "10956"
+	}
+	obj "lightmap" "#55306"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55148"
+		"int" "type" "0"
+		"int" "ofs" "10752"
+	}
+	obj "lightmap" "#55305"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55146"
+		"int" "type" "0"
+		"int" "ofs" "10708"
+	}
+	obj "lightmap" "#55304"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55144"
+		"int" "type" "0"
+		"int" "ofs" "10664"
+	}
+	obj "lightmap" "#55303"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55142"
+		"int" "type" "0"
+		"int" "ofs" "10648"
+	}
+	obj "lightmap" "#55302"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55140"
+		"int" "type" "0"
+		"int" "ofs" "10512"
+	}
+	obj "lightmap" "#55301"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55138"
+		"int" "type" "0"
+		"int" "ofs" "10492"
+	}
+	obj "lightmap" "#55300"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55134"
+		"int" "type" "0"
+		"int" "ofs" "10464"
+	}
+	obj "lightmap" "#55299"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55132"
+		"int" "type" "0"
+		"int" "ofs" "10436"
+	}
+	obj "lightmap" "#55298"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55127"
+		"int" "type" "0"
+		"int" "ofs" "10332"
+	}
+	obj "lightmap" "#55297"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55125"
+		"int" "type" "0"
+		"int" "ofs" "10304"
+	}
+	obj "lightmap" "#55296"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55123"
+		"int" "type" "0"
+		"int" "ofs" "10276"
+	}
+	obj "lightmap" "#55295"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55121"
+		"int" "type" "0"
+		"int" "ofs" "10232"
+	}
+	obj "lightmap" "#55294"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55119"
+		"int" "type" "0"
+		"int" "ofs" "10168"
+	}
+	obj "lightmap" "#55293"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55117"
+		"int" "type" "0"
+		"int" "ofs" "10124"
+	}
+	obj "lightmap" "#55292"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55115"
+		"int" "type" "0"
+		"int" "ofs" "10072"
+	}
+	obj "lightmap" "#55291"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55113"
+		"int" "type" "0"
+		"int" "ofs" "10020"
+	}
+	obj "lightmap" "#55290"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55111"
+		"int" "type" "0"
+		"int" "ofs" "9988"
+	}
+	obj "lightmap" "#55289"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55109"
+		"int" "type" "0"
+		"int" "ofs" "9204"
+	}
+	obj "lightmap" "#55288"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55107"
+		"int" "type" "0"
+		"int" "ofs" "9160"
+	}
+	obj "lightmap" "#55287"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55105"
+		"int" "type" "0"
+		"int" "ofs" "8956"
+	}
+	obj "lightmap" "#55286"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55103"
+		"int" "type" "0"
+		"int" "ofs" "8232"
+	}
+	obj "lightmap" "#55285"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55087"
+		"int" "type" "0"
+		"int" "ofs" "8216"
+	}
+	obj "lightmap" "#55284"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55085"
+		"int" "type" "0"
+		"int" "ofs" "8080"
+	}
+	obj "lightmap" "#55283"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55079"
+		"int" "type" "0"
+		"int" "ofs" "8036"
+	}
+	obj "lightmap" "#55282"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55077"
+		"int" "type" "0"
+		"int" "ofs" "8016"
+	}
+	obj "lightmap" "#55281"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55075"
+		"int" "type" "0"
+		"int" "ofs" "7988"
+	}
+	obj "lightmap" "#55280"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55073"
+		"int" "type" "0"
+		"int" "ofs" "7940"
+	}
+	obj "lightmap" "#55279"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55071"
+		"int" "type" "0"
+		"int" "ofs" "7696"
+	}
+	obj "lightmap" "#55278"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55069"
+		"int" "type" "0"
+		"int" "ofs" "7668"
+	}
+	obj "lightmap" "#55277"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55067"
+		"int" "type" "0"
+		"int" "ofs" "7196"
+	}
+	obj "lightmap" "#55276"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55065"
+		"int" "type" "0"
+		"int" "ofs" "6876"
+	}
+	obj "lightmap" "#55275"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55063"
+		"int" "type" "0"
+		"int" "ofs" "6832"
+	}
+	obj "lightmap" "#55274"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55061"
+		"int" "type" "0"
+		"int" "ofs" "6780"
+	}
+	obj "lightmap" "#55273"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55059"
+		"int" "type" "0"
+		"int" "ofs" "6752"
+	}
+	obj "lightmap" "#55272"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55057"
+		"int" "type" "0"
+		"int" "ofs" "6724"
+	}
+	obj "lightmap" "#55271"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55055"
+		"int" "type" "0"
+		"int" "ofs" "6672"
+	}
+	obj "lightmap" "#55270"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55053"
+		"int" "type" "0"
+		"int" "ofs" "6648"
+	}
+	obj "lightmap" "#55269"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55051"
+		"int" "type" "0"
+		"int" "ofs" "6624"
+	}
+	obj "lightmap" "#55268"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55049"
+		"int" "type" "0"
+		"int" "ofs" "6080"
+	}
+	obj "lightmap" "#55267"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55047"
+		"int" "type" "0"
+		"int" "ofs" "5904"
+	}
+	obj "lightmap" "#55266"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55045"
+		"int" "type" "0"
+		"int" "ofs" "5832"
+	}
+	obj "lightmap" "#55265"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55042"
+		"int" "type" "0"
+		"int" "ofs" "5712"
+	}
+	obj "lightmap" "#55264"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55002"
+		"int" "type" "0"
+		"int" "ofs" "4592"
+	}
+	obj "lightmap" "#55263"
+	{
+		"ref" "source_id" "#55262"
+		"ref" "shape_id" "#55005"
+		"int" "type" "0"
+		"int" "ofs" "4436"
+	}
+	obj "lightmap" "#55261"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55142"
+		"int" "type" "0"
+		"int" "ofs" "4420"
+	}
+	obj "lightmap" "#55260"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55140"
+		"int" "type" "0"
+		"int" "ofs" "4284"
+	}
+	obj "lightmap" "#55259"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55127"
+		"int" "type" "0"
+		"int" "ofs" "4180"
+	}
+	obj "lightmap" "#55258"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55125"
+		"int" "type" "0"
+		"int" "ofs" "4152"
+	}
+	obj "lightmap" "#55257"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55123"
+		"int" "type" "0"
+		"int" "ofs" "4124"
+	}
+	obj "lightmap" "#55256"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55095"
+		"int" "type" "0"
+		"int" "ofs" "3988"
+	}
+	obj "lightmap" "#55255"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55093"
+		"int" "type" "0"
+		"int" "ofs" "3828"
+	}
+	obj "lightmap" "#55254"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55091"
+		"int" "type" "0"
+		"int" "ofs" "3604"
+	}
+	obj "lightmap" "#55253"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55089"
+		"int" "type" "0"
+		"int" "ofs" "3380"
+	}
+	obj "lightmap" "#55252"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55087"
+		"int" "type" "0"
+		"int" "ofs" "3364"
+	}
+	obj "lightmap" "#55251"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55085"
+		"int" "type" "0"
+		"int" "ofs" "3228"
+	}
+	obj "lightmap" "#55250"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55073"
+		"int" "type" "0"
+		"int" "ofs" "3180"
+	}
+	obj "lightmap" "#55249"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55071"
+		"int" "type" "0"
+		"int" "ofs" "2936"
+	}
+	obj "lightmap" "#55248"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55067"
+		"int" "type" "0"
+		"int" "ofs" "2464"
+	}
+	obj "lightmap" "#55247"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55065"
+		"int" "type" "0"
+		"int" "ofs" "2144"
+	}
+	obj "lightmap" "#55246"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55063"
+		"int" "type" "0"
+		"int" "ofs" "2100"
+	}
+	obj "lightmap" "#55245"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55061"
+		"int" "type" "0"
+		"int" "ofs" "2048"
+	}
+	obj "lightmap" "#55244"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55059"
+		"int" "type" "0"
+		"int" "ofs" "2020"
+	}
+	obj "lightmap" "#55243"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55057"
+		"int" "type" "0"
+		"int" "ofs" "1992"
+	}
+	obj "lightmap" "#55242"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55055"
+		"int" "type" "0"
+		"int" "ofs" "1940"
+	}
+	obj "lightmap" "#55241"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55053"
+		"int" "type" "0"
+		"int" "ofs" "1916"
+	}
+	obj "lightmap" "#55240"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55051"
+		"int" "type" "0"
+		"int" "ofs" "1892"
+	}
+	obj "lightmap" "#55239"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55049"
+		"int" "type" "0"
+		"int" "ofs" "1348"
+	}
+	obj "lightmap" "#55238"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55045"
+		"int" "type" "0"
+		"int" "ofs" "1276"
+	}
+	obj "lightmap" "#55237"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55002"
+		"int" "type" "0"
+		"int" "ofs" "156"
+	}
+	obj "lightmap" "#55236"
+	{
+		"ref" "source_id" "#55235"
+		"ref" "shape_id" "#55005"
+		"int" "type" "0"
+		"int" "ofs" "0"
+	}
+}

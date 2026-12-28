@@ -1,0 +1,899 @@
+obj "planes" "planes0"
+{
+	obj "plane" "#50414"
+	{
+		"ref" "flipplane" "#50413"
+		"int" "type" "2"
+		"float" "dist" "31744.000000"
+		"vec3d" "norm" "-0.000000 -0.000000 -1.000000"
+	}
+	obj "plane" "#50413"
+	{
+		"ref" "flipplane" "#50414"
+		"int" "type" "10"
+		"float" "dist" "-31744.000000"
+		"vec3d" "norm" "0.000000 0.000000 1.000000"
+	}
+	obj "plane" "#50412"
+	{
+		"ref" "flipplane" "#50411"
+		"int" "type" "2"
+		"float" "dist" "-31744.000000"
+		"vec3d" "norm" "-0.000000 -0.000000 -1.000000"
+	}
+	obj "plane" "#50411"
+	{
+		"ref" "flipplane" "#50412"
+		"int" "type" "10"
+		"float" "dist" "31744.000000"
+		"vec3d" "norm" "0.000000 0.000000 1.000000"
+	}
+	obj "plane" "#50410"
+	{
+		"ref" "flipplane" "#50409"
+		"int" "type" "1"
+		"float" "dist" "31744.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50409"
+	{
+		"ref" "flipplane" "#50410"
+		"int" "type" "9"
+		"float" "dist" "-31744.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50408"
+	{
+		"ref" "flipplane" "#50407"
+		"int" "type" "1"
+		"float" "dist" "-31744.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50407"
+	{
+		"ref" "flipplane" "#50408"
+		"int" "type" "9"
+		"float" "dist" "31744.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50406"
+	{
+		"ref" "flipplane" "#50405"
+		"int" "type" "0"
+		"float" "dist" "31744.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50405"
+	{
+		"ref" "flipplane" "#50406"
+		"int" "type" "8"
+		"float" "dist" "-31744.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50404"
+	{
+		"ref" "flipplane" "#50403"
+		"int" "type" "0"
+		"float" "dist" "-31744.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50403"
+	{
+		"ref" "flipplane" "#50404"
+		"int" "type" "8"
+		"float" "dist" "31744.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50390"
+	{
+		"ref" "flipplane" "#50389"
+		"int" "type" "2"
+		"float" "dist" "-240.000000"
+		"vec3d" "norm" "-0.000000 -0.000000 -1.000000"
+	}
+	obj "plane" "#50389"
+	{
+		"ref" "flipplane" "#50390"
+		"int" "type" "10"
+		"float" "dist" "240.000000"
+		"vec3d" "norm" "0.000000 0.000000 1.000000"
+	}
+	obj "plane" "#50370"
+	{
+		"ref" "flipplane" "#50369"
+		"int" "type" "4"
+		"float" "dist" "-171.730011"
+		"vec3d" "norm" "-0.000000 -0.894427 -0.447214"
+	}
+	obj "plane" "#50369"
+	{
+		"ref" "flipplane" "#50370"
+		"int" "type" "12"
+		"float" "dist" "171.730011"
+		"vec3d" "norm" "0.000000 0.894427 0.447214"
+	}
+	obj "plane" "#50364"
+	{
+		"ref" "flipplane" "#50363"
+		"int" "type" "1"
+		"float" "dist" "-16.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50363"
+	{
+		"ref" "flipplane" "#50364"
+		"int" "type" "9"
+		"float" "dist" "16.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50347"
+	{
+		"ref" "flipplane" "#50346"
+		"int" "type" "2"
+		"float" "dist" "144.000000"
+		"vec3d" "norm" "-0.000000 -0.000000 -1.000000"
+	}
+	obj "plane" "#50346"
+	{
+		"ref" "flipplane" "#50347"
+		"int" "type" "10"
+		"float" "dist" "-144.000000"
+		"vec3d" "norm" "0.000000 0.000000 1.000000"
+	}
+	obj "plane" "#50328"
+	{
+		"ref" "flipplane" "#50327"
+		"int" "type" "0"
+		"float" "dist" "368.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50327"
+	{
+		"ref" "flipplane" "#50328"
+		"int" "type" "8"
+		"float" "dist" "-368.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50317"
+	{
+		"ref" "flipplane" "#50316"
+		"int" "type" "0"
+		"float" "dist" "1424.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50316"
+	{
+		"ref" "flipplane" "#50317"
+		"int" "type" "8"
+		"float" "dist" "-1424.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50305"
+	{
+		"ref" "flipplane" "#50304"
+		"int" "type" "2"
+		"float" "dist" "128.000000"
+		"vec3d" "norm" "-0.000000 -0.000000 -1.000000"
+	}
+	obj "plane" "#50304"
+	{
+		"ref" "flipplane" "#50305"
+		"int" "type" "10"
+		"float" "dist" "-128.000000"
+		"vec3d" "norm" "0.000000 0.000000 1.000000"
+	}
+	obj "plane" "#50298"
+	{
+		"ref" "flipplane" "#50297"
+		"int" "type" "0"
+		"float" "dist" "224.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50297"
+	{
+		"ref" "flipplane" "#50298"
+		"int" "type" "8"
+		"float" "dist" "-224.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50289"
+	{
+		"ref" "flipplane" "#50288"
+		"int" "type" "0"
+		"float" "dist" "32.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50288"
+	{
+		"ref" "flipplane" "#50289"
+		"int" "type" "8"
+		"float" "dist" "-32.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50286"
+	{
+		"ref" "flipplane" "#50285"
+		"int" "type" "0"
+		"float" "dist" "-32.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50285"
+	{
+		"ref" "flipplane" "#50286"
+		"int" "type" "8"
+		"float" "dist" "32.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50277"
+	{
+		"ref" "flipplane" "#50276"
+		"int" "type" "5"
+		"float" "dist" "-314.838379"
+		"vec3d" "norm" "0.447214 0.000000 -0.894427"
+	}
+	obj "plane" "#50276"
+	{
+		"ref" "flipplane" "#50277"
+		"int" "type" "13"
+		"float" "dist" "314.838379"
+		"vec3d" "norm" "-0.447214 -0.000000 0.894427"
+	}
+	obj "plane" "#50267"
+	{
+		"ref" "flipplane" "#50266"
+		"int" "type" "2"
+		"float" "dist" "-256.000000"
+		"vec3d" "norm" "-0.000000 -0.000000 -1.000000"
+	}
+	obj "plane" "#50266"
+	{
+		"ref" "flipplane" "#50267"
+		"int" "type" "10"
+		"float" "dist" "256.000000"
+		"vec3d" "norm" "0.000000 0.000000 1.000000"
+	}
+	obj "plane" "#50264"
+	{
+		"ref" "flipplane" "#50263"
+		"int" "type" "5"
+		"float" "dist" "-314.838379"
+		"vec3d" "norm" "-0.447214 0.000000 -0.894427"
+	}
+	obj "plane" "#50263"
+	{
+		"ref" "flipplane" "#50264"
+		"int" "type" "13"
+		"float" "dist" "314.838379"
+		"vec3d" "norm" "0.447214 -0.000000 0.894427"
+	}
+	obj "plane" "#50237"
+	{
+		"ref" "flipplane" "#50236"
+		"int" "type" "0"
+		"float" "dist" "240.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50236"
+	{
+		"ref" "flipplane" "#50237"
+		"int" "type" "8"
+		"float" "dist" "-240.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50234"
+	{
+		"ref" "flipplane" "#50233"
+		"int" "type" "0"
+		"float" "dist" "-272.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50233"
+	{
+		"ref" "flipplane" "#50234"
+		"int" "type" "8"
+		"float" "dist" "272.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50229"
+	{
+		"ref" "flipplane" "#50228"
+		"int" "type" "2"
+		"float" "dist" "208.000000"
+		"vec3d" "norm" "-0.000000 -0.000000 -1.000000"
+	}
+	obj "plane" "#50228"
+	{
+		"ref" "flipplane" "#50229"
+		"int" "type" "10"
+		"float" "dist" "-208.000000"
+		"vec3d" "norm" "0.000000 0.000000 1.000000"
+	}
+	obj "plane" "#50222"
+	{
+		"ref" "flipplane" "#50221"
+		"int" "type" "1"
+		"float" "dist" "-320.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50221"
+	{
+		"ref" "flipplane" "#50222"
+		"int" "type" "9"
+		"float" "dist" "320.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50205"
+	{
+		"ref" "flipplane" "#50204"
+		"int" "type" "2"
+		"float" "dist" "-352.000000"
+		"vec3d" "norm" "-0.000000 -0.000000 -1.000000"
+	}
+	obj "plane" "#50204"
+	{
+		"ref" "flipplane" "#50205"
+		"int" "type" "10"
+		"float" "dist" "352.000000"
+		"vec3d" "norm" "0.000000 0.000000 1.000000"
+	}
+	obj "plane" "#50194"
+	{
+		"ref" "flipplane" "#50193"
+		"int" "type" "2"
+		"float" "dist" "-896.000000"
+		"vec3d" "norm" "-0.000000 -0.000000 -1.000000"
+	}
+	obj "plane" "#50193"
+	{
+		"ref" "flipplane" "#50194"
+		"int" "type" "10"
+		"float" "dist" "896.000000"
+		"vec3d" "norm" "0.000000 0.000000 1.000000"
+	}
+	obj "plane" "#50183"
+	{
+		"ref" "flipplane" "#50182"
+		"int" "type" "1"
+		"float" "dist" "-400.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50182"
+	{
+		"ref" "flipplane" "#50183"
+		"int" "type" "9"
+		"float" "dist" "400.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50177"
+	{
+		"ref" "flipplane" "#50176"
+		"int" "type" "2"
+		"float" "dist" "-912.000000"
+		"vec3d" "norm" "-0.000000 -0.000000 -1.000000"
+	}
+	obj "plane" "#50176"
+	{
+		"ref" "flipplane" "#50177"
+		"int" "type" "10"
+		"float" "dist" "912.000000"
+		"vec3d" "norm" "0.000000 0.000000 1.000000"
+	}
+	obj "plane" "#50174"
+	{
+		"ref" "flipplane" "#50173"
+		"int" "type" "2"
+		"float" "dist" "-384.000000"
+		"vec3d" "norm" "-0.000000 -0.000000 -1.000000"
+	}
+	obj "plane" "#50173"
+	{
+		"ref" "flipplane" "#50174"
+		"int" "type" "10"
+		"float" "dist" "384.000000"
+		"vec3d" "norm" "0.000000 0.000000 1.000000"
+	}
+	obj "plane" "#50170"
+	{
+		"ref" "flipplane" "#50169"
+		"int" "type" "1"
+		"float" "dist" "16.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50169"
+	{
+		"ref" "flipplane" "#50170"
+		"int" "type" "9"
+		"float" "dist" "-16.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50166"
+	{
+		"ref" "flipplane" "#50165"
+		"int" "type" "0"
+		"float" "dist" "208.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50165"
+	{
+		"ref" "flipplane" "#50166"
+		"int" "type" "8"
+		"float" "dist" "-208.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50162"
+	{
+		"ref" "flipplane" "#50161"
+		"int" "type" "5"
+		"float" "dist" "-300.527527"
+		"vec3d" "norm" "-0.447214 0.000000 -0.894427"
+	}
+	obj "plane" "#50161"
+	{
+		"ref" "flipplane" "#50162"
+		"int" "type" "13"
+		"float" "dist" "300.527527"
+		"vec3d" "norm" "0.447214 -0.000000 0.894427"
+	}
+	obj "plane" "#50147"
+	{
+		"ref" "flipplane" "#50146"
+		"int" "type" "0"
+		"float" "dist" "192.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50146"
+	{
+		"ref" "flipplane" "#50147"
+		"int" "type" "8"
+		"float" "dist" "-192.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50144"
+	{
+		"ref" "flipplane" "#50143"
+		"int" "type" "5"
+		"float" "dist" "-300.527527"
+		"vec3d" "norm" "0.447214 0.000000 -0.894427"
+	}
+	obj "plane" "#50143"
+	{
+		"ref" "flipplane" "#50144"
+		"int" "type" "13"
+		"float" "dist" "300.527527"
+		"vec3d" "norm" "-0.447214 -0.000000 0.894427"
+	}
+	obj "plane" "#50140"
+	{
+		"ref" "flipplane" "#50139"
+		"int" "type" "0"
+		"float" "dist" "64.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50139"
+	{
+		"ref" "flipplane" "#50140"
+		"int" "type" "8"
+		"float" "dist" "-64.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50136"
+	{
+		"ref" "flipplane" "#50135"
+		"int" "type" "0"
+		"float" "dist" "-64.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50135"
+	{
+		"ref" "flipplane" "#50136"
+		"int" "type" "8"
+		"float" "dist" "64.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50133"
+	{
+		"ref" "flipplane" "#50132"
+		"int" "type" "1"
+		"float" "dist" "-380.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50132"
+	{
+		"ref" "flipplane" "#50133"
+		"int" "type" "9"
+		"float" "dist" "380.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50129"
+	{
+		"ref" "flipplane" "#50128"
+		"int" "type" "1"
+		"float" "dist" "-384.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50128"
+	{
+		"ref" "flipplane" "#50129"
+		"int" "type" "9"
+		"float" "dist" "384.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50120"
+	{
+		"ref" "flipplane" "#50119"
+		"int" "type" "2"
+		"float" "dist" "-336.000000"
+		"vec3d" "norm" "-0.000000 -0.000000 -1.000000"
+	}
+	obj "plane" "#50119"
+	{
+		"ref" "flipplane" "#50120"
+		"int" "type" "10"
+		"float" "dist" "336.000000"
+		"vec3d" "norm" "0.000000 0.000000 1.000000"
+	}
+	obj "plane" "#50112"
+	{
+		"ref" "flipplane" "#50111"
+		"int" "type" "1"
+		"float" "dist" "256.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50111"
+	{
+		"ref" "flipplane" "#50112"
+		"int" "type" "9"
+		"float" "dist" "-256.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50103"
+	{
+		"ref" "flipplane" "#50102"
+		"int" "type" "2"
+		"float" "dist" "-320.000000"
+		"vec3d" "norm" "-0.000000 -0.000000 -1.000000"
+	}
+	obj "plane" "#50102"
+	{
+		"ref" "flipplane" "#50103"
+		"int" "type" "10"
+		"float" "dist" "320.000000"
+		"vec3d" "norm" "0.000000 0.000000 1.000000"
+	}
+	obj "plane" "#50097"
+	{
+		"ref" "flipplane" "#50096"
+		"int" "type" "1"
+		"float" "dist" "-528.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50096"
+	{
+		"ref" "flipplane" "#50097"
+		"int" "type" "9"
+		"float" "dist" "528.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50093"
+	{
+		"ref" "flipplane" "#50092"
+		"int" "type" "1"
+		"float" "dist" "272.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50092"
+	{
+		"ref" "flipplane" "#50093"
+		"int" "type" "9"
+		"float" "dist" "-272.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50090"
+	{
+		"ref" "flipplane" "#50089"
+		"int" "type" "0"
+		"float" "dist" "384.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50089"
+	{
+		"ref" "flipplane" "#50090"
+		"int" "type" "8"
+		"float" "dist" "-384.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50086"
+	{
+		"ref" "flipplane" "#50085"
+		"int" "type" "0"
+		"float" "dist" "1408.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50085"
+	{
+		"ref" "flipplane" "#50086"
+		"int" "type" "8"
+		"float" "dist" "-1408.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50082"
+	{
+		"ref" "flipplane" "#50081"
+		"int" "type" "1"
+		"float" "dist" "-104.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50081"
+	{
+		"ref" "flipplane" "#50082"
+		"int" "type" "9"
+		"float" "dist" "104.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50079"
+	{
+		"ref" "flipplane" "#50078"
+		"int" "type" "3"
+		"float" "dist" "-217.788879"
+		"vec3d" "norm" "-0.707107 -0.000000 -0.707107"
+	}
+	obj "plane" "#50078"
+	{
+		"ref" "flipplane" "#50079"
+		"int" "type" "11"
+		"float" "dist" "217.788879"
+		"vec3d" "norm" "0.707107 0.000000 0.707107"
+	}
+	obj "plane" "#50076"
+	{
+		"ref" "flipplane" "#50075"
+		"int" "type" "3"
+		"float" "dist" "-212.132034"
+		"vec3d" "norm" "-0.707107 0.000000 -0.707107"
+	}
+	obj "plane" "#50075"
+	{
+		"ref" "flipplane" "#50076"
+		"int" "type" "11"
+		"float" "dist" "212.132034"
+		"vec3d" "norm" "0.707107 -0.000000 0.707107"
+	}
+	obj "plane" "#50072"
+	{
+		"ref" "flipplane" "#50071"
+		"int" "type" "1"
+		"float" "dist" "0.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50071"
+	{
+		"ref" "flipplane" "#50072"
+		"int" "type" "9"
+		"float" "dist" "-0.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50069"
+	{
+		"ref" "flipplane" "#50068"
+		"int" "type" "3"
+		"float" "dist" "212.132034"
+		"vec3d" "norm" "-0.707107 -0.000000 0.707107"
+	}
+	obj "plane" "#50068"
+	{
+		"ref" "flipplane" "#50069"
+		"int" "type" "11"
+		"float" "dist" "-212.132034"
+		"vec3d" "norm" "0.707107 0.000000 -0.707107"
+	}
+	obj "plane" "#50064"
+	{
+		"ref" "flipplane" "#50063"
+		"int" "type" "3"
+		"float" "dist" "217.788879"
+		"vec3d" "norm" "-0.707107 0.000000 0.707107"
+	}
+	obj "plane" "#50063"
+	{
+		"ref" "flipplane" "#50064"
+		"int" "type" "11"
+		"float" "dist" "-217.788879"
+		"vec3d" "norm" "0.707107 -0.000000 -0.707107"
+	}
+	obj "plane" "#50057"
+	{
+		"ref" "flipplane" "#50056"
+		"int" "type" "0"
+		"float" "dist" "-192.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50056"
+	{
+		"ref" "flipplane" "#50057"
+		"int" "type" "8"
+		"float" "dist" "192.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50054"
+	{
+		"ref" "flipplane" "#50053"
+		"int" "type" "1"
+		"float" "dist" "-512.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50053"
+	{
+		"ref" "flipplane" "#50054"
+		"int" "type" "9"
+		"float" "dist" "512.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50046"
+	{
+		"ref" "flipplane" "#50045"
+		"int" "type" "0"
+		"float" "dist" "-208.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50045"
+	{
+		"ref" "flipplane" "#50046"
+		"int" "type" "8"
+		"float" "dist" "208.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50043"
+	{
+		"ref" "flipplane" "#50042"
+		"int" "type" "1"
+		"float" "dist" "-32.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50042"
+	{
+		"ref" "flipplane" "#50043"
+		"int" "type" "9"
+		"float" "dist" "32.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50039"
+	{
+		"ref" "flipplane" "#50038"
+		"int" "type" "0"
+		"float" "dist" "-256.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50038"
+	{
+		"ref" "flipplane" "#50039"
+		"int" "type" "8"
+		"float" "dist" "256.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50035"
+	{
+		"ref" "flipplane" "#50034"
+		"int" "type" "1"
+		"float" "dist" "-48.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50034"
+	{
+		"ref" "flipplane" "#50035"
+		"int" "type" "9"
+		"float" "dist" "48.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50032"
+	{
+		"ref" "flipplane" "#50031"
+		"int" "type" "2"
+		"float" "dist" "192.000000"
+		"vec3d" "norm" "-0.000000 -0.000000 -1.000000"
+	}
+	obj "plane" "#50031"
+	{
+		"ref" "flipplane" "#50032"
+		"int" "type" "10"
+		"float" "dist" "-192.000000"
+		"vec3d" "norm" "0.000000 0.000000 1.000000"
+	}
+	obj "plane" "#50027"
+	{
+		"ref" "flipplane" "#50026"
+		"int" "type" "2"
+		"float" "dist" "-272.000000"
+		"vec3d" "norm" "-0.000000 -0.000000 -1.000000"
+	}
+	obj "plane" "#50026"
+	{
+		"ref" "flipplane" "#50027"
+		"int" "type" "10"
+		"float" "dist" "272.000000"
+		"vec3d" "norm" "0.000000 0.000000 1.000000"
+	}
+	obj "plane" "#50022"
+	{
+		"ref" "flipplane" "#50021"
+		"int" "type" "2"
+		"float" "dist" "-304.000000"
+		"vec3d" "norm" "-0.000000 -0.000000 -1.000000"
+	}
+	obj "plane" "#50021"
+	{
+		"ref" "flipplane" "#50022"
+		"int" "type" "10"
+		"float" "dist" "304.000000"
+		"vec3d" "norm" "0.000000 0.000000 1.000000"
+	}
+	obj "plane" "#50017"
+	{
+		"ref" "flipplane" "#50016"
+		"int" "type" "2"
+		"float" "dist" "-288.000000"
+		"vec3d" "norm" "-0.000000 -0.000000 -1.000000"
+	}
+	obj "plane" "#50016"
+	{
+		"ref" "flipplane" "#50017"
+		"int" "type" "10"
+		"float" "dist" "288.000000"
+		"vec3d" "norm" "0.000000 0.000000 1.000000"
+	}
+	obj "plane" "#50014"
+	{
+		"ref" "flipplane" "#50013"
+		"int" "type" "1"
+		"float" "dist" "-208.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50013"
+	{
+		"ref" "flipplane" "#50014"
+		"int" "type" "9"
+		"float" "dist" "208.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50010"
+	{
+		"ref" "flipplane" "#50009"
+		"int" "type" "1"
+		"float" "dist" "-176.000000"
+		"vec3d" "norm" "-0.000000 -1.000000 -0.000000"
+	}
+	obj "plane" "#50009"
+	{
+		"ref" "flipplane" "#50010"
+		"int" "type" "9"
+		"float" "dist" "176.000000"
+		"vec3d" "norm" "0.000000 1.000000 0.000000"
+	}
+	obj "plane" "#50007"
+	{
+		"ref" "flipplane" "#50006"
+		"int" "type" "0"
+		"float" "dist" "880.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50006"
+	{
+		"ref" "flipplane" "#50007"
+		"int" "type" "8"
+		"float" "dist" "-880.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+	obj "plane" "#50002"
+	{
+		"ref" "flipplane" "#50001"
+		"int" "type" "0"
+		"float" "dist" "912.000000"
+		"vec3d" "norm" "-1.000000 -0.000000 -0.000000"
+	}
+	obj "plane" "#50001"
+	{
+		"ref" "flipplane" "#50002"
+		"int" "type" "8"
+		"float" "dist" "-912.000000"
+		"vec3d" "norm" "1.000000 0.000000 0.000000"
+	}
+}

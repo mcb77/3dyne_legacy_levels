@@ -1,0 +1,67 @@
+obj "textures" "textures0"
+{
+	obj "texture" "#50366"
+	{
+		"string" "ident" "skx_ml/clouds3_2"
+	}
+	obj "texture" "#50308"
+	{
+		"string" "ident" "skx/black"
+	}
+	obj "texture" "#50302"
+	{
+		"string" "ident" "skx_ml/clouds1_1"
+	}
+	obj "texture" "#50248"
+	{
+		"string" "ident" "wall/wall5_14"
+	}
+	obj "texture" "#50217"
+	{
+		"string" "ident" "fx_ml/lightsign1_1"
+	}
+	obj "texture" "#50199"
+	{
+		"string" "ident" "skx_ml/clouds3_1"
+	}
+	obj "texture" "#50152"
+	{
+		"string" "ident" "light/lamp1_1"
+	}
+	obj "texture" "#50125"
+	{
+		"string" "ident" "metal/metal13_1"
+	}
+	obj "texture" "#50117"
+	{
+		"string" "ident" "skx/stars1_1"
+	}
+	obj "texture" "#50108"
+	{
+		"string" "ident" "light/yellow2_6"
+	}
+	obj "texture" "#50100"
+	{
+		"string" "ident" "skx_ml/clouds1_2"
+	}
+	obj "texture" "#50066"
+	{
+		"string" "ident" "metal/metal60_1"
+	}
+	obj "texture" "#50048"
+	{
+		"string" "ident" "light/orange1_1"
+	}
+	obj "texture" "#50029"
+	{
+		"string" "ident" "wall/wall1_8"
+	}
+	obj "texture" "#50019"
+	{
+		"string" "ident" "skx_ml/flare1_1"
+	}
+	obj "texture" "#50004"
+	{
+		"string" "ident" "sky/sky1"
+	}
+}

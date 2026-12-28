@@ -1,0 +1,518 @@
+obj "archetypes" "archetypes0"
+{
+	obj "sector" "#1113"
+	{
+		"VEC3D" "origin" "0.000 128.000 480.000"
+		"VEC3D" "ambient" "0.160 0.150 0.150"
+		"VEC3D" "fog" "0.000 0.000 0.000"
+		"FLOAT" "fog_dense" "0.000"
+	}
+	obj "pos_player" "#1114"
+	{
+		"VEC3D" "origin" "0.000 72.000 -176.000"
+		"VEC3D" "dir" "0.000 0.000 1.000"
+	}
+	obj "light" "#1115"
+	{
+		"VEC3D" "origin" "0.000 156.000 -128.000"
+		"FLOAT" "value" "240.00"
+		"VEC3D" "color" "0.820 0.900 1.000"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1116"
+	{
+		"VEC3D" "origin" "0.000 156.000 64.000"
+		"FLOAT" "value" "220.00"
+		"VEC3D" "color" "0.850 0.920 1.000"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1117"
+	{
+		"VEC3D" "origin" "0.000 48.000 480.000"
+		"FLOAT" "value" "260.00"
+		"VEC3D" "color" "1.000 0.420 0.100"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1118"
+	{
+		"VEC3D" "origin" "0.000 272.000 480.000"
+		"FLOAT" "value" "340.00"
+		"VEC3D" "color" "1.000 0.920 0.800"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1119"
+	{
+		"VEC3D" "origin" "-288.000 224.000 480.000"
+		"FLOAT" "value" "200.00"
+		"VEC3D" "color" "0.700 0.950 0.720"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1120"
+	{
+		"VEC3D" "origin" "288.000 224.000 480.000"
+		"FLOAT" "value" "200.00"
+		"VEC3D" "color" "1.000 0.450 0.450"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1121"
+	{
+		"VEC3D" "origin" "0.000 200.000 720.000"
+		"FLOAT" "value" "220.00"
+		"VEC3D" "color" "1.000 0.880 0.350"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1122"
+	{
+		"VEC3D" "origin" "-688.000 36.000 480.000"
+		"FLOAT" "value" "250.00"
+		"VEC3D" "color" "0.280 1.000 0.250"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1123"
+	{
+		"VEC3D" "origin" "-688.000 220.000 480.000"
+		"FLOAT" "value" "260.00"
+		"VEC3D" "color" "0.750 0.950 0.800"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1124"
+	{
+		"VEC3D" "origin" "-896.000 176.000 480.000"
+		"FLOAT" "value" "220.00"
+		"VEC3D" "color" "1.000 0.500 0.450"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1125"
+	{
+		"VEC3D" "origin" "704.000 210.000 320.000"
+		"FLOAT" "value" "260.00"
+		"VEC3D" "color" "0.750 0.880 1.000"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1126"
+	{
+		"VEC3D" "origin" "704.000 210.000 672.000"
+		"FLOAT" "value" "280.00"
+		"VEC3D" "color" "0.550 0.800 1.000"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1127"
+	{
+		"VEC3D" "origin" "512.000 192.000 480.000"
+		"FLOAT" "value" "200.00"
+		"VEC3D" "color" "0.850 0.900 1.000"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1128"
+	{
+		"VEC3D" "origin" "704.000 184.000 -144.000"
+		"FLOAT" "value" "300.00"
+		"VEC3D" "color" "1.000 0.680 0.380"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1129"
+	{
+		"VEC3D" "origin" "704.000 176.000 64.000"
+		"FLOAT" "value" "200.00"
+		"VEC3D" "color" "0.650 0.820 1.000"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1130"
+	{
+		"VEC3D" "origin" "512.000 160.000 -64.000"
+		"FLOAT" "value" "180.00"
+		"VEC3D" "color" "1.000 0.850 0.550"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1131"
+	{
+		"VEC3D" "origin" "336.000 112.000 -64.000"
+		"FLOAT" "value" "150.00"
+		"VEC3D" "color" "1.000 0.800 0.500"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1132"
+	{
+		"VEC3D" "origin" "0.000 240.000 1120.000"
+		"FLOAT" "value" "340.00"
+		"VEC3D" "color" "1.000 0.780 0.420"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1133"
+	{
+		"VEC3D" "origin" "0.000 96.000 1120.000"
+		"FLOAT" "value" "200.00"
+		"VEC3D" "color" "0.450 0.650 1.000"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1134"
+	{
+		"VEC3D" "origin" "-224.000 200.000 960.000"
+		"FLOAT" "value" "210.00"
+		"VEC3D" "color" "1.000 0.420 0.250"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1135"
+	{
+		"VEC3D" "origin" "224.000 200.000 960.000"
+		"FLOAT" "value" "210.00"
+		"VEC3D" "color" "1.000 0.420 0.250"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1136"
+	{
+		"VEC3D" "origin" "0.000 224.000 1344.000"
+		"FLOAT" "value" "240.00"
+		"VEC3D" "color" "1.000 0.380 0.200"
+		"STRING" "style" "default"
+	}
+	obj "door" "#1137"
+	{
+		"VEC3D" "origin" "0.000 72.000 144.000"
+		"VEC3D" "size" "128.000 144.000 20.000"
+		"VEC3D" "move_dir" "0.000 1.000 0.000"
+		"FLOAT" "speed" "180.00"
+		"FLOAT" "wait" "3.50"
+		"STRING" "trigger" "auto"
+		"STRING" "key" "none"
+		"STRING" "style" "metal"
+	}
+	obj "door" "#1138"
+	{
+		"VEC3D" "origin" "-400.000 72.000 480.000"
+		"VEC3D" "size" "20.000 144.000 128.000"
+		"VEC3D" "move_dir" "0.000 0.000 1.000"
+		"FLOAT" "speed" "175.00"
+		"FLOAT" "wait" "3.50"
+		"STRING" "trigger" "auto"
+		"STRING" "key" "none"
+		"STRING" "style" "metal"
+	}
+	obj "door" "#1139"
+	{
+		"VEC3D" "origin" "400.000 72.000 480.000"
+		"VEC3D" "size" "20.000 144.000 128.000"
+		"VEC3D" "move_dir" "0.000 1.000 0.000"
+		"FLOAT" "speed" "170.00"
+		"FLOAT" "wait" "4.00"
+		"STRING" "trigger" "auto"
+		"STRING" "key" "red"
+	}
+	obj "door" "#1140"
+	{
+		"VEC3D" "origin" "704.000 72.000 176.000"
+		"VEC3D" "size" "128.000 144.000 20.000"
+		"VEC3D" "move_dir" "1.000 0.000 0.000"
+		"FLOAT" "speed" "165.00"
+		"FLOAT" "wait" "4.00"
+		"STRING" "trigger" "auto"
+		"STRING" "key" "blue"
+	}
+	obj "door" "#1141"
+	{
+		"VEC3D" "origin" "0.000 80.000 784.000"
+		"VEC3D" "size" "160.000 160.000 20.000"
+		"VEC3D" "move_dir" "1.000 0.000 0.000"
+		"FLOAT" "speed" "155.00"
+		"FLOAT" "wait" "5.00"
+		"STRING" "trigger" "auto"
+		"STRING" "key" "yellow"
+	}
+	obj "switch" "#1"
+	{
+		"VEC3D" "origin" "464.000 68.000 32.000"
+		"FLOAT" "dist" "64.00"
+		"STRING" "style" "use"
+		"INT" "state" "0"
+	}
+	obj "door" "#1142"
+	{
+		"VEC3D" "origin" "432.000 72.000 -64.000"
+		"VEC3D" "size" "20.000 144.000 128.000"
+		"VEC3D" "move_dir" "0.000 1.000 0.000"
+		"FLOAT" "speed" "150.00"
+		"FLOAT" "wait" "0.00"
+		"STRING" "trigger" "switch"
+		"STRING" "key" "none"
+		"STRING" "style" "metal"
+		"CLSREF" "switch" "#1"
+	}
+	obj "item" "#1143"
+	{
+		"VEC3D" "origin" "-96.000 28.000 -96.000"
+		"STRING" "style" "shotgun"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1144"
+	{
+		"VEC3D" "origin" "96.000 28.000 -96.000"
+		"STRING" "style" "shells"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1145"
+	{
+		"VEC3D" "origin" "-160.000 28.000 64.000"
+		"STRING" "style" "health"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1146"
+	{
+		"VEC3D" "origin" "0.000 36.000 480.000"
+		"STRING" "style" "armor"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1147"
+	{
+		"VEC3D" "origin" "-320.000 28.000 256.000"
+		"STRING" "style" "health"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1148"
+	{
+		"VEC3D" "origin" "320.000 28.000 256.000"
+		"STRING" "style" "shells"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1149"
+	{
+		"VEC3D" "origin" "-320.000 28.000 704.000"
+		"STRING" "style" "rocket"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1150"
+	{
+		"VEC3D" "origin" "320.000 28.000 704.000"
+		"STRING" "style" "health"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1151"
+	{
+		"VEC3D" "origin" "-896.000 94.000 480.000"
+		"STRING" "style" "key_red"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1152"
+	{
+		"VEC3D" "origin" "-896.000 94.000 416.000"
+		"STRING" "style" "chainsaw"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1153"
+	{
+		"VEC3D" "origin" "-896.000 94.000 544.000"
+		"STRING" "style" "health"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1154"
+	{
+		"VEC3D" "origin" "-512.000 28.000 256.000"
+		"STRING" "style" "shells"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1155"
+	{
+		"VEC3D" "origin" "704.000 142.000 688.000"
+		"STRING" "style" "key_blue"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1156"
+	{
+		"VEC3D" "origin" "512.000 126.000 688.000"
+		"STRING" "style" "rocket"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1157"
+	{
+		"VEC3D" "origin" "896.000 126.000 688.000"
+		"STRING" "style" "health"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1158"
+	{
+		"VEC3D" "origin" "512.000 28.000 256.000"
+		"STRING" "style" "shells"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1159"
+	{
+		"VEC3D" "origin" "704.000 62.000 -144.000"
+		"STRING" "style" "key_yellow"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1160"
+	{
+		"VEC3D" "origin" "704.000 28.000 -288.000"
+		"STRING" "style" "rlaunch"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1161"
+	{
+		"VEC3D" "origin" "896.000 28.000 -144.000"
+		"STRING" "style" "megahealth"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1162"
+	{
+		"VEC3D" "origin" "512.000 28.000 -320.000"
+		"STRING" "style" "armor"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1163"
+	{
+		"VEC3D" "origin" "896.000 28.000 48.000"
+		"STRING" "style" "rocket"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1164"
+	{
+		"VEC3D" "origin" "0.000 68.000 1120.000"
+		"STRING" "style" "quad"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1165"
+	{
+		"VEC3D" "origin" "-256.000 28.000 1120.000"
+		"STRING" "style" "megahealth"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1166"
+	{
+		"VEC3D" "origin" "256.000 28.000 1120.000"
+		"STRING" "style" "armor"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1167"
+	{
+		"VEC3D" "origin" "-192.000 28.000 896.000"
+		"STRING" "style" "rocket"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "item" "#1168"
+	{
+		"VEC3D" "origin" "192.000 28.000 896.000"
+		"STRING" "style" "shells"
+		"FLOAT" "respawn" "0.00"
+	}
+	obj "monster" "#1169"
+	{
+		"VEC3D" "origin" "0.000 72.000 64.000"
+		"STRING" "style" "trooper"
+		"VEC3D" "dir" "0.000 0.000 -1.000"
+	}
+	obj "monster" "#1170"
+	{
+		"VEC3D" "origin" "0.000 152.000 480.000"
+		"STRING" "style" "imp"
+		"VEC3D" "dir" "0.000 0.000 -1.000"
+	}
+	obj "monster" "#1171"
+	{
+		"VEC3D" "origin" "-272.000 72.000 480.000"
+		"STRING" "style" "trooper"
+		"VEC3D" "dir" "0.928 0.000 -0.371"
+	}
+	obj "monster" "#1172"
+	{
+		"VEC3D" "origin" "272.000 72.000 480.000"
+		"STRING" "style" "trooper"
+		"VEC3D" "dir" "-0.928 0.000 -0.371"
+	}
+	obj "monster" "#1173"
+	{
+		"VEC3D" "origin" "0.000 72.000 688.000"
+		"STRING" "style" "berserker"
+		"VEC3D" "dir" "0.000 0.000 -1.000"
+		"INT" "ambush" "1"
+	}
+	obj "monster" "#1174"
+	{
+		"VEC3D" "origin" "-896.000 136.000 480.000"
+		"STRING" "style" "trooper"
+		"VEC3D" "dir" "1.000 0.000 0.000"
+		"INT" "ambush" "1"
+	}
+	obj "monster" "#1175"
+	{
+		"VEC3D" "origin" "-528.000 72.000 688.000"
+		"STRING" "style" "berserker"
+		"VEC3D" "dir" "0.000 0.000 -1.000"
+		"INT" "ambush" "1"
+	}
+	obj "monster" "#1176"
+	{
+		"VEC3D" "origin" "-688.000 140.000 480.000"
+		"STRING" "style" "imp"
+		"VEC3D" "dir" "1.000 0.000 0.000"
+		"INT" "ambush" "1"
+	}
+	obj "monster" "#1177"
+	{
+		"VEC3D" "origin" "704.000 168.000 656.000"
+		"STRING" "style" "trooper"
+		"VEC3D" "dir" "0.000 0.000 -1.000"
+		"INT" "ambush" "1"
+	}
+	obj "monster" "#1178"
+	{
+		"VEC3D" "origin" "864.000 72.000 320.000"
+		"STRING" "style" "berserker"
+		"VEC3D" "dir" "-0.958 0.000 0.287"
+		"INT" "ambush" "1"
+	}
+	obj "monster" "#1179"
+	{
+		"VEC3D" "origin" "704.000 168.000 288.000"
+		"STRING" "style" "imp"
+		"VEC3D" "dir" "-1.000 0.000 0.000"
+		"INT" "ambush" "1"
+	}
+	obj "monster" "#1180"
+	{
+		"VEC3D" "origin" "704.000 72.000 -256.000"
+		"STRING" "style" "heavy"
+		"VEC3D" "dir" "0.000 0.000 1.000"
+		"INT" "ambush" "1"
+	}
+	obj "monster" "#1181"
+	{
+		"VEC3D" "origin" "528.000 72.000 -144.000"
+		"STRING" "style" "trooper"
+		"VEC3D" "dir" "0.894 0.000 0.447"
+		"INT" "ambush" "1"
+	}
+	obj "monster" "#1182"
+	{
+		"VEC3D" "origin" "-128.000 72.000 1248.000"
+		"STRING" "style" "heavy"
+		"VEC3D" "dir" "0.196 0.000 -0.981"
+		"INT" "ambush" "1"
+	}
+	obj "monster" "#1183"
+	{
+		"VEC3D" "origin" "128.000 72.000 1248.000"
+		"STRING" "style" "heavy"
+		"VEC3D" "dir" "-0.196 0.000 -0.981"
+		"INT" "ambush" "1"
+	}
+	obj "monster" "#1184"
+	{
+		"VEC3D" "origin" "-160.000 176.000 1088.000"
+		"STRING" "style" "imp"
+		"VEC3D" "dir" "0.287 0.000 -0.958"
+		"INT" "ambush" "1"
+	}
+	obj "monster" "#1185"
+	{
+		"VEC3D" "origin" "160.000 176.000 1088.000"
+		"STRING" "style" "imp"
+		"VEC3D" "dir" "-0.287 0.000 -0.958"
+		"INT" "ambush" "1"
+	}
+	obj "monster" "#1186"
+	{
+		"VEC3D" "origin" "0.000 120.000 1360.000"
+		"STRING" "style" "berserker"
+		"VEC3D" "dir" "0.000 0.000 -1.000"
+		"INT" "ambush" "1"
+	}
+}

@@ -1,0 +1,94 @@
+obj "archetypes" "archetypes0"
+{
+	obj "light" "#327"
+	{
+		"FLOAT" "nospec" "1"
+		"STRING" "style" "8"
+		"VEC3D" "color" "1 0.5 0"
+		"FLOAT" "value" "100"
+		"VEC3D" "origin" "0.000 116.000 304.000"
+	}
+	obj "psys" "#326"
+	{
+		"STRING" "style" "fire2"
+		"VEC3D" "origin" "0.000 112.000 304.000"
+	}
+	obj "light" "#325"
+	{
+		"STRING" "style" "7"
+		"VEC3D" "color" "0 0.5 1"
+		"FLOAT" "value" "1000"
+		"VEC3D" "origin" "64.000 272.000 736.000"
+		"FLOAT" "nospec" "1"
+	}
+	obj "light" "#317"
+	{
+		"FLOAT" "nospec" "1"
+		"VEC3D" "origin" "-880.000 272.000 240.000"
+		"FLOAT" "value" "300"
+		"VEC3D" "color" "0 0.5 1"
+		"STRING" "style" "7"
+	}
+	obj "spectator" "#316"
+	{
+		"VEC3D" "origin" "-864.000 128.000 64.000"
+		"STRING" "style" "sky"
+		"VEC3D" "dir" "0.000 0.000 160.000"
+	}
+	obj "sector" "#315"
+	{
+		"FLOAT" "fog_dense" "0.1"
+		"VEC3D" "fog" "0 0 0"
+		"VEC3D" "ambient" "0 0 0"
+		"VEC3D" "origin" "-512.000 224.000 0.000"
+	}
+	obj "light" "#314"
+	{
+		"STRING" "style" "default"
+		"VEC3D" "color" "0.7 0.7 0.7"
+		"FLOAT" "value" "1000"
+		"VEC3D" "origin" "-864.000 128.000 32.000"
+		"FLOAT" "nospec" "1"
+	}
+	obj "spectator" "#241"
+	{
+		"VEC3D" "dir" "128.000 -64.000 336.000"
+		"STRING" "style" "free"
+		"VEC3D" "origin" "-128.000 224.000 -112.000"
+	}
+	obj "sector" "#240"
+	{
+		"VEC3D" "origin" "-80.000 224.000 -32.000"
+		"VEC3D" "ambient" "0 0 0"
+		"VEC3D" "fog" "0 0 0"
+		"FLOAT" "fog_dense" "0.1"
+	}
+	obj "facelight" "#127"
+	{
+		"VEC3D" "origin" "160.000 40.000 264.000"
+		"STRING" "style" "1"
+		"FLOAT" "dist" "24.0"
+	}
+	obj "facelight" "#126"
+	{
+		"FLOAT" "dist" "24.0"
+		"STRING" "style" "1"
+		"VEC3D" "origin" "-144.000 40.000 272.000"
+	}
+	obj "light" "#125"
+	{
+		"STRING" "style" "default"
+		"VEC3D" "color" "0.3 0.3 0.3"
+		"FLOAT" "value" "1000"
+		"VEC3D" "origin" "-48.000 256.000 -80.000"
+		"FLOAT" "nospec" "1"
+	}
+	obj "light" "#124"
+	{
+		"FLOAT" "nospec" "1"
+		"VEC3D" "origin" "0.000 256.000 848.000"
+		"FLOAT" "value" "1000"
+		"VEC3D" "color" "1 0.8 0.7"
+		"STRING" "style" "default"
+	}
+}

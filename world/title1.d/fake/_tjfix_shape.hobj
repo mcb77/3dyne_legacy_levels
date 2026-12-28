@@ -1,0 +1,1930 @@
+obj "shapes" "shapes0"
+{
+	obj "shape" "#55169"
+	{
+		obj "polygon" "#54946"
+		{
+			"vec3d" "3" "-64.000000 384.000000 272.000000"
+			"vec3d" "2" "-64.000000 384.000000 288.000000"
+			"vec3d" "1" "-64.000000 380.000000 288.000000"
+			"vec3d" "0" "-64.000000 380.000000 272.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50140"
+		}
+		obj "proj_texdef0" "#55170"
+		{
+			"ref" "texdef" "#50138"
+		}
+		obj "proj_lightdef" "#55171"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "3"
+			"int" "height" "3"
+			"vec2d" "shift" "264.000000 360.000000"
+			"int" "projection" "0"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55167"
+	{
+		obj "polygon" "#54945"
+		{
+			"vec3d" "3" "64.000000 380.000000 272.000000"
+			"vec3d" "2" "64.000000 380.000000 288.000000"
+			"vec3d" "1" "64.000000 384.000000 288.000000"
+			"vec3d" "0" "64.000000 384.000000 272.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50135"
+		}
+		obj "proj_texdef0" "#55168"
+		{
+			"ref" "texdef" "#50138"
+		}
+		obj "proj_lightdef" "#55172"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "3"
+			"int" "height" "3"
+			"vec2d" "shift" "264.000000 360.000000"
+			"int" "projection" "0"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55165"
+	{
+		obj "polygon" "#54944"
+		{
+			"vec3d" "3" "-64.000000 380.000000 272.000000"
+			"vec3d" "2" "-64.000000 380.000000 288.000000"
+			"vec3d" "1" "64.000000 380.000000 288.000000"
+			"vec3d" "0" "64.000000 380.000000 272.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50133"
+		}
+		obj "proj_texdef0" "#55166"
+		{
+			"ref" "texdef" "#50114"
+		}
+		"ref" "material" "light_yellow2"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55163"
+	{
+		obj "polygon" "#54943"
+		{
+			"vec3d" "3" "64.000000 380.000000 272.000000"
+			"vec3d" "2" "64.000000 384.000000 272.000000"
+			"vec3d" "1" "-64.000000 384.000000 272.000000"
+			"vec3d" "0" "-64.000000 380.000000 272.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50027"
+		}
+		obj "proj_texdef0" "#55164"
+		{
+			"ref" "texdef" "#50126"
+		}
+		obj "proj_lightdef" "#55173"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "10"
+			"int" "height" "3"
+			"vec2d" "shift" "-72.000000 360.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55161"
+	{
+		obj "polygon" "#54942"
+		{
+			"vec3d" "4" "256.000000 0.000000 240.000000"
+			"vec3d" "3" "256.000000 0.000000 -192.000000"
+			"vec3d" "2" "256.000000 16.000000 -192.000000"
+			"vec3d" "1" "256.000000 32.000000 -192.000000"
+			"vec3d" "0" "256.000000 32.000000 240.000000"
+			"int" "num" "5"
+			"ref" "plane" "#50039"
+		}
+		obj "proj_texdef0" "#55162"
+		{
+			"ref" "texdef" "#50041"
+		}
+		obj "proj_lightdef" "#55174"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "29"
+			"int" "height" "4"
+			"vec2d" "shift" "-200.000000 -8.000000"
+			"int" "projection" "0"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55159"
+	{
+		obj "polygon" "#54941"
+		{
+			"vec3d" "3" "256.000000 32.000000 -192.000000"
+			"vec3d" "2" "208.000000 32.000000 -192.000000"
+			"vec3d" "1" "208.000000 32.000000 240.000000"
+			"vec3d" "0" "256.000000 32.000000 240.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50043"
+		}
+		obj "proj_texdef0" "#55160"
+		{
+			"ref" "texdef" "#50037"
+		}
+		obj "proj_lightdef" "#55175"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "5"
+			"int" "height" "29"
+			"vec2d" "shift" "200.000000 -200.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55157"
+	{
+		obj "polygon" "#54940"
+		{
+			"vec3d" "5" "192.000000 32.000000 255.999969"
+			"vec3d" "4" "192.000000 32.000000 240.000000"
+			"vec3d" "3" "192.000000 32.000000 -192.000000"
+			"vec3d" "2" "192.000000 384.000000 -192.000000"
+			"vec3d" "1" "192.000000 384.000000 255.999969"
+			"vec3d" "0" "192.000000 320.000000 255.999954"
+			"int" "num" "6"
+			"ref" "plane" "#50057"
+		}
+		obj "proj_texdef0" "#55158"
+		{
+			"ref" "texdef" "#50041"
+		}
+		obj "proj_lightdef" "#55176"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "30"
+			"int" "height" "24"
+			"vec2d" "shift" "-200.000000 24.000000"
+			"int" "projection" "0"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55154"
+	{
+		obj "polygon" "#54938"
+		{
+			"vec3d" "3" "-32.000000 0.000000 384.000000"
+			"vec3d" "2" "-32.000000 0.000000 320.000000"
+			"vec3d" "1" "-32.000000 320.000000 320.000000"
+			"vec3d" "0" "-32.000000 320.000000 384.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50289"
+		}
+		obj "proj_texdef0" "#55155"
+		{
+			"ref" "texdef" "#50041"
+		}
+		obj "proj_lightdef" "#55177"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "6"
+			"int" "height" "22"
+			"vec2d" "shift" "312.000000 -8.000000"
+			"int" "projection" "0"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55152"
+	{
+		obj "polygon" "#54937"
+		{
+			"vec3d" "3" "32.000000 320.000000 320.000000"
+			"vec3d" "2" "32.000000 0.000000 320.000000"
+			"vec3d" "1" "32.000000 0.000000 384.000000"
+			"vec3d" "0" "32.000000 320.000000 384.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50285"
+		}
+		obj "proj_texdef0" "#55153"
+		{
+			"ref" "texdef" "#50041"
+		}
+		obj "proj_lightdef" "#55178"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "6"
+			"int" "height" "22"
+			"vec2d" "shift" "312.000000 -8.000000"
+			"int" "projection" "0"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55150"
+	{
+		obj "polygon" "#54936"
+		{
+			"vec3d" "5" "32.000000 320.000000 320.000000"
+			"vec3d" "4" "-32.000000 320.000000 320.000000"
+			"vec3d" "3" "-32.000000 0.000000 320.000000"
+			"vec3d" "2" "-20.000095 0.000000 320.000000"
+			"vec3d" "1" "-12.000112 0.000000 320.000000"
+			"vec3d" "0" "32.000000 0.000000 320.000000"
+			"int" "num" "6"
+			"ref" "plane" "#50103"
+		}
+		obj "proj_texdef0" "#55151"
+		{
+			"ref" "texdef" "#50030"
+		}
+		obj "proj_lightdef" "#55179"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "6"
+			"int" "height" "22"
+			"vec2d" "shift" "-40.000000 -8.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55148"
+	{
+		obj "polygon" "#54935"
+		{
+			"vec3d" "4" "192.000000 32.000000 255.999954"
+			"vec3d" "3" "192.000000 320.000000 255.999954"
+			"vec3d" "2" "128.000015 320.000000 288.000000"
+			"vec3d" "1" "64.000053 320.000000 320.000000"
+			"vec3d" "0" "64.000053 32.000000 320.000000"
+			"int" "num" "5"
+			"ref" "plane" "#50264"
+		}
+		obj "proj_texdef0" "#55149"
+		{
+			"ref" "texdef" "#50030"
+		}
+		obj "proj_lightdef" "#55180"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "10"
+			"int" "height" "20"
+			"vec2d" "shift" "56.000000 24.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55146"
+	{
+		obj "polygon" "#54934"
+		{
+			"vec3d" "3" "127.999969 384.000000 288.000000"
+			"vec3d" "2" "127.999969 320.000000 288.000000"
+			"vec3d" "1" "192.000000 320.000000 255.999954"
+			"vec3d" "0" "192.000000 384.000000 255.999954"
+			"int" "num" "4"
+			"ref" "plane" "#50264"
+		}
+		obj "proj_texdef0" "#55147"
+		{
+			"ref" "texdef" "#50030"
+		}
+		obj "proj_lightdef" "#55181"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "7"
+			"int" "height" "6"
+			"vec2d" "shift" "104.000000 312.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55144"
+	{
+		obj "polygon" "#54933"
+		{
+			"vec3d" "4" "64.000000 32.000000 304.000000"
+			"vec3d" "3" "64.000000 0.000000 304.000000"
+			"vec3d" "2" "159.999939 0.000000 256.000000"
+			"vec3d" "1" "192.000000 0.000000 239.999939"
+			"vec3d" "0" "192.000000 32.000000 239.999939"
+			"int" "num" "5"
+			"ref" "plane" "#50162"
+		}
+		obj "proj_texdef0" "#55145"
+		{
+			"ref" "texdef" "#50030"
+		}
+		obj "proj_lightdef" "#55182"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "10"
+			"int" "height" "4"
+			"vec2d" "shift" "56.000000 -8.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55142"
+	{
+		obj "polygon" "#54932"
+		{
+			"vec3d" "3" "64.000000 32.000000 320.000000"
+			"vec3d" "2" "64.000000 0.000000 320.000000"
+			"vec3d" "1" "64.000000 0.000000 304.000031"
+			"vec3d" "0" "64.000000 32.000000 304.000031"
+			"int" "num" "4"
+			"ref" "plane" "#50136"
+		}
+		obj "proj_texdef0" "#55143"
+		{
+			"ref" "texdef" "#50041"
+		}
+		obj "proj_lightdef" "#55183"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "3"
+			"int" "height" "4"
+			"vec2d" "shift" "296.000000 -8.000000"
+			"int" "projection" "0"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55140"
+	{
+		obj "polygon" "#54931"
+		{
+			"vec3d" "4" "64.000000 320.000000 320.000000"
+			"vec3d" "3" "64.000000 320.000000 384.000000"
+			"vec3d" "2" "64.000000 0.000000 384.000000"
+			"vec3d" "1" "64.000000 0.000000 320.000000"
+			"vec3d" "0" "64.000000 32.000000 320.000000"
+			"int" "num" "5"
+			"ref" "plane" "#50136"
+		}
+		obj "proj_texdef0" "#55141"
+		{
+			"ref" "texdef" "#50041"
+		}
+		obj "proj_lightdef" "#55184"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "6"
+			"int" "height" "22"
+			"vec2d" "shift" "312.000000 -8.000000"
+			"int" "projection" "0"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55138"
+	{
+		obj "polygon" "#54930"
+		{
+			"vec3d" "3" "-3.999990 104.000000 303.999908"
+			"vec3d" "2" "0.000001 104.000000 299.999908"
+			"vec3d" "1" "3.999992 104.000000 303.999908"
+			"vec3d" "0" "0.000005 104.000000 307.999878"
+			"int" "num" "4"
+			"ref" "plane" "#50081"
+		}
+		obj "proj_texdef0" "#55139"
+		{
+			"ref" "texdef" "#50074"
+		}
+		obj "proj_lightdef" "#55185"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "4"
+			"int" "height" "4"
+			"vec2d" "shift" "-24.000000 280.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "rusty_metal"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55136"
+	{
+		obj "polygon" "#54929"
+		{
+			"vec3d" "3" "-0.000047 104.000000 307.999847"
+			"vec3d" "2" "3.999951 104.000000 303.999847"
+			"vec3d" "1" "3.999951 0.000000 303.999847"
+			"vec3d" "0" "-0.000047 0.000000 307.999847"
+			"int" "num" "4"
+			"ref" "plane" "#50078"
+		}
+		obj "proj_texdef0" "#55137"
+		{
+			"ref" "texdef" "#50067"
+		}
+		obj "proj_lightdef" "#55186"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "4"
+			"int" "height" "9"
+			"vec2d" "shift" "280.000000 -8.000000"
+			"int" "projection" "0"
+		}
+		"ref" "material" "rusty_metal"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55134"
+	{
+		obj "polygon" "#54928"
+		{
+			"vec3d" "3" "-0.000041 104.000000 299.999847"
+			"vec3d" "2" "-4.000041 104.000000 303.999847"
+			"vec3d" "1" "-4.000041 0.000000 303.999847"
+			"vec3d" "0" "-0.000041 0.000000 299.999847"
+			"int" "num" "4"
+			"ref" "plane" "#50076"
+		}
+		obj "proj_texdef0" "#55135"
+		{
+			"ref" "texdef" "#50067"
+		}
+		obj "proj_lightdef" "#55187"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "3"
+			"int" "height" "9"
+			"vec2d" "shift" "280.000000 -8.000000"
+			"int" "projection" "0"
+		}
+		"ref" "material" "rusty_metal"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55132"
+	{
+		obj "polygon" "#54927"
+		{
+			"vec3d" "3" "0.000040 104.000000 299.999878"
+			"vec3d" "2" "0.000040 0.000000 299.999878"
+			"vec3d" "1" "3.999479 0.000000 303.999298"
+			"vec3d" "0" "3.999479 104.000000 303.999298"
+			"int" "num" "4"
+			"ref" "plane" "#50068"
+		}
+		obj "proj_texdef0" "#55133"
+		{
+			"ref" "texdef" "#50067"
+		}
+		obj "proj_lightdef" "#55188"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "3"
+			"int" "height" "9"
+			"vec2d" "shift" "280.000000 -8.000000"
+			"int" "projection" "0"
+		}
+		"ref" "material" "rusty_metal"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55130"
+	{
+		obj "polygon" "#54926"
+		{
+			"vec3d" "3" "-4.000094 0.000000 303.999725"
+			"vec3d" "2" "-4.000094 104.000000 303.999725"
+			"vec3d" "1" "0.000037 104.000000 307.999847"
+			"vec3d" "0" "0.000037 0.000000 307.999847"
+			"int" "num" "4"
+			"ref" "plane" "#50064"
+		}
+		obj "proj_texdef0" "#55131"
+		{
+			"ref" "texdef" "#50067"
+		}
+		obj "proj_lightdef" "#55189"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "4"
+			"int" "height" "9"
+			"vec2d" "shift" "280.000000 -8.000000"
+			"int" "projection" "0"
+		}
+		"ref" "material" "rusty_metal"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55127"
+	{
+		obj "polygon" "#54924"
+		{
+			"vec3d" "7" "-128.000015 320.000000 288.000000"
+			"vec3d" "6" "-64.000000 320.000000 320.000061"
+			"vec3d" "5" "-32.000000 320.000000 320.000000"
+			"vec3d" "4" "32.000000 320.000000 320.000000"
+			"vec3d" "3" "64.000000 320.000000 320.000000"
+			"vec3d" "2" "128.000015 320.000000 288.000000"
+			"vec3d" "1" "64.000000 320.000000 288.000000"
+			"vec3d" "0" "-64.000000 320.000000 288.000000"
+			"int" "num" "8"
+			"ref" "plane" "#50222"
+		}
+		obj "proj_texdef0" "#55128"
+		{
+			"ref" "texdef" "#50037"
+		}
+		obj "proj_lightdef" "#55190"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "20"
+			"int" "height" "5"
+			"vec2d" "shift" "-152.000000 280.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55125"
+	{
+		obj "polygon" "#54923"
+		{
+			"vec3d" "3" "32.000000 320.000000 320.000000"
+			"vec3d" "2" "32.000000 320.000000 384.000000"
+			"vec3d" "1" "64.000000 320.000000 384.000000"
+			"vec3d" "0" "64.000000 320.000000 320.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50222"
+		}
+		obj "proj_texdef0" "#55126"
+		{
+			"ref" "texdef" "#50037"
+		}
+		obj "proj_lightdef" "#55191"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "4"
+			"int" "height" "6"
+			"vec2d" "shift" "24.000000 312.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55123"
+	{
+		obj "polygon" "#54922"
+		{
+			"vec3d" "3" "-32.000000 320.000000 320.000000"
+			"vec3d" "2" "-64.000000 320.000000 320.000000"
+			"vec3d" "1" "-64.000000 320.000000 384.000000"
+			"vec3d" "0" "-32.000000 320.000000 384.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50222"
+		}
+		obj "proj_texdef0" "#55124"
+		{
+			"ref" "texdef" "#50037"
+		}
+		obj "proj_lightdef" "#55192"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "4"
+			"int" "height" "6"
+			"vec2d" "shift" "-72.000000 312.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55121"
+	{
+		obj "polygon" "#54921"
+		{
+			"vec3d" "4" "-64.000000 320.000000 288.000000"
+			"vec3d" "3" "-64.000000 380.000000 288.000000"
+			"vec3d" "2" "-64.000000 384.000000 288.000000"
+			"vec3d" "1" "-128.000015 384.000000 288.000000"
+			"vec3d" "0" "-128.000015 320.000000 288.000000"
+			"int" "num" "5"
+			"ref" "plane" "#50017"
+		}
+		obj "proj_texdef0" "#55122"
+		{
+			"ref" "texdef" "#50218"
+		}
+		obj "proj_lightdef" "#55193"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "7"
+			"int" "height" "6"
+			"vec2d" "shift" "-152.000000 312.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55119"
+	{
+		obj "polygon" "#54920"
+		{
+			"vec3d" "3" "-64.000000 380.000000 288.000000"
+			"vec3d" "2" "-64.000000 320.000000 288.000000"
+			"vec3d" "1" "64.000000 320.000000 288.000000"
+			"vec3d" "0" "64.000000 380.000000 288.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50017"
+		}
+		obj "proj_texdef0" "#55120"
+		{
+			"ref" "texdef" "#50218"
+		}
+		obj "proj_lightdef" "#55194"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "10"
+			"int" "height" "6"
+			"vec2d" "shift" "-72.000000 312.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55117"
+	{
+		obj "polygon" "#54919"
+		{
+			"vec3d" "4" "64.000000 320.000000 288.000000"
+			"vec3d" "3" "128.000015 320.000000 288.000000"
+			"vec3d" "2" "128.000015 384.000000 288.000000"
+			"vec3d" "1" "64.000000 384.000000 288.000000"
+			"vec3d" "0" "64.000000 380.000000 288.000000"
+			"int" "num" "5"
+			"ref" "plane" "#50017"
+		}
+		obj "proj_texdef0" "#55118"
+		{
+			"ref" "texdef" "#50218"
+		}
+		obj "proj_lightdef" "#55195"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "7"
+			"int" "height" "6"
+			"vec2d" "shift" "56.000000 312.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55115"
+	{
+		obj "polygon" "#54918"
+		{
+			"vec3d" "4" "-128.000015 384.000000 288.000000"
+			"vec3d" "3" "-64.000000 384.000000 288.000000"
+			"vec3d" "2" "-64.000000 384.000000 272.000000"
+			"vec3d" "1" "-64.000000 384.000000 256.000000"
+			"vec3d" "0" "-192.000000 384.000000 255.999969"
+			"int" "num" "5"
+			"ref" "plane" "#50129"
+		}
+		obj "proj_texdef0" "#55116"
+		{
+			"ref" "texdef" "#50252"
+		}
+		obj "proj_lightdef" "#55196"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "10"
+			"int" "height" "5"
+			"vec2d" "shift" "-200.000000 232.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55113"
+	{
+		obj "polygon" "#54917"
+		{
+			"vec3d" "4" "64.000000 384.000000 256.000000"
+			"vec3d" "3" "64.000000 384.000000 272.000000"
+			"vec3d" "2" "64.000000 384.000000 288.000000"
+			"vec3d" "1" "128.000015 384.000000 288.000000"
+			"vec3d" "0" "192.000000 384.000000 255.999969"
+			"int" "num" "5"
+			"ref" "plane" "#50129"
+		}
+		obj "proj_texdef0" "#55114"
+		{
+			"ref" "texdef" "#50252"
+		}
+		obj "proj_lightdef" "#55197"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "10"
+			"int" "height" "5"
+			"vec2d" "shift" "56.000000 232.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55111"
+	{
+		obj "polygon" "#54916"
+		{
+			"vec3d" "3" "64.000000 384.000000 272.000000"
+			"vec3d" "2" "64.000000 384.000000 256.000000"
+			"vec3d" "1" "-64.000000 384.000000 256.000000"
+			"vec3d" "0" "-64.000000 384.000000 272.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50129"
+		}
+		obj "proj_texdef0" "#55112"
+		{
+			"ref" "texdef" "#50252"
+		}
+		obj "proj_lightdef" "#55198"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "10"
+			"int" "height" "3"
+			"vec2d" "shift" "-72.000000 248.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55109"
+	{
+		obj "polygon" "#54915"
+		{
+			"vec3d" "6" "-192.000000 384.000000 -192.000000"
+			"vec3d" "5" "-192.000000 384.000000 255.999969"
+			"vec3d" "4" "-64.000000 384.000000 256.000000"
+			"vec3d" "3" "64.000000 384.000000 256.000000"
+			"vec3d" "2" "192.000000 384.000000 255.999969"
+			"vec3d" "1" "192.000000 384.000000 -192.000000"
+			"vec3d" "0" "-64.000000 384.000000 -192.000000"
+			"int" "num" "7"
+			"ref" "plane" "#50129"
+		}
+		obj "proj_texdef0" "#55110"
+		{
+			"ref" "texdef" "#50252"
+		}
+		obj "proj_lightdef" "#55199"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "26"
+			"int" "height" "30"
+			"vec2d" "shift" "-200.000000 -200.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55107"
+	{
+		obj "polygon" "#54914"
+		{
+			"vec3d" "3" "-127.999985 320.000000 288.000000"
+			"vec3d" "2" "-127.999985 384.000000 288.000000"
+			"vec3d" "1" "-192.000000 384.000000 255.999954"
+			"vec3d" "0" "-192.000000 320.000000 255.999954"
+			"int" "num" "4"
+			"ref" "plane" "#50277"
+		}
+		obj "proj_texdef0" "#55108"
+		{
+			"ref" "texdef" "#50030"
+		}
+		obj "proj_lightdef" "#55200"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "7"
+			"int" "height" "6"
+			"vec2d" "shift" "-200.000000 312.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55105"
+	{
+		obj "polygon" "#54913"
+		{
+			"vec3d" "4" "-192.000000 320.000000 255.999954"
+			"vec3d" "3" "-192.000000 32.000000 255.999954"
+			"vec3d" "2" "-64.000000 32.000000 320.000031"
+			"vec3d" "1" "-64.000000 320.000000 320.000031"
+			"vec3d" "0" "-127.999985 320.000000 288.000000"
+			"int" "num" "5"
+			"ref" "plane" "#50277"
+		}
+		obj "proj_texdef0" "#55106"
+		{
+			"ref" "texdef" "#50030"
+		}
+		obj "proj_lightdef" "#55201"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "10"
+			"int" "height" "20"
+			"vec2d" "shift" "-200.000000 24.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55103"
+	{
+		obj "polygon" "#54912"
+		{
+			"vec3d" "5" "-192.000000 384.000000 255.999969"
+			"vec3d" "4" "-192.000000 384.000000 -192.000000"
+			"vec3d" "3" "-192.000000 32.000000 -192.000000"
+			"vec3d" "2" "-191.999908 32.000000 240.000000"
+			"vec3d" "1" "-192.000000 32.000000 255.999969"
+			"vec3d" "0" "-192.000000 320.000000 255.999954"
+			"int" "num" "6"
+			"ref" "plane" "#50146"
+		}
+		obj "proj_texdef0" "#55104"
+		{
+			"ref" "texdef" "#50041"
+		}
+		obj "proj_lightdef" "#55202"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "30"
+			"int" "height" "24"
+			"vec2d" "shift" "-200.000000 24.000000"
+			"int" "projection" "0"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55101"
+	{
+		obj "polygon" "#54911"
+		{
+			"vec3d" "3" "-192.000000 32.000000 -192.000000"
+			"vec3d" "2" "-208.000000 32.000000 -192.000000"
+			"vec3d" "1" "-208.000000 32.000000 240.000000"
+			"vec3d" "0" "-192.000000 32.000000 240.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50043"
+		}
+		obj "proj_texdef0" "#55102"
+		{
+			"ref" "texdef" "#50060"
+		}
+		"ref" "material" "light_orange1"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55099"
+	{
+		obj "polygon" "#54910"
+		{
+			"vec3d" "3" "208.000000 32.000000 -192.000000"
+			"vec3d" "2" "192.000000 32.000000 -192.000000"
+			"vec3d" "1" "192.000000 32.000000 240.000000"
+			"vec3d" "0" "208.000000 32.000000 240.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50043"
+		}
+		obj "proj_texdef0" "#55100"
+		{
+			"ref" "texdef" "#50060"
+		}
+		"ref" "material" "light_orange1"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55095"
+	{
+		obj "polygon" "#54907"
+		{
+			"vec3d" "3" "-32.000000 320.000000 384.000000"
+			"vec3d" "2" "32.000000 320.000000 384.000000"
+			"vec3d" "1" "32.000000 0.000000 384.000000"
+			"vec3d" "0" "-32.000000 0.000000 384.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50173"
+		}
+		obj "proj_texdef0" "#55096"
+		{
+			"ref" "texdef" "#50030"
+		}
+		obj "proj_lightdef" "#55203"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "6"
+			"int" "height" "22"
+			"vec2d" "shift" "-40.000000 -8.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55093"
+	{
+		obj "polygon" "#54906"
+		{
+			"vec3d" "7" "-192.000000 320.000000 384.000000"
+			"vec3d" "6" "-192.000000 384.000000 384.000000"
+			"vec3d" "5" "192.000000 384.000000 384.000000"
+			"vec3d" "4" "192.000000 320.000000 384.000000"
+			"vec3d" "3" "64.000000 320.000000 384.000000"
+			"vec3d" "2" "32.000000 320.000000 384.000000"
+			"vec3d" "1" "-32.000000 320.000000 384.000000"
+			"vec3d" "0" "-64.000000 320.000000 384.000000"
+			"int" "num" "8"
+			"ref" "plane" "#50173"
+		}
+		obj "proj_texdef0" "#55094"
+		{
+			"ref" "texdef" "#50030"
+		}
+		obj "proj_lightdef" "#55204"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "26"
+			"int" "height" "6"
+			"vec2d" "shift" "-200.000000 312.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55091"
+	{
+		obj "polygon" "#54905"
+		{
+			"vec3d" "3" "64.000000 320.000000 384.000000"
+			"vec3d" "2" "192.000000 320.000000 384.000000"
+			"vec3d" "1" "192.000000 0.000000 384.000000"
+			"vec3d" "0" "64.000000 0.000000 384.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50173"
+		}
+		obj "proj_texdef0" "#55092"
+		{
+			"ref" "texdef" "#50030"
+		}
+		obj "proj_lightdef" "#55205"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "10"
+			"int" "height" "22"
+			"vec2d" "shift" "56.000000 -8.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55089"
+	{
+		obj "polygon" "#54904"
+		{
+			"vec3d" "3" "-64.000000 0.000000 384.000000"
+			"vec3d" "2" "-192.000000 0.000000 384.000000"
+			"vec3d" "1" "-192.000000 320.000000 384.000000"
+			"vec3d" "0" "-64.000000 320.000000 384.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50173"
+		}
+		obj "proj_texdef0" "#55090"
+		{
+			"ref" "texdef" "#50030"
+		}
+		obj "proj_lightdef" "#55206"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "10"
+			"int" "height" "22"
+			"vec2d" "shift" "-200.000000 -8.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55087"
+	{
+		obj "polygon" "#54903"
+		{
+			"vec3d" "3" "-64.000000 32.000000 320.000000"
+			"vec3d" "2" "-64.000000 32.000000 304.000031"
+			"vec3d" "1" "-64.000000 0.000000 304.000031"
+			"vec3d" "0" "-64.000000 0.000000 320.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50139"
+		}
+		obj "proj_texdef0" "#55088"
+		{
+			"ref" "texdef" "#50041"
+		}
+		obj "proj_lightdef" "#55207"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "3"
+			"int" "height" "4"
+			"vec2d" "shift" "296.000000 -8.000000"
+			"int" "projection" "0"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55085"
+	{
+		obj "polygon" "#54902"
+		{
+			"vec3d" "4" "-64.000000 0.000000 320.000000"
+			"vec3d" "3" "-64.000000 0.000000 384.000000"
+			"vec3d" "2" "-64.000000 320.000000 384.000000"
+			"vec3d" "1" "-64.000000 320.000000 320.000000"
+			"vec3d" "0" "-64.000000 32.000000 320.000061"
+			"int" "num" "5"
+			"ref" "plane" "#50139"
+		}
+		obj "proj_texdef0" "#55086"
+		{
+			"ref" "texdef" "#50041"
+		}
+		obj "proj_lightdef" "#55208"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "6"
+			"int" "height" "22"
+			"vec2d" "shift" "312.000000 -8.000000"
+			"int" "projection" "0"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55083"
+	{
+		obj "polygon" "#54901"
+		{
+			"vec3d" "3" "64.000000 32.000000 320.000000"
+			"vec3d" "2" "64.000000 32.000000 304.000031"
+			"vec3d" "1" "192.000000 32.000000 239.999954"
+			"vec3d" "0" "192.000000 32.000000 255.999969"
+			"int" "num" "4"
+			"ref" "plane" "#50042"
+		}
+		obj "proj_texdef0" "#55084"
+		{
+			"ref" "texdef" "#50153"
+		}
+		"ref" "material" "light_yellow2"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55081"
+	{
+		obj "polygon" "#54900"
+		{
+			"vec3d" "3" "-192.000000 32.000000 240.000000"
+			"vec3d" "2" "-64.000000 32.000000 304.000031"
+			"vec3d" "1" "-64.000000 32.000000 320.000061"
+			"vec3d" "0" "-192.000000 32.000000 255.999969"
+			"int" "num" "4"
+			"ref" "plane" "#50042"
+		}
+		obj "proj_texdef0" "#55082"
+		{
+			"ref" "texdef" "#50153"
+		}
+		"ref" "material" "light_yellow2"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55079"
+	{
+		obj "polygon" "#54899"
+		{
+			"vec3d" "3" "-191.999924 32.000000 240.000000"
+			"vec3d" "2" "-191.999924 0.000000 240.000000"
+			"vec3d" "1" "-64.000000 0.000000 304.000031"
+			"vec3d" "0" "-64.000000 32.000000 304.000031"
+			"int" "num" "4"
+			"ref" "plane" "#50144"
+		}
+		obj "proj_texdef0" "#55080"
+		{
+			"ref" "texdef" "#50030"
+		}
+		obj "proj_lightdef" "#55209"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "10"
+			"int" "height" "4"
+			"vec2d" "shift" "-200.000000 -8.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55077"
+	{
+		obj "polygon" "#54898"
+		{
+			"vec3d" "3" "-191.999908 32.000000 240.000000"
+			"vec3d" "2" "-208.000000 32.000000 240.000000"
+			"vec3d" "1" "-208.000000 0.000000 240.000000"
+			"vec3d" "0" "-191.999908 0.000000 240.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50390"
+		}
+		obj "proj_texdef0" "#55078"
+		{
+			"ref" "texdef" "#50030"
+		}
+		obj "proj_lightdef" "#55210"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "4"
+			"int" "height" "4"
+			"vec2d" "shift" "-216.000000 -8.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55075"
+	{
+		obj "polygon" "#54897"
+		{
+			"vec3d" "4" "192.000000 32.000000 240.000000"
+			"vec3d" "3" "192.000000 0.000000 240.000000"
+			"vec3d" "2" "256.000000 0.000000 240.000000"
+			"vec3d" "1" "256.000000 32.000000 240.000000"
+			"vec3d" "0" "208.000000 32.000000 240.000000"
+			"int" "num" "5"
+			"ref" "plane" "#50390"
+		}
+		obj "proj_texdef0" "#55076"
+		{
+			"ref" "texdef" "#50030"
+		}
+		obj "proj_lightdef" "#55211"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "6"
+			"int" "height" "4"
+			"vec2d" "shift" "184.000000 -8.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55073"
+	{
+		obj "polygon" "#54896"
+		{
+			"vec3d" "5" "-208.000000 0.000000 -192.000000"
+			"vec3d" "4" "-208.000000 16.000000 -192.000000"
+			"vec3d" "3" "-208.000000 32.000000 -192.000000"
+			"vec3d" "2" "-192.000000 32.000000 -192.000000"
+			"vec3d" "1" "-64.000000 32.000000 -192.000000"
+			"vec3d" "0" "-64.000000 0.000000 -192.000000"
+			"int" "num" "6"
+			"ref" "plane" "#50031"
+		}
+		obj "proj_texdef0" "#55074"
+		{
+			"ref" "texdef" "#50030"
+		}
+		obj "proj_lightdef" "#55212"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "11"
+			"int" "height" "4"
+			"vec2d" "shift" "-216.000000 -8.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55071"
+	{
+		obj "polygon" "#54895"
+		{
+			"vec3d" "3" "-192.000000 32.000000 -192.000000"
+			"vec3d" "2" "-192.000000 384.000000 -192.000000"
+			"vec3d" "1" "-64.000000 384.000000 -192.000000"
+			"vec3d" "0" "-64.000000 32.000000 -192.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50031"
+		}
+		obj "proj_texdef0" "#55072"
+		{
+			"ref" "texdef" "#50030"
+		}
+		obj "proj_lightdef" "#55213"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "10"
+			"int" "height" "24"
+			"vec2d" "shift" "-200.000000 24.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55069"
+	{
+		obj "polygon" "#54894"
+		{
+			"vec3d" "5" "256.000000 32.000000 -192.000000"
+			"vec3d" "4" "256.000000 16.000000 -192.000000"
+			"vec3d" "3" "256.000000 0.000000 -192.000000"
+			"vec3d" "2" "192.000000 0.000000 -192.000000"
+			"vec3d" "1" "192.000000 32.000000 -192.000000"
+			"vec3d" "0" "208.000000 32.000000 -192.000000"
+			"int" "num" "6"
+			"ref" "plane" "#50031"
+		}
+		obj "proj_texdef0" "#55070"
+		{
+			"ref" "texdef" "#50030"
+		}
+		obj "proj_lightdef" "#55214"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "6"
+			"int" "height" "4"
+			"vec2d" "shift" "184.000000 -8.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55067"
+	{
+		obj "polygon" "#54893"
+		{
+			"vec3d" "5" "-64.000000 384.000000 -192.000000"
+			"vec3d" "4" "192.000000 384.000000 -192.000000"
+			"vec3d" "3" "192.000000 32.000000 -192.000000"
+			"vec3d" "2" "192.000000 0.000000 -192.000000"
+			"vec3d" "1" "-64.000000 0.000000 -192.000000"
+			"vec3d" "0" "-64.000000 32.000000 -192.000000"
+			"int" "num" "6"
+			"ref" "plane" "#50031"
+		}
+		obj "proj_texdef0" "#55068"
+		{
+			"ref" "texdef" "#50030"
+		}
+		obj "proj_lightdef" "#55215"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "18"
+			"int" "height" "26"
+			"vec2d" "shift" "-72.000000 -8.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55065"
+	{
+		obj "polygon" "#54892"
+		{
+			"vec3d" "4" "-208.000000 0.000000 240.000000"
+			"vec3d" "3" "-208.000000 0.000000 -192.000000"
+			"vec3d" "2" "-64.000000 0.000000 -192.000000"
+			"vec3d" "1" "-64.000000 0.000000 240.000000"
+			"vec3d" "0" "-191.999908 0.000000 240.000000"
+			"int" "num" "5"
+			"ref" "plane" "#50071"
+		}
+		obj "proj_texdef0" "#55066"
+		{
+			"ref" "texdef" "#50252"
+		}
+		obj "proj_lightdef" "#55216"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "11"
+			"int" "height" "29"
+			"vec2d" "shift" "-216.000000 -200.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55063"
+	{
+		obj "polygon" "#54891"
+		{
+			"vec3d" "8" "32.000000 0.000000 256.000000"
+			"vec3d" "7" "64.000000 0.000000 256.000000"
+			"vec3d" "6" "64.000000 0.000000 304.000031"
+			"vec3d" "5" "64.000000 0.000000 320.000000"
+			"vec3d" "4" "64.000000 0.000000 384.000000"
+			"vec3d" "3" "32.000000 0.000000 384.000000"
+			"vec3d" "2" "32.000000 0.000000 320.000000"
+			"vec3d" "1" "32.000000 0.000000 275.999908"
+			"vec3d" "0" "32.000000 0.000000 267.999908"
+			"int" "num" "9"
+			"ref" "plane" "#50071"
+		}
+		obj "proj_texdef0" "#55064"
+		{
+			"ref" "texdef" "#50252"
+		}
+		obj "proj_lightdef" "#55217"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "4"
+			"int" "height" "10"
+			"vec2d" "shift" "24.000000 248.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55061"
+	{
+		obj "polygon" "#54890"
+		{
+			"vec3d" "2" "159.999939 0.000000 256.000000"
+			"vec3d" "1" "64.000000 0.000000 304.000031"
+			"vec3d" "0" "64.000000 0.000000 256.000000"
+			"int" "num" "3"
+			"ref" "plane" "#50071"
+		}
+		obj "proj_texdef0" "#55062"
+		{
+			"ref" "texdef" "#50252"
+		}
+		obj "proj_lightdef" "#55218"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "8"
+			"int" "height" "6"
+			"vec2d" "shift" "56.000000 248.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55059"
+	{
+		obj "polygon" "#54889"
+		{
+			"vec3d" "3" "-32.000000 0.000000 384.000000"
+			"vec3d" "2" "-64.000000 0.000000 384.000000"
+			"vec3d" "1" "-64.000000 0.000000 320.000000"
+			"vec3d" "0" "-32.000000 0.000000 320.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50071"
+		}
+		obj "proj_texdef0" "#55060"
+		{
+			"ref" "texdef" "#50252"
+		}
+		obj "proj_lightdef" "#55219"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "4"
+			"int" "height" "6"
+			"vec2d" "shift" "-72.000000 312.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55057"
+	{
+		obj "polygon" "#54888"
+		{
+			"vec3d" "4" "32.000000 0.000000 275.999878"
+			"vec3d" "3" "32.000000 0.000000 320.000000"
+			"vec3d" "2" "-12.000112 0.000000 320.000000"
+			"vec3d" "1" "0.000005 0.000000 307.999878"
+			"vec3d" "0" "3.999992 0.000000 303.999908"
+			"int" "num" "5"
+			"ref" "plane" "#50071"
+		}
+		obj "proj_texdef0" "#55058"
+		{
+			"ref" "texdef" "#50252"
+		}
+		obj "proj_lightdef" "#55220"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "5"
+			"int" "height" "5"
+			"vec2d" "shift" "-24.000000 264.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55055"
+	{
+		obj "polygon" "#54887"
+		{
+			"vec3d" "8" "32.000000 0.000000 256.000000"
+			"vec3d" "7" "32.000000 0.000000 267.999908"
+			"vec3d" "6" "0.000001 0.000000 299.999908"
+			"vec3d" "5" "-3.999990 0.000000 303.999908"
+			"vec3d" "4" "-20.000095 0.000000 320.000000"
+			"vec3d" "3" "-32.000000 0.000000 320.000000"
+			"vec3d" "2" "-64.000000 0.000000 320.000000"
+			"vec3d" "1" "-64.000000 0.000000 304.000031"
+			"vec3d" "0" "-64.000000 0.000000 256.000000"
+			"int" "num" "9"
+			"ref" "plane" "#50071"
+		}
+		obj "proj_texdef0" "#55056"
+		{
+			"ref" "texdef" "#50252"
+		}
+		obj "proj_lightdef" "#55221"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "8"
+			"int" "height" "6"
+			"vec2d" "shift" "-72.000000 248.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55053"
+	{
+		obj "polygon" "#54886"
+		{
+			"vec3d" "3" "0.000001 0.000000 299.999908"
+			"vec3d" "2" "32.000000 0.000000 267.999908"
+			"vec3d" "1" "32.000000 0.000000 275.999908"
+			"vec3d" "0" "3.999992 0.000000 303.999908"
+			"int" "num" "4"
+			"ref" "plane" "#50071"
+		}
+		obj "proj_texdef0" "#55054"
+		{
+			"ref" "texdef" "#50252"
+		}
+		obj "proj_lightdef" "#55222"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "4"
+			"int" "height" "5"
+			"vec2d" "shift" "-8.000000 248.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55051"
+	{
+		obj "polygon" "#54885"
+		{
+			"vec3d" "3" "-3.999990 0.000000 303.999908"
+			"vec3d" "2" "0.000005 0.000000 307.999878"
+			"vec3d" "1" "-12.000112 0.000000 320.000000"
+			"vec3d" "0" "-20.000095 0.000000 320.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50071"
+		}
+		obj "proj_texdef0" "#55052"
+		{
+			"ref" "texdef" "#50252"
+		}
+		obj "proj_lightdef" "#55223"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "5"
+			"int" "height" "4"
+			"vec2d" "shift" "-40.000000 280.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55049"
+	{
+		obj "polygon" "#54884"
+		{
+			"vec3d" "7" "192.000000 0.000000 -192.000000"
+			"vec3d" "6" "192.000000 0.000000 239.999954"
+			"vec3d" "5" "159.999939 0.000000 256.000000"
+			"vec3d" "4" "64.000000 0.000000 256.000000"
+			"vec3d" "3" "32.000000 0.000000 256.000000"
+			"vec3d" "2" "-64.000000 0.000000 256.000000"
+			"vec3d" "1" "-64.000000 0.000000 240.000000"
+			"vec3d" "0" "-64.000000 0.000000 -192.000000"
+			"int" "num" "8"
+			"ref" "plane" "#50071"
+		}
+		obj "proj_texdef0" "#55050"
+		{
+			"ref" "texdef" "#50252"
+		}
+		obj "proj_lightdef" "#55224"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "18"
+			"int" "height" "30"
+			"vec2d" "shift" "-72.000000 -200.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55047"
+	{
+		obj "polygon" "#54883"
+		{
+			"vec3d" "3" "192.000000 0.000000 240.000000"
+			"vec3d" "2" "192.000000 0.000000 -192.000000"
+			"vec3d" "1" "256.000000 0.000000 -192.000000"
+			"vec3d" "0" "256.000000 0.000000 240.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50071"
+		}
+		obj "proj_texdef0" "#55048"
+		{
+			"ref" "texdef" "#50252"
+		}
+		obj "proj_lightdef" "#55225"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "6"
+			"int" "height" "29"
+			"vec2d" "shift" "184.000000 -200.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55045"
+	{
+		obj "polygon" "#54882"
+		{
+			"vec3d" "3" "-191.999908 0.000000 240.000000"
+			"vec3d" "2" "-64.000000 0.000000 240.000000"
+			"vec3d" "1" "-64.000000 0.000000 256.000000"
+			"vec3d" "0" "-64.000000 0.000000 304.000031"
+			"int" "num" "4"
+			"ref" "plane" "#50071"
+		}
+		obj "proj_texdef0" "#55046"
+		{
+			"ref" "texdef" "#50252"
+		}
+		obj "proj_lightdef" "#55226"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "10"
+			"int" "height" "7"
+			"vec2d" "shift" "-200.000000 232.000000"
+			"int" "projection" "1"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55042"
+	{
+		obj "polygon" "#54880"
+		{
+			"vec3d" "4" "-208.000000 32.000000 240.000000"
+			"vec3d" "3" "-208.000000 32.000000 -192.000000"
+			"vec3d" "2" "-208.000000 16.000000 -192.000000"
+			"vec3d" "1" "-208.000000 0.000000 -192.000000"
+			"vec3d" "0" "-208.000000 0.000000 240.000000"
+			"int" "num" "5"
+			"ref" "plane" "#50165"
+		}
+		obj "proj_texdef0" "#55043"
+		{
+			"ref" "texdef" "#50041"
+		}
+		obj "proj_lightdef" "#55227"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "29"
+			"int" "height" "4"
+			"vec2d" "shift" "-200.000000 -8.000000"
+			"int" "projection" "0"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55040"
+	{
+		obj "polygon" "#54879"
+		{
+			"vec3d" "3" "-384.000000 -256.000000 320.000000"
+			"vec3d" "2" "-384.000000 -256.000000 -128.000000"
+			"vec3d" "1" "-384.000000 512.000000 -128.000000"
+			"vec3d" "0" "-384.000000 512.000000 320.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50090"
+		}
+		obj "proj_texdef0" "#55041"
+		{
+			"ref" "texdef" "#50320"
+		}
+		"ref" "material" "nolight"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55038"
+	{
+		obj "polygon" "#54878"
+		{
+			"vec3d" "3" "-384.000000 512.000000 320.000000"
+			"vec3d" "2" "-384.000000 512.000000 -128.000000"
+			"vec3d" "1" "-1408.000000 512.000000 -128.000000"
+			"vec3d" "0" "-1408.000000 512.000000 320.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50054"
+		}
+		obj "proj_texdef0" "#55039"
+		{
+			"ref" "texdef" "#50309"
+		}
+		"ref" "material" "nolight"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55036"
+	{
+		obj "polygon" "#54877"
+		{
+			"vec3d" "3" "-384.000000 -256.000000 320.000000"
+			"vec3d" "2" "-384.000000 512.000000 320.000000"
+			"vec3d" "1" "-1408.000000 512.000000 320.000000"
+			"vec3d" "0" "-1408.000000 -256.000000 320.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50103"
+		}
+		obj "proj_texdef0" "#55037"
+		{
+			"ref" "texdef" "#50118"
+		}
+		obj "proj_lightdef" "#55228"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "66"
+			"int" "height" "50"
+			"vec2d" "shift" "-1416.000000 -264.000000"
+			"int" "projection" "2"
+		}
+		"ref" "material" "default"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55034"
+	{
+		obj "polygon" "#54876"
+		{
+			"vec3d" "3" "-1408.000000 -256.000000 320.000000"
+			"vec3d" "2" "-1408.000000 -256.000000 -128.000000"
+			"vec3d" "1" "-384.000000 -256.000000 -128.000000"
+			"vec3d" "0" "-384.000000 -256.000000 320.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50111"
+		}
+		obj "proj_texdef0" "#55035"
+		{
+			"ref" "texdef" "#50309"
+		}
+		"ref" "material" "nolight"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55032"
+	{
+		obj "polygon" "#54875"
+		{
+			"vec3d" "3" "-384.000000 512.000000 -128.000000"
+			"vec3d" "2" "-384.000000 -256.000000 -128.000000"
+			"vec3d" "1" "-1408.000000 -256.000000 -128.000000"
+			"vec3d" "0" "-1408.000000 512.000000 -128.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50304"
+		}
+		obj "proj_texdef0" "#55033"
+		{
+			"ref" "texdef" "#50350"
+		}
+		"ref" "material" "nolight"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#55030"
+	{
+		obj "polygon" "#54874"
+		{
+			"vec3d" "3" "-1408.000000 512.000000 320.000000"
+			"vec3d" "2" "-1408.000000 512.000000 -128.000000"
+			"vec3d" "1" "-1408.000000 -256.000000 -128.000000"
+			"vec3d" "0" "-1408.000000 -256.000000 320.000000"
+			"int" "num" "4"
+			"ref" "plane" "#50085"
+		}
+		obj "proj_texdef0" "#55031"
+		{
+			"ref" "texdef" "#50320"
+		}
+		"ref" "material" "nolight"
+		"string" "tess_name" "sface"
+	}
+	obj "shape" "#54999"
+	{
+		obj "proj_texdef0" "#55000"
+		{
+			"ref" "texdef" "#50361"
+		}
+		obj "polygon" "#54949"
+		{
+			"vec3d" "4" "-208.000000 0.000000 383.999634"
+			"vec3d" "3" "-208.000000 0.000000 240.000000"
+			"vec3d" "2" "-208.000000 -0.000000 -192.000000"
+			"vec3d" "1" "-208.000000 16.000000 -192.000000"
+			"vec3d" "0" "-208.000000 16.000000 351.999664"
+			"int" "num" "5"
+			"ref" "surface" "#54948"
+			"ref" "plane" "#50166"
+		}
+		obj "proj_lightdef" "#55229"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "38"
+			"int" "height" "3"
+			"vec2d" "shift" "-200.000000 -8.000000"
+			"int" "projection" "0"
+		}
+		"string" "tess_name" "sface"
+		"ref" "material" "default"
+	}
+	obj "shape" "#55002"
+	{
+		obj "proj_texdef0" "#55003"
+		{
+			"ref" "texdef" "#50367"
+		}
+		obj "polygon" "#54953"
+		{
+			"vec3d" "3" "256.000000 16.000000 351.999664"
+			"vec3d" "2" "-208.000000 16.000000 351.999664"
+			"vec3d" "1" "-208.000000 16.000000 -192.000000"
+			"vec3d" "0" "256.000000 16.000000 -192.000000"
+			"int" "num" "4"
+			"ref" "surface" "#54952"
+			"ref" "plane" "#50363"
+		}
+		obj "proj_lightdef" "#55230"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "31"
+			"int" "height" "36"
+			"vec2d" "shift" "-216.000000 -200.000000"
+			"int" "projection" "1"
+		}
+		"string" "tess_name" "sface"
+		"ref" "material" "default"
+	}
+	obj "shape" "#55005"
+	{
+		obj "proj_texdef0" "#55006"
+		{
+			"ref" "texdef" "#50200"
+		}
+		obj "polygon" "#54957"
+		{
+			"vec3d" "9" "256.000000 0.000000 383.999664"
+			"vec3d" "8" "192.000000 0.000000 384.000000"
+			"vec3d" "7" "64.000000 0.000000 384.000000"
+			"vec3d" "6" "32.000000 0.000000 384.000000"
+			"vec3d" "5" "-32.000000 0.000000 384.000000"
+			"vec3d" "4" "-64.000000 0.000000 384.000000"
+			"vec3d" "3" "-192.000000 0.000000 384.000000"
+			"vec3d" "2" "-208.000000 -0.000000 383.999664"
+			"vec3d" "1" "-208.000000 16.000000 351.999695"
+			"vec3d" "0" "256.000000 16.000000 351.999695"
+			"int" "num" "10"
+			"ref" "surface" "#54956"
+			"ref" "plane" "#50369"
+		}
+		obj "proj_lightdef" "#55231"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "31"
+			"int" "height" "5"
+			"vec2d" "shift" "-216.000000 328.000000"
+			"int" "projection" "1"
+		}
+		"string" "tess_name" "sface"
+		"ref" "material" "default"
+	}
+	obj "shape" "#55007"
+	{
+		obj "proj_texdef0" "#55008"
+		{
+			"ref" "texdef" "#50361"
+		}
+		obj "polygon" "#54959"
+		{
+			"vec3d" "4" "256.000000 16.000000 351.999664"
+			"vec3d" "3" "256.000000 16.000000 -192.000000"
+			"vec3d" "2" "256.000000 -0.000000 -192.000000"
+			"vec3d" "1" "256.000000 0.000000 240.000000"
+			"vec3d" "0" "256.000000 0.000000 383.999634"
+			"int" "num" "5"
+			"ref" "surface" "#54958"
+			"ref" "plane" "#50038"
+		}
+		obj "proj_lightdef" "#55232"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "38"
+			"int" "height" "3"
+			"vec2d" "shift" "-200.000000 -8.000000"
+			"int" "projection" "0"
+		}
+		"string" "tess_name" "sface"
+		"ref" "material" "default"
+	}
+	obj "shape" "#55010"
+	{
+		obj "proj_texdef0" "#55011"
+		{
+			"ref" "texdef" "#50354"
+		}
+		obj "polygon" "#54964"
+		{
+			"vec3d" "3" "-384.000000 528.000000 272.000000"
+			"vec3d" "2" "-1408.000000 528.000000 272.000000"
+			"vec3d" "1" "-1408.000000 -272.000000 272.000000"
+			"vec3d" "0" "-384.000000 -272.000000 272.000000"
+			"int" "num" "4"
+			"ref" "surface" "#54963"
+			"ref" "plane" "#50027"
+		}
+		obj "proj_lightdef" "#55233"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "66"
+			"int" "height" "52"
+			"vec2d" "shift" "-1416.000000 -280.000000"
+			"int" "projection" "2"
+		}
+		"string" "tess_name" "sface"
+		"ref" "material" "default"
+	}
+	obj "shape" "#55020"
+	{
+		obj "proj_texdef0" "#55021"
+		{
+			"ref" "texdef" "#50101"
+		}
+		obj "polygon" "#54983"
+		{
+			"vec3d" "3" "-1408.000000 528.000000 304.000000"
+			"vec3d" "2" "-1408.000000 -272.000000 304.000000"
+			"vec3d" "1" "-384.000000 -272.000000 304.000000"
+			"vec3d" "0" "-384.000000 528.000000 304.000000"
+			"int" "num" "4"
+			"ref" "surface" "#54982"
+			"ref" "plane" "#50022"
+		}
+		obj "proj_lightdef" "#55234"
+		{
+			"float" "patchsize" "16.000000"
+			"int" "width" "66"
+			"int" "height" "52"
+			"vec2d" "shift" "-1416.000000 -280.000000"
+			"int" "projection" "2"
+		}
+		"string" "tess_name" "sface"
+		"ref" "material" "default"
+	}
+	obj "shape" "#55027"
+	{
+		obj "proj_texdef0" "#55028"
+		{
+			"ref" "texdef" "#50020"
+		}
+		obj "polygon" "#54996"
+		{
+			"vec3d" "3" "-912.000000 208.000000 288.000000"
+			"vec3d" "2" "-912.000000 176.000000 288.000000"
+			"vec3d" "1" "-880.000000 176.000000 288.000000"
+			"vec3d" "0" "-880.000000 208.000000 288.000000"
+			"int" "num" "4"
+			"ref" "surface" "#54995"
+			"ref" "plane" "#50017"
+		}
+		"string" "tess_name" "sface"
+		"ref" "material" "nolight"
+	}
+}
