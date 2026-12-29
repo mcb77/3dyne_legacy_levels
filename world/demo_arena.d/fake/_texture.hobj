@@ -1,14 +1,14 @@
 obj "textures" "textures0"
 {
-	obj "texture" "#50598"
+	obj "texture" "#50541"
 	{
 		"string" "ident" "wall/con1_2"
 	}
-	obj "texture" "#50581"
+	obj "texture" "#50524"
 	{
 		"string" "ident" "stone/rock2_1"
 	}
-	obj "texture" "#50530"
+	obj "texture" "#50473"
 	{
 		"string" "ident" "env/lava2_1"
 	}

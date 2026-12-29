@@ -1,120 +1,120 @@
 obj "archetypes" "archetypes0"
 {
-	obj "pos_player" "#433"
+	obj "pos_player" "#437"
 	{
 		"VEC3D" "origin" "0.000 168.000 -320.000"
 		"VEC3D" "dir" "0.000 -0.148 0.989"
 	}
-	obj "pos_player" "#434"
+	obj "pos_player" "#438"
 	{
 		"VEC3D" "origin" "-288.000 72.000 160.000"
 		"VEC3D" "dir" "0.981 0.000 0.196"
 	}
-	obj "sector" "#435"
+	obj "sector" "#439"
 	{
 		"VEC3D" "origin" "0.000 128.000 0.000"
 		"VEC3D" "ambient" "0.180 0.160 0.150"
 		"VEC3D" "fog" "0.000 0.000 0.000"
 		"FLOAT" "fog_dense" "0.000"
 	}
-	obj "light" "#436"
+	obj "light" "#440"
 	{
 		"VEC3D" "origin" "0.000 240.000 0.000"
 		"FLOAT" "value" "320.00"
 		"VEC3D" "color" "1.000 0.920 0.800"
 		"STRING" "style" "default"
 	}
-	obj "light" "#437"
+	obj "light" "#441"
 	{
 		"VEC3D" "origin" "0.000 32.000 0.000"
 		"FLOAT" "value" "200.00"
 		"VEC3D" "color" "1.000 0.450 0.100"
 		"STRING" "style" "default"
 	}
-	obj "light" "#438"
+	obj "light" "#442"
 	{
 		"VEC3D" "origin" "-256.000 192.000 -304.000"
 		"FLOAT" "value" "220.00"
 		"VEC3D" "color" "0.850 0.900 1.000"
 		"STRING" "style" "default"
 	}
-	obj "light" "#439"
+	obj "light" "#443"
 	{
 		"VEC3D" "origin" "256.000 192.000 -304.000"
 		"FLOAT" "value" "220.00"
 		"VEC3D" "color" "0.850 0.900 1.000"
 		"STRING" "style" "default"
 	}
-	obj "light" "#440"
+	obj "light" "#444"
 	{
 		"VEC3D" "origin" "0.000 136.000 448.000"
 		"FLOAT" "value" "160.00"
 		"VEC3D" "color" "1.000 0.850 0.700"
 		"STRING" "style" "default"
 	}
-	obj "light" "#441"
+	obj "light" "#445"
 	{
 		"VEC3D" "origin" "0.000 180.000 672.000"
 		"FLOAT" "value" "280.00"
 		"VEC3D" "color" "1.000 0.800 0.500"
 		"STRING" "style" "default"
 	}
-	obj "item" "#442"
+	obj "item" "#446"
 	{
 		"VEC3D" "origin" "0.000 68.000 672.000"
 		"STRING" "style" "quad"
 	}
-	obj "item" "#443"
+	obj "item" "#447"
 	{
-		"VEC3D" "origin" "0.000 34.000 0.000"
+		"VEC3D" "origin" "0.000 58.000 0.000"
 		"STRING" "style" "megahealth"
 	}
-	obj "item" "#444"
+	obj "item" "#448"
 	{
 		"VEC3D" "origin" "-128.000 130.000 -304.000"
 		"STRING" "style" "armor"
 	}
-	obj "item" "#445"
+	obj "item" "#449"
 	{
 		"VEC3D" "origin" "-288.000 30.000 0.000"
 		"STRING" "style" "health"
 	}
-	obj "item" "#446"
+	obj "item" "#450"
 	{
 		"VEC3D" "origin" "288.000 30.000 0.000"
 		"STRING" "style" "health"
 	}
-	obj "item" "#447"
+	obj "item" "#451"
 	{
 		"VEC3D" "origin" "128.000 130.000 -304.000"
 		"STRING" "style" "shells"
 	}
-	obj "item" "#448"
+	obj "item" "#452"
 	{
 		"VEC3D" "origin" "-288.000 30.000 256.000"
 		"STRING" "style" "rocket"
 	}
-	obj "item" "#449"
+	obj "item" "#453"
 	{
 		"VEC3D" "origin" "288.000 30.000 256.000"
 		"STRING" "style" "shotgun"
 	}
-	obj "item" "#450"
+	obj "item" "#454"
 	{
 		"VEC3D" "origin" "-192.000 30.000 672.000"
 		"STRING" "style" "key_red"
 	}
-	obj "item" "#451"
+	obj "item" "#455"
 	{
 		"VEC3D" "origin" "192.000 30.000 672.000"
 		"STRING" "style" "key_blue"
 	}
-	obj "item" "#452"
+	obj "item" "#456"
 	{
 		"VEC3D" "origin" "0.000 130.000 -256.000"
 		"STRING" "style" "key_yellow"
 	}
-	obj "door" "#453"
+	obj "door" "#457"
 	{
 		"VEC3D" "origin" "0.000 80.000 400.000"
 		"VEC3D" "size" "192.000 160.000 20.000"
@@ -125,7 +125,7 @@ obj "archetypes" "archetypes0"
 		"STRING" "key" "none"
 		"STRING" "style" "metal"
 	}
-	obj "door" "#454"
+	obj "door" "#458"
 	{
 		"VEC3D" "origin" "0.000 80.000 496.000"
 		"VEC3D" "size" "192.000 160.000 20.000"
@@ -135,31 +135,31 @@ obj "archetypes" "archetypes0"
 		"STRING" "trigger" "auto"
 		"STRING" "key" "yellow"
 	}
-	obj "monster" "#455"
+	obj "monster" "#459"
 	{
 		"VEC3D" "origin" "-192.000 72.000 288.000"
 		"STRING" "style" "trooper"
 		"VEC3D" "dir" "0.000 0.000 -1.000"
 	}
-	obj "monster" "#456"
+	obj "monster" "#460"
 	{
 		"VEC3D" "origin" "192.000 72.000 288.000"
 		"STRING" "style" "trooper"
 		"VEC3D" "dir" "0.000 0.000 -1.000"
 	}
-	obj "monster" "#457"
+	obj "monster" "#461"
 	{
 		"VEC3D" "origin" "288.000 72.000 96.000"
 		"STRING" "style" "berserker"
 		"VEC3D" "dir" "-0.958 0.000 -0.287"
 	}
-	obj "monster" "#458"
+	obj "monster" "#462"
 	{
 		"VEC3D" "origin" "0.000 144.000 96.000"
 		"STRING" "style" "imp"
 		"VEC3D" "dir" "0.000 0.000 -1.000"
 	}
-	obj "monster" "#459"
+	obj "monster" "#463"
 	{
 		"VEC3D" "origin" "0.000 72.000 752.000"
 		"STRING" "style" "heavy"
