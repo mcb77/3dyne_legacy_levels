@@ -1,1936 +1,2824 @@
 obj "mapnodes" "topnode"
 {
-	obj "mapnode_back" "#57071"
+	obj "mapnode_back" "#60316"
 	{
-		obj "mapnode_back" "#57441"
+		obj "mapnode_back" "#60755"
 		{
-			obj "mapnode_back" "#57752"
+			obj "mapnode_back" "#60889"
 			{
-				obj "mapnode_back" "#57827"
+				obj "mapnode_back" "#60941"
 				{
-					"ref" "brush" "#57828"
-				}
-				obj "mapnode_front" "#57753"
-				{
-					obj "mapnode_back" "#57769"
+					obj "mapnode_back" "#60983"
 					{
-						obj "mapnode_back" "#57812"
+						"ref" "brush" "#60991"
+						"ref" "brush" "#60984"
+					}
+					obj "mapnode_front" "#60942"
+					{
+						obj "mapnode_back" "#60975"
 						{
-							"ref" "brush" "#57820"
-							"ref" "brush" "#57813"
+							"ref" "brush" "#60976"
 						}
-						obj "mapnode_front" "#57770"
+						obj "mapnode_front" "#60943"
 						{
-							obj "mapnode_back" "#57797"
+							obj "mapnode_back" "#60965"
 							{
-								"ref" "brush" "#57805"
-								"ref" "brush" "#57798"
+								obj "mapnode_back" "#60967"
+								{
+									"ref" "brush" "#60968"
+								}
+								obj "mapnode_front" "#60966"
+								{
+									"vec3d" "max" "-256 96 -181.333328 "
+									"vec3d" "min" "-384 80 -202.666672 "
+									"vec3d" "center" "-320 88 -192 "
+									"ref" "touchleaf" "#60967"
+									"ref" "touchleaf" "#60975"
+									"ref" "touchleaf" "#60983"
+									"int" "bitpos" "0"
+									"ref" "visleaf" "#63976"
+								}
+								"ref" "plane" "#50672"
 							}
-							obj "mapnode_front" "#57771"
+							obj "mapnode_front" "#60944"
 							{
-								obj "mapnode_back" "#57787"
+								obj "mapnode_back" "#60955"
+								{
+									obj "mapnode_back" "#60957"
+									{
+										"ref" "brush" "#60958"
+									}
+									obj "mapnode_front" "#60956"
+									{
+										"vec3d" "max" "-256 96 -160 "
+										"vec3d" "min" "-384 64 -181.333328 "
+										"vec3d" "center" "-320 80 -172.190475 "
+										"ref" "touchleaf" "#60957"
+										"ref" "touchleaf" "#60975"
+										"ref" "touchleaf" "#60967"
+										"int" "bitpos" "1"
+										"ref" "visleaf" "#63968"
+									}
+									"ref" "plane" "#50683"
+								}
+								obj "mapnode_front" "#60945"
+								{
+									obj "mapnode_back" "#60947"
+									{
+										"ref" "brush" "#60948"
+									}
+									obj "mapnode_front" "#60946"
+									{
+										"vec3d" "max" "-256 96 -138.666672 "
+										"vec3d" "min" "-384 48 -160 "
+										"vec3d" "center" "-327 71 -149.333344 "
+										"ref" "touchleaf" "#60947"
+										"ref" "touchleaf" "#60975"
+										"ref" "touchleaf" "#60957"
+										"int" "bitpos" "2"
+										"ref" "visleaf" "#63959"
+									}
+									"ref" "plane" "#50694"
+								}
+								"ref" "plane" "#50679"
+							}
+							"ref" "plane" "#50668"
+						}
+						"ref" "plane" "#50336"
+					}
+					"ref" "plane" "#50657"
+				}
+				obj "mapnode_front" "#60890"
+				{
+					obj "mapnode_back" "#60933"
+					{
+						"ref" "brush" "#60934"
+					}
+					obj "mapnode_front" "#60891"
+					{
+						obj "mapnode_back" "#60925"
+						{
+							"ref" "brush" "#60926"
+						}
+						obj "mapnode_front" "#60892"
+						{
+							obj "mapnode_back" "#60909"
+							{
+								obj "mapnode_back" "#60911"
+								{
+									obj "mapnode_back" "#60924"
+									{
+										"vec3d" "max" "-228 25 -138.666672 "
+										"vec3d" "min" "-256 0 -224 "
+										"vec3d" "center" "-243.166672 13.708334 -175.666672 "
+										"ref" "touchleaf" "#60933"
+										"ref" "touchleaf" "#60925"
+										"ref" "touchleaf" "#60916"
+										"ref" "touchleaf" "#60983"
+										"ref" "touchleaf" "#60947"
+										"ref" "touchleaf" "#60957"
+										"ref" "touchleaf" "#60967"
+										"int" "bitpos" "3"
+										"ref" "visleaf" "#63946"
+									}
+									obj "mapnode_front" "#60912"
+									{
+										obj "mapnode_back" "#60914"
+										{
+											obj "mapnode_back" "#60916"
+											{
+												"ref" "brush" "#60917"
+											}
+											obj "mapnode_front" "#60915"
+											{
+												"vec3d" "max" "-156 24 -138.666672 "
+												"vec3d" "min" "-228 0 -156 "
+												"vec3d" "center" "-192.000015 12.571429 -146.095261 "
+												"ref" "touchleaf" "#60916"
+												"ref" "touchleaf" "#60933"
+												"int" "bitpos" "4"
+												"ref" "visleaf" "#63938"
+											}
+											"ref" "plane" "#50578"
+										}
+										obj "mapnode_front" "#60913"
+										{
+											"vec3d" "max" "-156 25 -138.666672 "
+											"vec3d" "min" "-228 24 -224 "
+											"vec3d" "center" "-192 24.636364 -180.969711 "
+											"ref" "touchleaf" "#60899"
+											"ref" "touchleaf" "#60925"
+											"ref" "touchleaf" "#60916"
+											"int" "bitpos" "5"
+											"ref" "visleaf" "#63926"
+										}
+										"ref" "plane" "#50546"
+									}
+									"ref" "plane" "#50608"
+								}
+								obj "mapnode_front" "#60910"
+								{
+									"vec3d" "max" "-128 25 -138.666672 "
+									"vec3d" "min" "-156 0 -224 "
+									"vec3d" "center" "-145.111115 14.111112 -173.777786 "
+									"ref" "touchleaf" "#60925"
+									"ref" "touchleaf" "#60933"
+									"ref" "touchleaf" "#60916"
+									"int" "bitpos" "6"
+									"ref" "visleaf" "#63916"
+								}
+								"ref" "plane" "#50611"
+							}
+							obj "mapnode_front" "#60893"
+							{
+								obj "mapnode_back" "#60895"
+								{
+									obj "mapnode_back" "#60908"
+									{
+										"vec3d" "max" "-207.399994 96 -138.666672 "
+										"vec3d" "min" "-256 25 -224 "
+										"vec3d" "center" "-237.543762 57.156250 -178.000015 "
+										"ref" "touchleaf" "#60925"
+										"ref" "touchleaf" "#60899"
+										"ref" "touchleaf" "#60983"
+										"ref" "touchleaf" "#60947"
+										"ref" "touchleaf" "#60957"
+										"ref" "touchleaf" "#60967"
+										"int" "bitpos" "7"
+										"ref" "visleaf" "#63899"
+									}
+									obj "mapnode_front" "#60896"
+									{
+										obj "mapnode_back" "#60898"
+										{
+											obj "mapnode_back" "#60907"
+											{
+												"vec3d" "max" "-176.600006 96 -207.399994 "
+												"vec3d" "min" "-207.399994 25 -224 "
+												"vec3d" "center" "-192 60.500000 -215.699997 "
+												"ref" "touchleaf" "#60899"
+												"ref" "touchleaf" "#60925"
+												"int" "bitpos" "8"
+												"ref" "visleaf" "#63892"
+											}
+											obj "mapnode_front" "#60899"
+											{
+												"ref" "brush" "#60900"
+											}
+											"ref" "plane" "#50593"
+										}
+										obj "mapnode_front" "#60897"
+										{
+											"vec3d" "max" "-176.600006 96 -138.666672 "
+											"vec3d" "min" "-207.399994 25 -176.600006 "
+											"vec3d" "center" "-192.000015 56.428574 -154.923813 "
+											"ref" "touchleaf" "#60899"
+											"int" "bitpos" "9"
+											"ref" "visleaf" "#63884"
+										}
+										"ref" "plane" "#50596"
+									}
+									"ref" "plane" "#50626"
+								}
+								obj "mapnode_front" "#60894"
+								{
+									"vec3d" "max" "-128 96 -138.666672 "
+									"vec3d" "min" "-176.600006 25 -224 "
+									"vec3d" "center" "-157.530014 54.100002 -179.200027 "
+									"ref" "touchleaf" "#60925"
+									"ref" "touchleaf" "#60899"
+									"int" "bitpos" "10"
+									"ref" "visleaf" "#63873"
+								}
+								"ref" "plane" "#50629"
+							}
+							"ref" "plane" "#50560"
+						}
+						"ref" "plane" "#50654"
+					}
+					"ref" "plane" "#50028"
+				}
+				"ref" "plane" "#50103"
+			}
+			obj "mapnode_front" "#60756"
+			{
+				obj "mapnode_back" "#60832"
+				{
+					obj "mapnode_back" "#60841"
+					{
+						obj "mapnode_back" "#60881"
+						{
+							"ref" "brush" "#60882"
+						}
+						obj "mapnode_front" "#60842"
+						{
+							obj "mapnode_back" "#60871"
+							{
+								obj "mapnode_back" "#60873"
+								{
+									"ref" "brush" "#60874"
+								}
+								obj "mapnode_front" "#60872"
+								{
+									"vec3d" "max" "-132 288 -228 "
+									"vec3d" "min" "-384 96 -384 "
+									"vec3d" "center" "-213.625000 199.500000 -290.375000 "
+									"ref" "touchleaf" "#60873"
+									"ref" "touchleaf" "#60848"
+									"ref" "touchleaf" "#60881"
+									"ref" "touchleaf" "#60798"
+									"ref" "touchleaf" "#60833"
+									"ref" "touchleaf" "#60925"
+									"ref" "touchleaf" "#60983"
+									"int" "bitpos" "11"
+									"ref" "visleaf" "#63856"
+								}
+								"ref" "plane" "#50336"
+							}
+							obj "mapnode_front" "#60843"
+							{
+								obj "mapnode_back" "#60845"
+								{
+									obj "mapnode_back" "#60870"
+									{
+										"vec3d" "max" "-128 100 -376 "
+										"vec3d" "min" "-132 96 -384 "
+										"vec3d" "center" "-130 98 -380 "
+										"ref" "touchleaf" "#60881"
+										"ref" "touchleaf" "#60848"
+										"ref" "touchleaf" "#60925"
+										"int" "bitpos" "12"
+										"ref" "visleaf" "#63849"
+									}
+									obj "mapnode_front" "#60846"
+									{
+										obj "mapnode_back" "#60848"
+										{
+											"ref" "brush" "#60863"
+											"ref" "brush" "#60856"
+											"ref" "brush" "#60849"
+										}
+										obj "mapnode_front" "#60847"
+										{
+											"vec3d" "max" "-128 288 -376 "
+											"vec3d" "min" "-132 236 -384 "
+											"vec3d" "center" "-129.714294 261.142883 -380.000031 "
+											"ref" "touchleaf" "#60848"
+											"ref" "touchleaf" "#60881"
+											"ref" "touchleaf" "#60833"
+											"int" "bitpos" "13"
+											"ref" "visleaf" "#63841"
+										}
+										"ref" "plane" "#50394"
+									}
+									"ref" "plane" "#50402"
+								}
+								obj "mapnode_front" "#60844"
+								{
+									"vec3d" "max" "-128 288 -228 "
+									"vec3d" "min" "-132 96 -376 "
+									"vec3d" "center" "-129.285721 190.857147 -307.285736 "
+									"ref" "touchleaf" "#60833"
+									"ref" "touchleaf" "#60848"
+									"ref" "touchleaf" "#60925"
+									"int" "bitpos" "14"
+									"ref" "visleaf" "#63826"
+								}
+								"ref" "plane" "#50368"
+							}
+							"ref" "plane" "#50386"
+						}
+						"ref" "plane" "#50365"
+					}
+					obj "mapnode_front" "#60833"
+					{
+						"ref" "brush" "#60834"
+					}
+					"ref" "plane" "#50317"
+				}
+				obj "mapnode_front" "#60757"
+				{
+					obj "mapnode_back" "#60766"
+					{
+						obj "mapnode_back" "#60824"
+						{
+							"ref" "brush" "#60825"
+						}
+						obj "mapnode_front" "#60767"
+						{
+							obj "mapnode_back" "#60808"
+							{
+								obj "mapnode_back" "#60810"
+								{
+									obj "mapnode_back" "#60823"
+									{
+										"vec3d" "max" "-207.399994 256 -138.666672 "
+										"vec3d" "min" "-384 96 -228 "
+										"vec3d" "center" "-291.038086 167.809525 -178.539688 "
+										"ref" "touchleaf" "#60824"
+										"ref" "touchleaf" "#60786"
+										"ref" "touchleaf" "#60814"
+										"ref" "touchleaf" "#60925"
+										"ref" "touchleaf" "#60983"
+										"int" "bitpos" "15"
+										"ref" "visleaf" "#63804"
+									}
+									obj "mapnode_front" "#60811"
+									{
+										obj "mapnode_back" "#60813"
+										{
+											obj "mapnode_back" "#60822"
+											{
+												"vec3d" "max" "-176.600006 256 -207.399994 "
+												"vec3d" "min" "-207.399994 96 -228 "
+												"vec3d" "center" "-192 176 -217.274994 "
+												"ref" "touchleaf" "#60814"
+												"ref" "touchleaf" "#60786"
+												"ref" "touchleaf" "#60925"
+												"int" "bitpos" "16"
+												"ref" "visleaf" "#63795"
+											}
+											obj "mapnode_front" "#60814"
+											{
+												"ref" "brush" "#60815"
+											}
+											"ref" "plane" "#50593"
+										}
+										obj "mapnode_front" "#60812"
+										{
+											"vec3d" "max" "-176.600006 256 -138.666672 "
+											"vec3d" "min" "-207.399994 96 -176.600006 "
+											"vec3d" "center" "-192 182 -157.558334 "
+											"ref" "touchleaf" "#60786"
+											"ref" "touchleaf" "#60814"
+											"int" "bitpos" "17"
+											"ref" "visleaf" "#63786"
+										}
+										"ref" "plane" "#50596"
+									}
+									"ref" "plane" "#50626"
+								}
+								obj "mapnode_front" "#60809"
+								{
+									"vec3d" "max" "-128 256 -138.666672 "
+									"vec3d" "min" "-176.600006 96 -228 "
+									"vec3d" "center" "-148.010010 184.800003 -198.100006 "
+									"ref" "touchleaf" "#60786"
+									"ref" "touchleaf" "#60814"
+									"ref" "touchleaf" "#60925"
+									"int" "bitpos" "18"
+									"ref" "visleaf" "#63765"
+								}
+								"ref" "plane" "#50629"
+							}
+							obj "mapnode_front" "#60768"
+							{
+								obj "mapnode_back" "#60785"
+								{
+									obj "mapnode_back" "#60794"
+									{
+										obj "mapnode_back" "#60796"
+										{
+											obj "mapnode_back" "#60807"
+											{
+												"vec3d" "max" "-228 288 -208 "
+												"vec3d" "min" "-384 256 -228 "
+												"vec3d" "center" "-294.857147 270.857147 -218.000015 "
+												"ref" "touchleaf" "#60786"
+												"ref" "touchleaf" "#60758"
+												"ref" "touchleaf" "#60824"
+												"ref" "touchleaf" "#60798"
+												"int" "bitpos" "19"
+												"ref" "visleaf" "#63757"
+											}
+											obj "mapnode_front" "#60797"
+											{
+												obj "mapnode_back" "#60806"
+												{
+													"vec3d" "max" "-156 264 -208 "
+													"vec3d" "min" "-228 256 -228 "
+													"vec3d" "center" "-192 259 -218 "
+													"ref" "touchleaf" "#60798"
+													"ref" "touchleaf" "#60786"
+													"int" "bitpos" "20"
+													"ref" "visleaf" "#63748"
+												}
+												obj "mapnode_front" "#60798"
+												{
+													"ref" "brush" "#60799"
+												}
+												"ref" "plane" "#50532"
+											}
+											"ref" "plane" "#50608"
+										}
+										obj "mapnode_front" "#60795"
+										{
+											"vec3d" "max" "-128 288 -208 "
+											"vec3d" "min" "-156 256 -228 "
+											"vec3d" "center" "-142.500000 271 -219.250000 "
+											"ref" "touchleaf" "#60758"
+											"ref" "touchleaf" "#60786"
+											"ref" "touchleaf" "#60798"
+											"int" "bitpos" "21"
+											"ref" "visleaf" "#63739"
+										}
+										"ref" "plane" "#50611"
+									}
+									obj "mapnode_front" "#60786"
+									{
+										"ref" "brush" "#60787"
+									}
+									"ref" "plane" "#50354"
+								}
+								obj "mapnode_front" "#60769"
+								{
+									obj "mapnode_back" "#60771"
+									{
+										obj "mapnode_back" "#60784"
+										{
+											"vec3d" "max" "-228 288 -138.666672 "
+											"vec3d" "min" "-384 256 -176 "
+											"vec3d" "center" "-286.500000 271.500000 -157.166672 "
+											"ref" "touchleaf" "#60824"
+											"ref" "touchleaf" "#60758"
+											"ref" "touchleaf" "#60775"
+											"ref" "touchleaf" "#60786"
+											"int" "bitpos" "22"
+											"ref" "visleaf" "#63730"
+										}
+										obj "mapnode_front" "#60772"
+										{
+											obj "mapnode_back" "#60783"
+											{
+												"vec3d" "max" "-156 264 -138.666672 "
+												"vec3d" "min" "-228 256 -176 "
+												"vec3d" "center" "-192 259.555573 -157.185196 "
+												"ref" "touchleaf" "#60775"
+												"ref" "touchleaf" "#60786"
+												"int" "bitpos" "23"
+												"ref" "visleaf" "#63720"
+											}
+											obj "mapnode_front" "#60773"
+											{
+												obj "mapnode_back" "#60775"
+												{
+													"ref" "brush" "#60776"
+												}
+												obj "mapnode_front" "#60774"
+												{
+													"vec3d" "max" "-156 288 -138.666672 "
+													"vec3d" "min" "-228 264 -156 "
+													"vec3d" "center" "-192 276 -147.333359 "
+													"ref" "touchleaf" "#60775"
+													"ref" "touchleaf" "#60758"
+													"int" "bitpos" "24"
+													"ref" "visleaf" "#63713"
+												}
+												"ref" "plane" "#50578"
+											}
+											"ref" "plane" "#50532"
+										}
+										"ref" "plane" "#50608"
+									}
+									obj "mapnode_front" "#60770"
+									{
+										"vec3d" "max" "-128 288 -138.666672 "
+										"vec3d" "min" "-156 256 -176 "
+										"vec3d" "center" "-145.500000 271.500000 -157.166672 "
+										"ref" "touchleaf" "#60758"
+										"ref" "touchleaf" "#60775"
+										"ref" "touchleaf" "#60786"
+										"int" "bitpos" "25"
+										"ref" "visleaf" "#63704"
+									}
+									"ref" "plane" "#50611"
+								}
+								"ref" "plane" "#50357"
+							}
+							"ref" "plane" "#50213"
+						}
+						"ref" "plane" "#50336"
+					}
+					obj "mapnode_front" "#60758"
+					{
+						"ref" "brush" "#60759"
+					}
+					"ref" "plane" "#50317"
+				}
+				"ref" "plane" "#50575"
+			}
+			"ref" "plane" "#50661"
+		}
+		obj "mapnode_front" "#60317"
+		{
+			obj "mapnode_back" "#60452"
+			{
+				obj "mapnode_back" "#60662"
+				{
+					obj "mapnode_back" "#60726"
+					{
+						"ref" "brush" "#60748"
+						"ref" "brush" "#60741"
+						"ref" "brush" "#60734"
+						"ref" "brush" "#60727"
+					}
+					obj "mapnode_front" "#60663"
+					{
+						obj "mapnode_back" "#60711"
+						{
+							"ref" "brush" "#60719"
+							"ref" "brush" "#60712"
+						}
+						obj "mapnode_front" "#60664"
+						{
+							obj "mapnode_back" "#60681"
+							{
+								obj "mapnode_back" "#60696"
+								{
+									"ref" "brush" "#60704"
+									"ref" "brush" "#60697"
+								}
+								obj "mapnode_front" "#60682"
+								{
+									obj "mapnode_back" "#60684"
+									{
+										obj "mapnode_back" "#60695"
+										{
+											"vec3d" "max" "-376 12 384 "
+											"vec3d" "min" "-384 0 -96 "
+											"vec3d" "center" "-380.000031 6.857143 142.285721 "
+											"ref" "touchleaf" "#60696"
+											"ref" "touchleaf" "#60711"
+											"ref" "touchleaf" "#60416"
+											"ref" "touchleaf" "#60726"
+											"ref" "touchleaf" "#60687"
+											"int" "bitpos" "26"
+											"ref" "visleaf" "#63696"
+										}
+										obj "mapnode_front" "#60685"
+										{
+											obj "mapnode_back" "#60687"
+											{
+												"ref" "brush" "#60688"
+											}
+											obj "mapnode_front" "#60686"
+											{
+												"vec3d" "max" "-376 16 384 "
+												"vec3d" "min" "-384 12 132 "
+												"vec3d" "center" "-380 14 258 "
+												"ref" "touchleaf" "#60687"
+												"ref" "touchleaf" "#60416"
+												"ref" "touchleaf" "#60711"
+												"int" "bitpos" "27"
+												"ref" "visleaf" "#63689"
+											}
+											"ref" "plane" "#50480"
+										}
+										"ref" "plane" "#50459"
+									}
+									obj "mapnode_front" "#60683"
+									{
+										"vec3d" "max" "-256 16 384 "
+										"vec3d" "min" "-376 0 -96 "
+										"vec3d" "center" "-329.333344 10 141.333328 "
+										"ref" "touchleaf" "#60726"
+										"ref" "touchleaf" "#60416"
+										"ref" "touchleaf" "#60696"
+										"ref" "touchleaf" "#60687"
+										"int" "bitpos" "28"
+										"ref" "visleaf" "#63679"
+									}
+									"ref" "plane" "#50486"
+								}
+								"ref" "plane" "#50710"
+							}
+							obj "mapnode_front" "#60665"
+							{
+								obj "mapnode_back" "#60667"
+								{
+									obj "mapnode_back" "#60680"
+									{
+										"vec3d" "max" "-228 16 384 "
+										"vec3d" "min" "-256 0 -138.666672 "
+										"vec3d" "center" "-240.727280 9.454546 94.424240 "
+										"ref" "touchleaf" "#60726"
+										"ref" "touchleaf" "#60416"
+										"ref" "touchleaf" "#60671"
+										"ref" "touchleaf" "#60696"
+										"int" "bitpos" "29"
+										"ref" "visleaf" "#63667"
+									}
+									obj "mapnode_front" "#60668"
+									{
+										obj "mapnode_back" "#60670"
+										{
+											obj "mapnode_back" "#60679"
+											{
+												"vec3d" "max" "-156 16 156 "
+												"vec3d" "min" "-228 0 -138.666672 "
+												"vec3d" "center" "-192 10 8.333330 "
+												"ref" "touchleaf" "#60671"
+												"ref" "touchleaf" "#60726"
+												"int" "bitpos" "30"
+												"ref" "visleaf" "#63658"
+											}
+											obj "mapnode_front" "#60671"
+											{
+												"ref" "brush" "#60672"
+											}
+											"ref" "plane" "#50526"
+										}
+										obj "mapnode_front" "#60669"
+										{
+											"vec3d" "max" "-156 16 384 "
+											"vec3d" "min" "-228 0 228 "
+											"vec3d" "center" "-192 8 306 "
+											"ref" "touchleaf" "#60416"
+											"ref" "touchleaf" "#60726"
+											"ref" "touchleaf" "#60671"
+											"int" "bitpos" "31"
+											"ref" "visleaf" "#63651"
+										}
+										"ref" "plane" "#50529"
+									}
+									"ref" "plane" "#50608"
+								}
+								obj "mapnode_front" "#60666"
+								{
+									"vec3d" "max" "-128 16 384 "
+									"vec3d" "min" "-156 0 -138.666672 "
+									"vec3d" "center" "-142 9.333334 136.888885 "
+									"ref" "touchleaf" "#60416"
+									"ref" "touchleaf" "#59750"
+									"ref" "touchleaf" "#60726"
+									"ref" "touchleaf" "#60671"
+									"int" "bitpos" "32"
+									"ref" "visleaf" "#63638"
+								}
+								"ref" "plane" "#50611"
+							}
+							"ref" "plane" "#50103"
+						}
+						"ref" "plane" "#50336"
+					}
+					"ref" "plane" "#50028"
+				}
+				obj "mapnode_front" "#60453"
+				{
+					obj "mapnode_back" "#60548"
+					{
+						obj "mapnode_back" "#60600"
+						{
+							obj "mapnode_back" "#60654"
+							{
+								"ref" "brush" "#60655"
+							}
+							obj "mapnode_front" "#60601"
+							{
+								obj "mapnode_back" "#60616"
+								{
+									obj "mapnode_back" "#60629"
+									{
+										obj "mapnode_back" "#60644"
+										{
+											obj "mapnode_back" "#60646"
+											{
+												"ref" "brush" "#60647"
+											}
+											obj "mapnode_front" "#60645"
+											{
+												"vec3d" "max" "-128 32 -117.333336 "
+												"vec3d" "min" "-256 16 -138.666672 "
+												"vec3d" "center" "-187.733337 23.200001 -132.266663 "
+												"ref" "touchleaf" "#60646"
+												"int" "bitpos" "33"
+												"ref" "visleaf" "#63622"
+											}
+											"ref" "plane" "#50103"
+										}
+										obj "mapnode_front" "#60630"
+										{
+											obj "mapnode_back" "#60632"
+											{
+												obj "mapnode_back" "#60634"
+												{
+													obj "mapnode_back" "#60643"
+													{
+														"vec3d" "max" "-376 144 -132 "
+														"vec3d" "min" "-384 32 -138.666672 "
+														"vec3d" "center" "-380 84 -136.166672 "
+														"ref" "touchleaf" "#60635"
+														"ref" "touchleaf" "#60654"
+														"ref" "touchleaf" "#60646"
+														"ref" "touchleaf" "#60947"
+														"int" "bitpos" "34"
+														"ref" "visleaf" "#63613"
+													}
+													obj "mapnode_front" "#60635"
+													{
+														"ref" "brush" "#60636"
+													}
+													"ref" "plane" "#50490"
+												}
+												obj "mapnode_front" "#60633"
+												{
+													"vec3d" "max" "-376 144 -117.333336 "
+													"vec3d" "min" "-384 32 -128 "
+													"vec3d" "center" "-380 88 -122.666679 "
+													"ref" "touchleaf" "#60654"
+													"ref" "touchleaf" "#60607"
+													"ref" "touchleaf" "#60635"
+													"ref" "touchleaf" "#60646"
+													"int" "bitpos" "35"
+													"ref" "visleaf" "#63606"
+												}
+												"ref" "plane" "#50493"
+											}
+											obj "mapnode_front" "#60631"
+											{
+												"vec3d" "max" "-128 144 -117.333336 "
+												"vec3d" "min" "-376 32 -138.666672 "
+												"vec3d" "center" "-257 82 -132.916656 "
+												"ref" "touchleaf" "#60635"
+												"ref" "touchleaf" "#60646"
+												"ref" "touchleaf" "#60947"
+												"int" "bitpos" "36"
+												"ref" "visleaf" "#63589"
+											}
+											"ref" "plane" "#50486"
+										}
+										"ref" "plane" "#50032"
+									}
+									obj "mapnode_front" "#60617"
+									{
+										obj "mapnode_back" "#60619"
+										{
+											obj "mapnode_back" "#60628"
+											{
+												"vec3d" "max" "-376 144 128 "
+												"vec3d" "min" "-384 16 -117.333336 "
+												"vec3d" "center" "-380 66 -22.666670 "
+												"ref" "touchleaf" "#60620"
+												"ref" "touchleaf" "#60607"
+												"ref" "touchleaf" "#60654"
+												"ref" "touchleaf" "#60646"
+												"ref" "touchleaf" "#60696"
+												"ref" "touchleaf" "#60687"
+												"int" "bitpos" "37"
+												"ref" "visleaf" "#63580"
+											}
+											obj "mapnode_front" "#60620"
+											{
+												"ref" "brush" "#60621"
+											}
+											"ref" "plane" "#50477"
+										}
+										obj "mapnode_front" "#60618"
+										{
+											"vec3d" "max" "-128 144 132 "
+											"vec3d" "min" "-376 16 -117.333336 "
+											"vec3d" "center" "-230.900009 51.174999 33.133335 "
+											"ref" "touchleaf" "#60620"
+											"ref" "touchleaf" "#60646"
+											"ref" "touchleaf" "#60696"
+											"int" "bitpos" "38"
+											"ref" "visleaf" "#63559"
+										}
+										"ref" "plane" "#50486"
+									}
+									"ref" "plane" "#50701"
+								}
+								obj "mapnode_front" "#60602"
+								{
+									obj "mapnode_back" "#60604"
+									{
+										obj "mapnode_back" "#60606"
+										{
+											obj "mapnode_back" "#60615"
+											{
+												"vec3d" "max" "-376 148 -132 "
+												"vec3d" "min" "-384 144 -138.666672 "
+												"vec3d" "center" "-380 146 -135.333344 "
+												"ref" "touchleaf" "#60607"
+												"ref" "touchleaf" "#60654"
+												"int" "bitpos" "39"
+												"ref" "visleaf" "#63552"
+											}
+											obj "mapnode_front" "#60607"
+											{
+												"ref" "brush" "#60608"
+											}
+											"ref" "plane" "#50490"
+										}
+										obj "mapnode_front" "#60605"
+										{
+											"vec3d" "max" "-376 256 132 "
+											"vec3d" "min" "-384 148 -138.666672 "
+											"vec3d" "center" "-380 208 -16.888893 "
+											"ref" "touchleaf" "#60531"
+											"ref" "touchleaf" "#60654"
+											"ref" "touchleaf" "#60607"
+											"int" "bitpos" "40"
+											"ref" "visleaf" "#63542"
+										}
+										"ref" "plane" "#50451"
+									}
+									obj "mapnode_front" "#60603"
+									{
+										"vec3d" "max" "-128 256 132 "
+										"vec3d" "min" "-376 144 -138.666672 "
+										"vec3d" "center" "-251 196.875000 -9.624997 "
+										"ref" "touchleaf" "#60531"
+										"ref" "touchleaf" "#60607"
+										"int" "bitpos" "41"
+										"ref" "visleaf" "#63525"
+									}
+									"ref" "plane" "#50486"
+								}
+								"ref" "plane" "#50429"
+							}
+							"ref" "plane" "#50336"
+						}
+						obj "mapnode_front" "#60549"
+						{
+							obj "mapnode_back" "#60583"
+							{
+								obj "mapnode_back" "#60585"
+								{
+									"ref" "brush" "#60593"
+									"ref" "brush" "#60586"
+								}
+								obj "mapnode_front" "#60584"
+								{
+									"vec3d" "max" "-228 256 384 "
+									"vec3d" "min" "-384 16 132 "
+									"vec3d" "center" "-301.894745 119.842110 212.210526 "
+									"ref" "touchleaf" "#60585"
+									"ref" "touchleaf" "#60574"
+									"ref" "touchleaf" "#60489"
+									"ref" "touchleaf" "#60416"
+									"ref" "touchleaf" "#60607"
+									"ref" "touchleaf" "#60620"
+									"int" "bitpos" "42"
+									"ref" "visleaf" "#63505"
+								}
+								"ref" "plane" "#50336"
+							}
+							obj "mapnode_front" "#60550"
+							{
+								obj "mapnode_back" "#60567"
+								{
+									obj "mapnode_back" "#60569"
+									{
+										obj "mapnode_back" "#60571"
+										{
+											obj "mapnode_back" "#60573"
+											{
+												obj "mapnode_back" "#60582"
+												{
+													"vec3d" "max" "-156 24 156 "
+													"vec3d" "min" "-228 16 132 "
+													"vec3d" "center" "-192 20 144 "
+													"ref" "touchleaf" "#60574"
+													"int" "bitpos" "43"
+													"ref" "visleaf" "#63498"
+												}
+												obj "mapnode_front" "#60574"
+												{
+													"ref" "brush" "#60575"
+												}
+												"ref" "plane" "#50526"
+											}
+											obj "mapnode_front" "#60572"
+											{
+												"vec3d" "max" "-156 24 384 "
+												"vec3d" "min" "-228 16 228 "
+												"vec3d" "center" "-192 20 306 "
+												"ref" "touchleaf" "#60416"
+												"ref" "touchleaf" "#60574"
+												"int" "bitpos" "44"
+												"ref" "visleaf" "#63491"
+											}
+											"ref" "plane" "#50529"
+										}
+										obj "mapnode_front" "#60570"
+										{
+											"vec3d" "max" "-156 25 384 "
+											"vec3d" "min" "-228 24 132 "
+											"vec3d" "center" "-192 24.583334 236 "
+											"ref" "touchleaf" "#60416"
+											"ref" "touchleaf" "#60557"
+											"ref" "touchleaf" "#60574"
+											"int" "bitpos" "45"
+											"ref" "visleaf" "#63478"
+										}
+										"ref" "plane" "#50546"
+									}
+									obj "mapnode_front" "#60568"
+									{
+										"vec3d" "max" "-128 25 384 "
+										"vec3d" "min" "-156 16 132 "
+										"vec3d" "center" "-143.272736 20.727274 245.272736 "
+										"ref" "touchleaf" "#59750"
+										"ref" "touchleaf" "#60416"
+										"ref" "touchleaf" "#60574"
+										"int" "bitpos" "46"
+										"ref" "visleaf" "#63466"
+									}
+									"ref" "plane" "#50611"
+								}
+								obj "mapnode_front" "#60551"
+								{
+									obj "mapnode_back" "#60553"
+									{
+										obj "mapnode_back" "#60566"
+										{
+											"vec3d" "max" "-207.399994 256 384 "
+											"vec3d" "min" "-228 25 132 "
+											"vec3d" "center" "-215.983322 169.666672 217 "
+											"ref" "touchleaf" "#60489"
+											"ref" "touchleaf" "#60416"
+											"ref" "touchleaf" "#60557"
+											"int" "bitpos" "47"
+											"ref" "visleaf" "#63453"
+										}
+										obj "mapnode_front" "#60554"
+										{
+											obj "mapnode_back" "#60556"
+											{
+												obj "mapnode_back" "#60565"
+												{
+													"vec3d" "max" "-176.600006 256 176.600006 "
+													"vec3d" "min" "-207.399994 25 132 "
+													"vec3d" "center" "-192 166.555557 154.422226 "
+													"ref" "touchleaf" "#60557"
+													"ref" "touchleaf" "#60489"
+													"int" "bitpos" "48"
+													"ref" "visleaf" "#63443"
+												}
+												obj "mapnode_front" "#60557"
+												{
+													"ref" "brush" "#60558"
+												}
+												"ref" "plane" "#50552"
+											}
+											obj "mapnode_front" "#60555"
+											{
+												"vec3d" "max" "-176.600006 256 384 "
+												"vec3d" "min" "-207.399994 25 207.399994 "
+												"vec3d" "center" "-192.000015 157 283.171478 "
+												"ref" "touchleaf" "#60416"
+												"ref" "touchleaf" "#60489"
+												"ref" "touchleaf" "#60557"
+												"int" "bitpos" "49"
+												"ref" "visleaf" "#63435"
+											}
+											"ref" "plane" "#50557"
+										}
+										"ref" "plane" "#50626"
+									}
+									obj "mapnode_front" "#60552"
+									{
+										"vec3d" "max" "-128 256 384 "
+										"vec3d" "min" "-176.600006 25 132 "
+										"vec3d" "center" "-149.210022 171.500000 246.800003 "
+										"ref" "touchleaf" "#59683"
+										"ref" "touchleaf" "#59750"
+										"ref" "touchleaf" "#60416"
+										"ref" "touchleaf" "#60489"
+										"ref" "touchleaf" "#60557"
+										"int" "bitpos" "50"
+										"ref" "visleaf" "#63414"
+									}
+									"ref" "plane" "#50629"
+								}
+								"ref" "plane" "#50560"
+							}
+							"ref" "plane" "#50608"
+						}
+						"ref" "plane" "#50480"
+					}
+					obj "mapnode_front" "#60454"
+					{
+						obj "mapnode_back" "#60470"
+						{
+							obj "mapnode_back" "#60512"
+							{
+								obj "mapnode_back" "#60540"
+								{
+									"ref" "brush" "#60541"
+								}
+								obj "mapnode_front" "#60513"
+								{
+									obj "mapnode_back" "#60528"
+									{
+										obj "mapnode_back" "#60530"
+										{
+											obj "mapnode_back" "#60539"
+											{
+												"vec3d" "max" "-128 288 -16 "
+												"vec3d" "min" "-384 256 -138.666672 "
+												"vec3d" "center" "-248.800003 269.600006 -95.733345 "
+												"ref" "touchleaf" "#60531"
+												"ref" "touchleaf" "#60455"
+												"ref" "touchleaf" "#60540"
+												"int" "bitpos" "51"
+												"ref" "visleaf" "#63403"
+											}
+											obj "mapnode_front" "#60531"
+											{
+												"ref" "brush" "#60532"
+											}
+											"ref" "plane" "#50343"
+										}
+										obj "mapnode_front" "#60529"
+										{
+											"vec3d" "max" "-128 288 156 "
+											"vec3d" "min" "-384 256 16 "
+											"vec3d" "center" "-239.714294 265.714294 115.857147 "
+											"ref" "touchleaf" "#60518"
+											"ref" "touchleaf" "#60540"
+											"ref" "touchleaf" "#60455"
+											"ref" "touchleaf" "#60531"
+											"int" "bitpos" "52"
+											"ref" "visleaf" "#63388"
+										}
+										"ref" "plane" "#50346"
+									}
+									obj "mapnode_front" "#60514"
+									{
+										obj "mapnode_back" "#60516"
+										{
+											obj "mapnode_back" "#60527"
+											{
+												"vec3d" "max" "-228 288 176 "
+												"vec3d" "min" "-384 256 156 "
+												"vec3d" "center" "-294.857147 270.857147 166 "
+												"ref" "touchleaf" "#60455"
+												"ref" "touchleaf" "#60489"
+												"ref" "touchleaf" "#60540"
+												"ref" "touchleaf" "#60518"
+												"int" "bitpos" "53"
+												"ref" "visleaf" "#63380"
+											}
+											obj "mapnode_front" "#60517"
+											{
+												obj "mapnode_back" "#60526"
+												{
+													"vec3d" "max" "-156 264 176 "
+													"vec3d" "min" "-228 256 156 "
+													"vec3d" "center" "-192 259 166 "
+													"ref" "touchleaf" "#60518"
+													"ref" "touchleaf" "#60489"
+													"int" "bitpos" "54"
+													"ref" "visleaf" "#63371"
+												}
+												obj "mapnode_front" "#60518"
+												{
+													"ref" "brush" "#60519"
+												}
+												"ref" "plane" "#50532"
+											}
+											"ref" "plane" "#50608"
+										}
+										obj "mapnode_front" "#60515"
+										{
+											"vec3d" "max" "-128 288 176 "
+											"vec3d" "min" "-156 256 156 "
+											"vec3d" "center" "-144 270.857147 166 "
+											"ref" "touchleaf" "#60489"
+											"ref" "touchleaf" "#60455"
+											"ref" "touchleaf" "#60518"
+											"int" "bitpos" "55"
+											"ref" "visleaf" "#63363"
+										}
+										"ref" "plane" "#50611"
+									}
+									"ref" "plane" "#50526"
+								}
+								"ref" "plane" "#50336"
+							}
+							obj "mapnode_front" "#60471"
+							{
+								obj "mapnode_back" "#60497"
+								{
+									"ref" "brush" "#60505"
+									"ref" "brush" "#60498"
+								}
+								obj "mapnode_front" "#60472"
+								{
+									obj "mapnode_back" "#60489"
+									{
+										"ref" "brush" "#60490"
+									}
+									obj "mapnode_front" "#60473"
+									{
+										obj "mapnode_back" "#60475"
+										{
+											obj "mapnode_back" "#60488"
+											{
+												"vec3d" "max" "-228 288 384 "
+												"vec3d" "min" "-384 256 208 "
+												"vec3d" "center" "-286.500000 271.500000 287.500000 "
+												"ref" "touchleaf" "#60489"
+												"ref" "touchleaf" "#60416"
+												"ref" "touchleaf" "#60455"
+												"ref" "touchleaf" "#60497"
+												"ref" "touchleaf" "#60479"
+												"int" "bitpos" "56"
+												"ref" "visleaf" "#63354"
+											}
+											obj "mapnode_front" "#60476"
+											{
+												obj "mapnode_back" "#60487"
+												{
+													"vec3d" "max" "-156 264 384 "
+													"vec3d" "min" "-228 256 208 "
+													"vec3d" "center" "-192 259.555573 288.444458 "
+													"ref" "touchleaf" "#60416"
+													"ref" "touchleaf" "#60489"
+													"ref" "touchleaf" "#60479"
+													"int" "bitpos" "57"
+													"ref" "visleaf" "#63344"
+												}
+												obj "mapnode_front" "#60477"
+												{
+													obj "mapnode_back" "#60479"
+													{
+														"ref" "brush" "#60480"
+													}
+													obj "mapnode_front" "#60478"
+													{
+														"vec3d" "max" "-156 288 384 "
+														"vec3d" "min" "-228 264 228 "
+														"vec3d" "center" "-192 276 306 "
+														"ref" "touchleaf" "#60479"
+														"ref" "touchleaf" "#60416"
+														"ref" "touchleaf" "#60455"
+														"int" "bitpos" "58"
+														"ref" "visleaf" "#63337"
+													}
+													"ref" "plane" "#50529"
+												}
+												"ref" "plane" "#50532"
+											}
+											"ref" "plane" "#50608"
+										}
+										obj "mapnode_front" "#60474"
+										{
+											"vec3d" "max" "-128 288 384 "
+											"vec3d" "min" "-156 256 208 "
+											"vec3d" "center" "-143.555557 271.555573 294.666656 "
+											"ref" "touchleaf" "#60455"
+											"ref" "touchleaf" "#60416"
+											"ref" "touchleaf" "#60489"
+											"ref" "touchleaf" "#60479"
+											"int" "bitpos" "59"
+											"ref" "visleaf" "#63327"
+										}
+										"ref" "plane" "#50611"
+									}
+									"ref" "plane" "#50331"
+								}
+								"ref" "plane" "#50336"
+							}
+							"ref" "plane" "#50328"
+						}
+						obj "mapnode_front" "#60455"
+						{
+							"ref" "brush" "#60463"
+							"ref" "brush" "#60456"
+						}
+						"ref" "plane" "#50317"
+					}
+					"ref" "plane" "#50213"
+				}
+				"ref" "plane" "#50426"
+			}
+			obj "mapnode_front" "#60318"
+			{
+				obj "mapnode_back" "#60416"
+				{
+					"ref" "brush" "#60445"
+					"ref" "brush" "#60438"
+					"ref" "brush" "#60431"
+					"ref" "brush" "#60424"
+					"ref" "brush" "#60417"
+				}
+				obj "mapnode_front" "#60319"
+				{
+					obj "mapnode_back" "#60408"
+					{
+						"ref" "brush" "#60409"
+					}
+					obj "mapnode_front" "#60320"
+					{
+						obj "mapnode_back" "#60329"
+						{
+							obj "mapnode_back" "#60338"
+							{
+								obj "mapnode_back" "#60400"
+								{
+									"ref" "brush" "#60401"
+								}
+								obj "mapnode_front" "#60339"
+								{
+									obj "mapnode_back" "#60384"
+									{
+										obj "mapnode_back" "#60386"
+										{
+											obj "mapnode_back" "#60399"
+											{
+												"vec3d" "max" "-250 4 832 "
+												"vec3d" "min" "-256 0 512 "
+												"vec3d" "center" "-253 2.500000 672 "
+												"ref" "touchleaf" "#60330"
+												"ref" "touchleaf" "#60408"
+												"ref" "touchleaf" "#60416"
+												"ref" "touchleaf" "#60400"
+												"ref" "touchleaf" "#60390"
+												"int" "bitpos" "60"
+												"ref" "visleaf" "#63318"
+											}
+											obj "mapnode_front" "#60387"
+											{
+												obj "mapnode_back" "#60389"
+												{
+													obj "mapnode_back" "#60398"
+													{
+														"vec3d" "max" "-250 8 572 "
+														"vec3d" "min" "-256 4 512 "
+														"vec3d" "center" "-253 6 542 "
+														"ref" "touchleaf" "#60390"
+														"ref" "touchleaf" "#60416"
+														"ref" "touchleaf" "#60400"
+														"int" "bitpos" "61"
+														"ref" "visleaf" "#63311"
+													}
+													obj "mapnode_front" "#60390"
+													{
+														"ref" "brush" "#60391"
+													}
+													"ref" "plane" "#50059"
+												}
+												obj "mapnode_front" "#60388"
+												{
+													"vec3d" "max" "-250 8 832 "
+													"vec3d" "min" "-256 4 772 "
+													"vec3d" "center" "-253 6 802 "
+													"ref" "touchleaf" "#60400"
+													"ref" "touchleaf" "#60330"
+													"ref" "touchleaf" "#60390"
+													"int" "bitpos" "62"
+													"ref" "visleaf" "#63304"
+												}
+												"ref" "plane" "#50041"
+											}
+											"ref" "plane" "#50081"
+										}
+										obj "mapnode_front" "#60385"
+										{
+											"vec3d" "max" "-128 8 832 "
+											"vec3d" "min" "-250 0 512 "
+											"vec3d" "center" "-189 4.615385 662.153809 "
+											"ref" "touchleaf" "#60416"
+											"ref" "touchleaf" "#59750"
+											"ref" "touchleaf" "#60408"
+											"ref" "touchleaf" "#60330"
+											"ref" "touchleaf" "#60390"
+											"int" "bitpos" "63"
+											"ref" "visleaf" "#63290"
+										}
+										"ref" "plane" "#50106"
+									}
+									obj "mapnode_front" "#60340"
+									{
+										obj "mapnode_back" "#60357"
+										{
+											obj "mapnode_back" "#60372"
+											{
+												obj "mapnode_back" "#60374"
+												{
+													obj "mapnode_back" "#60383"
+													{
+														"vec3d" "max" "-250 136 572 "
+														"vec3d" "min" "-256 8 512 "
+														"vec3d" "center" "-253 72 542 "
+														"ref" "touchleaf" "#60375"
+														"ref" "touchleaf" "#60416"
+														"ref" "touchleaf" "#60400"
+														"int" "bitpos" "64"
+														"ref" "visleaf" "#63283"
+													}
+													obj "mapnode_front" "#60375"
+													{
+														"ref" "brush" "#60376"
+													}
+													"ref" "plane" "#50059"
+												}
+												obj "mapnode_front" "#60373"
+												{
+													"vec3d" "max" "-128 136 576 "
+													"vec3d" "min" "-250 8 512 "
+													"vec3d" "center" "-182.222229 67.555557 548.888916 "
+													"ref" "touchleaf" "#60416"
+													"ref" "touchleaf" "#59750"
+													"ref" "touchleaf" "#60375"
+													"int" "bitpos" "65"
+													"ref" "visleaf" "#63273"
+												}
+												"ref" "plane" "#50106"
+											}
+											obj "mapnode_front" "#60358"
+											{
+												obj "mapnode_back" "#60360"
+												{
+													obj "mapnode_back" "#60362"
+													{
+														obj "mapnode_back" "#60371"
+														{
+															"vec3d" "max" "-250 136 768 "
+															"vec3d" "min" "-256 8 576 "
+															"vec3d" "center" "-253 72 672 "
+															"ref" "touchleaf" "#60363"
+															"ref" "touchleaf" "#60400"
+															"ref" "touchleaf" "#60348"
+															"ref" "touchleaf" "#60375"
+															"ref" "touchleaf" "#60390"
+															"int" "bitpos" "66"
+															"ref" "visleaf" "#63266"
+														}
+														obj "mapnode_front" "#60363"
+														{
+															"ref" "brush" "#60364"
+														}
+														"ref" "plane" "#50036"
+													}
+													obj "mapnode_front" "#60361"
+													{
+														"vec3d" "max" "-250 136 832 "
+														"vec3d" "min" "-256 8 772 "
+														"vec3d" "center" "-253 72 802 "
+														"ref" "touchleaf" "#60330"
+														"ref" "touchleaf" "#60400"
+														"ref" "touchleaf" "#60363"
+														"int" "bitpos" "67"
+														"ref" "visleaf" "#63259"
+													}
+													"ref" "plane" "#50041"
+												}
+												obj "mapnode_front" "#60359"
+												{
+													"vec3d" "max" "-128 136 832 "
+													"vec3d" "min" "-250 8 576 "
+													"vec3d" "center" "-183.454544 58.909092 718.908997 "
+													"ref" "touchleaf" "#60330"
+													"ref" "touchleaf" "#60363"
+													"int" "bitpos" "68"
+													"ref" "visleaf" "#63247"
+												}
+												"ref" "plane" "#50106"
+											}
+											"ref" "plane" "#50062"
+										}
+										obj "mapnode_front" "#60341"
+										{
+											obj "mapnode_back" "#60343"
+											{
+												obj "mapnode_back" "#60345"
+												{
+													obj "mapnode_back" "#60347"
+													{
+														obj "mapnode_back" "#60356"
+														{
+															"vec3d" "max" "-250 140 572 "
+															"vec3d" "min" "-256 136 512 "
+															"vec3d" "center" "-253 138 542 "
+															"ref" "touchleaf" "#60348"
+															"ref" "touchleaf" "#60400"
+															"ref" "touchleaf" "#60416"
+															"int" "bitpos" "69"
+															"ref" "visleaf" "#63240"
+														}
+														obj "mapnode_front" "#60348"
+														{
+															"ref" "brush" "#60349"
+														}
+														"ref" "plane" "#50059"
+													}
+													obj "mapnode_front" "#60346"
+													{
+														"vec3d" "max" "-250 140 832 "
+														"vec3d" "min" "-256 136 772 "
+														"vec3d" "center" "-253 138 802 "
+														"ref" "touchleaf" "#60330"
+														"ref" "touchleaf" "#60400"
+														"ref" "touchleaf" "#60348"
+														"int" "bitpos" "70"
+														"ref" "visleaf" "#63233"
+													}
+													"ref" "plane" "#50041"
+												}
+												obj "mapnode_front" "#60344"
+												{
+													"vec3d" "max" "-250 224 832 "
+													"vec3d" "min" "-256 140 512 "
+													"vec3d" "center" "-253 171.500000 672 "
+													"ref" "touchleaf" "#60400"
+													"ref" "touchleaf" "#60321"
+													"ref" "touchleaf" "#60416"
+													"ref" "touchleaf" "#60330"
+													"ref" "touchleaf" "#60348"
+													"int" "bitpos" "71"
+													"ref" "visleaf" "#63224"
+												}
+												"ref" "plane" "#50073"
+											}
+											obj "mapnode_front" "#60342"
+											{
+												"vec3d" "max" "-128 224 832 "
+												"vec3d" "min" "-250 136 512 "
+												"vec3d" "center" "-184.642868 164.857147 646.857178 "
+												"ref" "touchleaf" "#60330"
+												"ref" "touchleaf" "#59683"
+												"ref" "touchleaf" "#59750"
+												"ref" "touchleaf" "#60416"
+												"ref" "touchleaf" "#60321"
+												"ref" "touchleaf" "#60348"
+												"int" "bitpos" "72"
+												"ref" "visleaf" "#63209"
+											}
+											"ref" "plane" "#50106"
+										}
+										"ref" "plane" "#50048"
+									}
+									"ref" "plane" "#50044"
+								}
+								"ref" "plane" "#50103"
+							}
+							obj "mapnode_front" "#60330"
+							{
+								"ref" "brush" "#60331"
+							}
+							"ref" "plane" "#50145"
+						}
+						obj "mapnode_front" "#60321"
+						{
+							"ref" "brush" "#60322"
+						}
+						"ref" "plane" "#50149"
+					}
+					"ref" "plane" "#50028"
+				}
+				"ref" "plane" "#50142"
+			}
+			"ref" "plane" "#50233"
+		}
+		"ref" "plane" "#50690"
+	}
+	obj "mapnode_front" "#59368"
+	{
+		obj "mapnode_back" "#59794"
+		{
+			obj "mapnode_back" "#60018"
+			{
+				obj "mapnode_back" "#60249"
+				{
+					obj "mapnode_back" "#60308"
+					{
+						"ref" "brush" "#60309"
+					}
+					obj "mapnode_front" "#60250"
+					{
+						obj "mapnode_back" "#60266"
+						{
+							obj "mapnode_back" "#60293"
+							{
+								"ref" "brush" "#60301"
+								"ref" "brush" "#60294"
+							}
+							obj "mapnode_front" "#60267"
+							{
+								obj "mapnode_back" "#60283"
 								{
 									"vec3d" "max" "128 0 128 "
 									"vec3d" "min" "-128 -64 -128 "
 									"vec3d" "center" "0 -32 0 "
-									"ref" "brush" "#57790"
-									"ref" "touchleaf" "#57772"
-									"ref" "touchleaf" "#57812"
-									"ref" "touchleaf" "#57827"
-									"ref" "touchleaf" "#57754"
-									"ref" "touchleaf" "#57797"
-									"int" "bitpos" "0"
-									"ref" "visleaf" "#59793"
+									"ref" "brush" "#60286"
+									"ref" "touchleaf" "#60268"
+									"ref" "touchleaf" "#60251"
+									"ref" "touchleaf" "#60308"
+									"ref" "touchleaf" "#60293"
+									"ref" "touchleaf" "#60726"
+									"int" "bitpos" "73"
+									"ref" "visleaf" "#63202"
 								}
-								obj "mapnode_front" "#57772"
+								obj "mapnode_front" "#60268"
 								{
-									"ref" "brush" "#57780"
-									"ref" "brush" "#57773"
+									"ref" "brush" "#60276"
+									"ref" "brush" "#60269"
 								}
-								"ref" "plane" "#50475"
+								"ref" "plane" "#50477"
 							}
-							"ref" "plane" "#50470"
+							"ref" "plane" "#50493"
 						}
-						"ref" "plane" "#50150"
-					}
-					obj "mapnode_front" "#57754"
-					{
-						"ref" "brush" "#57762"
-						"ref" "brush" "#57755"
-					}
-					"ref" "plane" "#50142"
-				}
-				"ref" "plane" "#50478"
-			}
-			obj "mapnode_front" "#57442"
-			{
-				obj "mapnode_back" "#57617"
-				{
-					obj "mapnode_back" "#57689"
-					{
-						obj "mapnode_back" "#57724"
+						obj "mapnode_front" "#60251"
 						{
-							obj "mapnode_back" "#57744"
+							"ref" "brush" "#60259"
+							"ref" "brush" "#60252"
+						}
+						"ref" "plane" "#50240"
+					}
+					"ref" "plane" "#50729"
+				}
+				obj "mapnode_front" "#60019"
+				{
+					obj "mapnode_back" "#60157"
+					{
+						obj "mapnode_back" "#60193"
+						{
+							obj "mapnode_back" "#60241"
 							{
-								"ref" "brush" "#57745"
+								"ref" "brush" "#60242"
 							}
-							obj "mapnode_front" "#57725"
+							obj "mapnode_front" "#60194"
 							{
-								obj "mapnode_back" "#57736"
+								obj "mapnode_back" "#60220"
 								{
-									"ref" "brush" "#57737"
-								}
-								obj "mapnode_front" "#57726"
-								{
-									obj "mapnode_back" "#57728"
+									obj "mapnode_back" "#60231"
 									{
-										"ref" "brush" "#57729"
+										obj "mapnode_back" "#60233"
+										{
+											"ref" "brush" "#60234"
+										}
+										obj "mapnode_front" "#60232"
+										{
+											"vec3d" "max" "132 100 -224 "
+											"vec3d" "min" "-128 96 -384 "
+											"vec3d" "center" "-26.888889 98.222221 -311.555573 "
+											"ref" "touchleaf" "#60233"
+											"ref" "touchleaf" "#60223"
+											"ref" "touchleaf" "#60241"
+											"int" "bitpos" "74"
+											"ref" "visleaf" "#63192"
+										}
+										"ref" "plane" "#50661"
 									}
-									obj "mapnode_front" "#57727"
+									obj "mapnode_front" "#60221"
 									{
-										"vec3d" "max" "-228 256 -224 "
-										"vec3d" "min" "-384 96 -384 "
-										"vec3d" "center" "-298.857147 176.000015 -292.571442 "
-										"ref" "touchleaf" "#57728"
-										"ref" "touchleaf" "#57744"
-										"ref" "touchleaf" "#57736"
-										"int" "bitpos" "1"
-										"ref" "visleaf" "#59785"
+										obj "mapnode_back" "#60223"
+										{
+											"ref" "brush" "#60224"
+										}
+										obj "mapnode_front" "#60222"
+										{
+											"vec3d" "max" "132 104 -224 "
+											"vec3d" "min" "-128 100 -376 "
+											"vec3d" "center" "1.500000 102.250000 -291 "
+											"ref" "touchleaf" "#60223"
+											"int" "bitpos" "75"
+											"ref" "visleaf" "#63183"
+										}
+										"ref" "plane" "#50368"
 									}
 									"ref" "plane" "#50402"
 								}
-								"ref" "plane" "#50238"
-							}
-							"ref" "plane" "#50461"
-						}
-						obj "mapnode_front" "#57690"
-						{
-							obj "mapnode_back" "#57716"
-							{
-								"ref" "brush" "#57717"
-							}
-							obj "mapnode_front" "#57691"
-							{
-								obj "mapnode_back" "#57704"
+								obj "mapnode_front" "#60195"
 								{
-									obj "mapnode_back" "#57706"
+									obj "mapnode_back" "#60208"
 									{
-										obj "mapnode_back" "#57708"
+										obj "mapnode_back" "#60219"
 										{
-											"ref" "brush" "#57709"
+											"vec3d" "max" "128 232 -224 "
+											"vec3d" "min" "-128 104 -384 "
+											"vec3d" "center" "-11.636364 168 -323.272736 "
+											"ref" "touchleaf" "#60200"
+											"ref" "touchleaf" "#60241"
+											"ref" "touchleaf" "#60211"
+											"ref" "touchleaf" "#60223"
+											"ref" "touchleaf" "#60848"
+											"int" "bitpos" "76"
+											"ref" "visleaf" "#63171"
 										}
-										obj "mapnode_front" "#57707"
+										obj "mapnode_front" "#60209"
 										{
-											"vec3d" "max" "-256 256 -202.666672 "
-											"vec3d" "min" "-384 96 -224 "
-											"vec3d" "center" "-320 187.428574 -212.571442 "
-											"ref" "touchleaf" "#57708"
-											"ref" "touchleaf" "#57358"
-											"ref" "touchleaf" "#57716"
-											"int" "bitpos" "2"
-											"ref" "visleaf" "#59777"
-										}
-										"ref" "plane" "#50402"
-									}
-									obj "mapnode_front" "#57705"
-									{
-										"vec3d" "max" "-228 256 -202.666672 "
-										"vec3d" "min" "-256 0 -224 "
-										"vec3d" "center" "-240.727280 115 -213.818207 "
-										"ref" "touchleaf" "#57581"
-										"ref" "touchleaf" "#57358"
-										"ref" "touchleaf" "#57708"
-										"ref" "touchleaf" "#57728"
-										"ref" "touchleaf" "#57812"
-										"int" "bitpos" "3"
-										"ref" "visleaf" "#59765"
-									}
-									"ref" "plane" "#50065"
-								}
-								obj "mapnode_front" "#57692"
-								{
-									obj "mapnode_back" "#57694"
-									{
-										obj "mapnode_back" "#57696"
-										{
-											"ref" "brush" "#57697"
-										}
-										obj "mapnode_front" "#57695"
-										{
-											"vec3d" "max" "-256 256 -181.333328 "
-											"vec3d" "min" "-384 80 -202.666672 "
-											"vec3d" "center" "-320 157.714294 -193.523819 "
-											"ref" "touchleaf" "#57696"
-											"ref" "touchleaf" "#57358"
-											"ref" "touchleaf" "#57716"
-											"ref" "touchleaf" "#57708"
-											"int" "bitpos" "4"
-											"ref" "visleaf" "#59757"
-										}
-										"ref" "plane" "#50413"
-									}
-									obj "mapnode_front" "#57693"
-									{
-										"vec3d" "max" "-228 256 -181.333328 "
-										"vec3d" "min" "-256 0 -202.666672 "
-										"vec3d" "center" "-240.444443 99.666664 -191.999985 "
-										"ref" "touchleaf" "#57581"
-										"ref" "touchleaf" "#57358"
-										"ref" "touchleaf" "#57696"
-										"ref" "touchleaf" "#57812"
-										"int" "bitpos" "5"
-										"ref" "visleaf" "#59747"
-									}
-									"ref" "plane" "#50065"
-								}
-								"ref" "plane" "#50398"
-							}
-							"ref" "plane" "#50238"
-						}
-						"ref" "plane" "#50395"
-					}
-					obj "mapnode_front" "#57618"
-					{
-						obj "mapnode_back" "#57655"
-						{
-							obj "mapnode_back" "#57681"
-							{
-								"ref" "brush" "#57682"
-							}
-							obj "mapnode_front" "#57656"
-							{
-								obj "mapnode_back" "#57669"
-								{
-									obj "mapnode_back" "#57671"
-									{
-										obj "mapnode_back" "#57673"
-										{
-											"ref" "brush" "#57674"
-										}
-										obj "mapnode_front" "#57672"
-										{
-											"vec3d" "max" "-256 256 -160 "
-											"vec3d" "min" "-384 64 -181.333328 "
-											"vec3d" "center" "-320 162 -172.666672 "
-											"ref" "touchleaf" "#57673"
-											"ref" "touchleaf" "#57358"
-											"ref" "touchleaf" "#57681"
-											"ref" "touchleaf" "#57696"
-											"int" "bitpos" "6"
-											"ref" "visleaf" "#59738"
-										}
-										"ref" "plane" "#50424"
-									}
-									obj "mapnode_front" "#57670"
-									{
-										"vec3d" "max" "-228 256 -160 "
-										"vec3d" "min" "-256 0 -181.333328 "
-										"vec3d" "center" "-240.600006 113.700005 -171.199997 "
-										"ref" "touchleaf" "#57581"
-										"ref" "touchleaf" "#57358"
-										"ref" "touchleaf" "#57673"
-										"ref" "touchleaf" "#57812"
-										"int" "bitpos" "7"
-										"ref" "visleaf" "#59727"
-									}
-									"ref" "plane" "#50065"
-								}
-								obj "mapnode_front" "#57657"
-								{
-									obj "mapnode_back" "#57659"
-									{
-										obj "mapnode_back" "#57661"
-										{
-											"ref" "brush" "#57662"
-										}
-										obj "mapnode_front" "#57660"
-										{
-											"vec3d" "max" "-256 256 -138.666672 "
-											"vec3d" "min" "-384 48 -160 "
-											"vec3d" "center" "-320 154 -151.500015 "
-											"ref" "touchleaf" "#57661"
-											"ref" "touchleaf" "#57681"
-											"ref" "touchleaf" "#57673"
-											"int" "bitpos" "8"
-											"ref" "visleaf" "#59718"
-										}
-										"ref" "plane" "#50435"
-									}
-									obj "mapnode_front" "#57658"
-									{
-										"vec3d" "max" "-228 256 -138.666672 "
-										"vec3d" "min" "-256 0 -160 "
-										"vec3d" "center" "-237.692322 99.846161 -151.384644 "
-										"ref" "touchleaf" "#57581"
-										"ref" "touchleaf" "#57661"
-										"ref" "touchleaf" "#57812"
-										"int" "bitpos" "9"
-										"ref" "visleaf" "#59704"
-									}
-									"ref" "plane" "#50065"
-								}
-								"ref" "plane" "#50420"
-							}
-							"ref" "plane" "#50238"
-						}
-						obj "mapnode_front" "#57619"
-						{
-							obj "mapnode_back" "#57647"
-							{
-								"ref" "brush" "#57648"
-							}
-							obj "mapnode_front" "#57620"
-							{
-								obj "mapnode_back" "#57635"
-								{
-									obj "mapnode_back" "#57637"
-									{
-										obj "mapnode_back" "#57639"
-										{
-											"ref" "brush" "#57640"
-										}
-										obj "mapnode_front" "#57638"
-										{
-											"vec3d" "max" "-256 256 -117.333336 "
-											"vec3d" "min" "-384 32 -138.666672 "
-											"vec3d" "center" "-320 130.285721 -129.523834 "
-											"ref" "touchleaf" "#57639"
-											"ref" "touchleaf" "#57647"
-											"ref" "touchleaf" "#57661"
-											"int" "bitpos" "10"
-											"ref" "visleaf" "#59696"
-										}
-										"ref" "plane" "#50032"
-									}
-									obj "mapnode_front" "#57636"
-									{
-										"vec3d" "max" "-228 256 -117.333336 "
-										"vec3d" "min" "-256 0 -138.666672 "
-										"vec3d" "center" "-240.444443 94.333336 -128 "
-										"ref" "touchleaf" "#57639"
-										"ref" "touchleaf" "#57812"
-										"int" "bitpos" "11"
-										"ref" "visleaf" "#59686"
-									}
-									"ref" "plane" "#50065"
-								}
-								obj "mapnode_front" "#57621"
-								{
-									obj "mapnode_back" "#57623"
-									{
-										obj "mapnode_back" "#57625"
-										{
-											obj "mapnode_back" "#57627"
+											obj "mapnode_back" "#60211"
 											{
-												"ref" "brush" "#57628"
+												"ref" "brush" "#60212"
 											}
-											obj "mapnode_front" "#57626"
+											obj "mapnode_front" "#60210"
 											{
-												"vec3d" "max" "-256 16 352 "
-												"vec3d" "min" "-384 0 -96 "
-												"vec3d" "center" "-320 8 128 "
-												"ref" "touchleaf" "#57627"
-												"ref" "touchleaf" "#57647"
-												"ref" "touchleaf" "#57812"
-												"int" "bitpos" "12"
-												"ref" "visleaf" "#59679"
+												"vec3d" "max" "132 232 -224 "
+												"vec3d" "min" "128 104 -376 "
+												"vec3d" "center" "130 168 -300 "
+												"ref" "touchleaf" "#60211"
+												"int" "bitpos" "77"
+												"ref" "visleaf" "#63164"
 											}
-											"ref" "plane" "#50451"
+											"ref" "plane" "#50368"
 										}
-										obj "mapnode_front" "#57624"
+										"ref" "plane" "#50240"
+									}
+									obj "mapnode_front" "#60196"
+									{
+										obj "mapnode_back" "#60198"
 										{
-											"vec3d" "max" "-256 256 352 "
-											"vec3d" "min" "-384 16 -117.333336 "
-											"vec3d" "center" "-320 164.923080 79.282051 "
-											"ref" "touchleaf" "#57148"
-											"ref" "touchleaf" "#57257"
-											"ref" "touchleaf" "#57647"
-											"ref" "touchleaf" "#57627"
-											"ref" "touchleaf" "#57639"
-											"int" "bitpos" "13"
-											"ref" "visleaf" "#59665"
+											obj "mapnode_back" "#60200"
+											{
+												"ref" "brush" "#60201"
+											}
+											obj "mapnode_front" "#60199"
+											{
+												"vec3d" "max" "132 236 -224 "
+												"vec3d" "min" "-128 232 -376 "
+												"vec3d" "center" "1.500000 233.750000 -291 "
+												"ref" "touchleaf" "#60200"
+												"int" "bitpos" "78"
+												"ref" "visleaf" "#63155"
+											}
+											"ref" "plane" "#50368"
 										}
-										"ref" "plane" "#50455"
+										obj "mapnode_front" "#60197"
+										{
+											"vec3d" "max" "132 256 -224 "
+											"vec3d" "min" "-128 236 -384 "
+											"vec3d" "center" "-26.888889 244.888885 -311.555573 "
+											"ref" "touchleaf" "#60241"
+											"ref" "touchleaf" "#60200"
+											"int" "bitpos" "79"
+											"ref" "visleaf" "#63145"
+										}
+										"ref" "plane" "#50394"
 									}
-									obj "mapnode_front" "#57622"
-									{
-										"vec3d" "max" "-228 256 352 "
-										"vec3d" "min" "-256 0 -117.333336 "
-										"vec3d" "center" "-240.352936 126.176468 110.823532 "
-										"ref" "touchleaf" "#57511"
-										"ref" "touchleaf" "#57257"
-										"ref" "touchleaf" "#57148"
-										"ref" "touchleaf" "#57627"
-										"ref" "touchleaf" "#57812"
-										"int" "bitpos" "14"
-										"ref" "visleaf" "#59647"
-									}
-									"ref" "plane" "#50065"
+									"ref" "plane" "#50374"
 								}
-								"ref" "plane" "#50442"
+								"ref" "plane" "#50371"
 							}
-							"ref" "plane" "#50238"
+							"ref" "plane" "#50365"
 						}
-						"ref" "plane" "#50431"
-					}
-					"ref" "plane" "#50409"
-				}
-				obj "mapnode_front" "#57443"
-				{
-					obj "mapnode_back" "#57520"
-					{
-						obj "mapnode_back" "#57589"
+						obj "mapnode_front" "#60158"
 						{
-							obj "mapnode_back" "#57609"
+							obj "mapnode_back" "#60185"
 							{
-								"ref" "brush" "#57610"
+								"ref" "brush" "#60186"
 							}
-							obj "mapnode_front" "#57590"
+							obj "mapnode_front" "#60159"
 							{
-								obj "mapnode_back" "#57599"
+								obj "mapnode_back" "#60168"
 								{
-									obj "mapnode_back" "#57601"
+									obj "mapnode_back" "#60170"
 									{
-										"ref" "brush" "#57602"
+										"ref" "brush" "#60178"
+										"ref" "brush" "#60171"
 									}
-									obj "mapnode_front" "#57600"
+									obj "mapnode_front" "#60169"
 									{
 										"vec3d" "max" "384 256 -224 "
-										"vec3d" "min" "-228 96 -384 "
-										"vec3d" "center" "72 192.000015 -272 "
-										"ref" "touchleaf" "#57601"
-										"ref" "touchleaf" "#57609"
-										"ref" "touchleaf" "#57591"
-										"int" "bitpos" "15"
-										"ref" "visleaf" "#59631"
+										"vec3d" "min" "132 96 -384 "
+										"vec3d" "center" "218.800003 178.199997 -294.800018 "
+										"ref" "touchleaf" "#60170"
+										"ref" "touchleaf" "#60185"
+										"ref" "touchleaf" "#60160"
+										"ref" "touchleaf" "#60200"
+										"ref" "touchleaf" "#60211"
+										"ref" "touchleaf" "#60223"
+										"int" "bitpos" "80"
+										"ref" "visleaf" "#63124"
 									}
-									"ref" "plane" "#50402"
+									"ref" "plane" "#50661"
 								}
-								obj "mapnode_front" "#57591"
+								obj "mapnode_front" "#60160"
 								{
-									"ref" "brush" "#57592"
+									"ref" "brush" "#60161"
 								}
-								"ref" "plane" "#50241"
+								"ref" "plane" "#50339"
 							}
-							"ref" "plane" "#50461"
+							"ref" "plane" "#50365"
 						}
-						obj "mapnode_front" "#57521"
-						{
-							obj "mapnode_back" "#57560"
-							{
-								obj "mapnode_back" "#57577"
-								{
-									obj "mapnode_back" "#57579"
-									{
-										obj "mapnode_back" "#57581"
-										{
-											"ref" "brush" "#57582"
-										}
-										obj "mapnode_front" "#57580"
-										{
-											"vec3d" "max" "-156 25 -156 "
-											"vec3d" "min" "-228 24 -224 "
-											"vec3d" "center" "-200.307693 24.653847 -188.307678 "
-											"ref" "touchleaf" "#57581"
-											"ref" "touchleaf" "#57567"
-											"ref" "touchleaf" "#57601"
-											"int" "bitpos" "16"
-											"ref" "visleaf" "#59617"
-										}
-										"ref" "plane" "#50287"
-									}
-									obj "mapnode_front" "#57578"
-									{
-										"vec3d" "max" "156 25 -156 "
-										"vec3d" "min" "-156 0 -224 "
-										"vec3d" "center" "0 12.300000 -190 "
-										"ref" "touchleaf" "#57552"
-										"ref" "touchleaf" "#57581"
-										"ref" "touchleaf" "#57601"
-										"ref" "touchleaf" "#57754"
-										"ref" "touchleaf" "#57812"
-										"ref" "touchleaf" "#57797"
-										"int" "bitpos" "17"
-										"ref" "visleaf" "#59606"
-									}
-									"ref" "plane" "#50352"
-								}
-								obj "mapnode_front" "#57561"
-								{
-									obj "mapnode_back" "#57563"
-									{
-										obj "mapnode_back" "#57576"
-										{
-											"vec3d" "max" "-207.399994 256 -156 "
-											"vec3d" "min" "-228 25 -224 "
-											"vec3d" "center" "-218.435730 153.821442 -191.142868 "
-											"ref" "touchleaf" "#57358"
-											"ref" "touchleaf" "#57567"
-											"ref" "touchleaf" "#57601"
-											"int" "bitpos" "18"
-											"ref" "visleaf" "#59591"
-										}
-										obj "mapnode_front" "#57564"
-										{
-											obj "mapnode_back" "#57566"
-											{
-												obj "mapnode_back" "#57575"
-												{
-													"vec3d" "max" "-176.600006 256 -207.399994 "
-													"vec3d" "min" "-207.399994 25 -224 "
-													"vec3d" "center" "-192 149.375000 -215.774994 "
-													"ref" "touchleaf" "#57567"
-													"ref" "touchleaf" "#57358"
-													"ref" "touchleaf" "#57601"
-													"int" "bitpos" "19"
-													"ref" "visleaf" "#59582"
-												}
-												obj "mapnode_front" "#57567"
-												{
-													"ref" "brush" "#57568"
-												}
-												"ref" "plane" "#50334"
-											}
-											obj "mapnode_front" "#57565"
-											{
-												"vec3d" "max" "-176.600006 256 -156 "
-												"vec3d" "min" "-207.399994 25 -176.600006 "
-												"vec3d" "center" "-192.000015 157 -167.685730 "
-												"ref" "touchleaf" "#57358"
-												"ref" "touchleaf" "#57567"
-												"int" "bitpos" "20"
-												"ref" "visleaf" "#59574"
-											}
-											"ref" "plane" "#50337"
-										}
-										"ref" "plane" "#50367"
-									}
-									obj "mapnode_front" "#57562"
-									{
-										"vec3d" "max" "156 256 -156 "
-										"vec3d" "min" "-176.600006 25 -224 "
-										"vec3d" "center" "-51.118748 173.812500 -191.375000 "
-										"ref" "touchleaf" "#57358"
-										"ref" "touchleaf" "#57310"
-										"ref" "touchleaf" "#57567"
-										"ref" "touchleaf" "#57601"
-										"int" "bitpos" "21"
-										"ref" "visleaf" "#59557"
-									}
-									"ref" "plane" "#50370"
-								}
-								"ref" "plane" "#50301"
-							}
-							obj "mapnode_front" "#57522"
-							{
-								obj "mapnode_back" "#57533"
-								{
-									obj "mapnode_back" "#57550"
-									{
-										obj "mapnode_back" "#57552"
-										{
-											"ref" "brush" "#57553"
-										}
-										obj "mapnode_front" "#57551"
-										{
-											"vec3d" "max" "228 25 -156 "
-											"vec3d" "min" "156 24 -224 "
-											"vec3d" "center" "192 24.700001 -190.400009 "
-											"ref" "touchleaf" "#57552"
-											"ref" "touchleaf" "#57540"
-											"ref" "touchleaf" "#57601"
-											"int" "bitpos" "22"
-											"ref" "visleaf" "#59546"
-										}
-										"ref" "plane" "#50287"
-									}
-									obj "mapnode_front" "#57534"
-									{
-										obj "mapnode_back" "#57536"
-										{
-											obj "mapnode_back" "#57549"
-											{
-												"vec3d" "max" "176.600006 256 -156 "
-												"vec3d" "min" "156 25 -224 "
-												"vec3d" "center" "168.172745 157.454544 -193.818192 "
-												"ref" "touchleaf" "#57310"
-												"ref" "touchleaf" "#57540"
-												"ref" "touchleaf" "#57601"
-												"int" "bitpos" "23"
-												"ref" "visleaf" "#59534"
-											}
-											obj "mapnode_front" "#57537"
-											{
-												obj "mapnode_back" "#57539"
-												{
-													obj "mapnode_back" "#57548"
-													{
-														"vec3d" "max" "207.399994 256 -207.399994 "
-														"vec3d" "min" "176.600006 25 -224 "
-														"vec3d" "center" "192 149.375000 -215.774994 "
-														"ref" "touchleaf" "#57540"
-														"ref" "touchleaf" "#57310"
-														"ref" "touchleaf" "#57601"
-														"int" "bitpos" "24"
-														"ref" "visleaf" "#59525"
-													}
-													obj "mapnode_front" "#57540"
-													{
-														"ref" "brush" "#57541"
-													}
-													"ref" "plane" "#50334"
-												}
-												obj "mapnode_front" "#57538"
-												{
-													"vec3d" "max" "207.399994 256 -156 "
-													"vec3d" "min" "176.600006 25 -176.600006 "
-													"vec3d" "center" "192.000015 157 -167.685730 "
-													"ref" "touchleaf" "#57310"
-													"ref" "touchleaf" "#57540"
-													"int" "bitpos" "25"
-													"ref" "visleaf" "#59517"
-												}
-												"ref" "plane" "#50337"
-											}
-											"ref" "plane" "#50308"
-										}
-										obj "mapnode_front" "#57535"
-										{
-											"vec3d" "max" "228 256 -156 "
-											"vec3d" "min" "207.399994 25 -224 "
-											"vec3d" "center" "215.827286 157.454544 -193.818192 "
-											"ref" "touchleaf" "#57310"
-											"ref" "touchleaf" "#57540"
-											"ref" "touchleaf" "#57601"
-											"int" "bitpos" "26"
-											"ref" "visleaf" "#59505"
-										}
-										"ref" "plane" "#50312"
-									}
-									"ref" "plane" "#50301"
-								}
-								obj "mapnode_front" "#57523"
-								{
-									obj "mapnode_back" "#57532"
-									{
-										"vec3d" "max" "384 256 -156 "
-										"vec3d" "min" "228 0 -224 "
-										"vec3d" "center" "291.818176 129.545456 -193.454544 "
-										"ref" "touchleaf" "#57524"
-										"ref" "touchleaf" "#57310"
-										"ref" "touchleaf" "#57552"
-										"ref" "touchleaf" "#57601"
-										"ref" "touchleaf" "#57754"
-										"int" "bitpos" "27"
-										"ref" "visleaf" "#59493"
-									}
-									obj "mapnode_front" "#57524"
-									{
-										"ref" "brush" "#57525"
-									}
-									"ref" "plane" "#50241"
-								}
-								"ref" "plane" "#50280"
-							}
-							"ref" "plane" "#50277"
-						}
-						"ref" "plane" "#50395"
+						"ref" "plane" "#50378"
 					}
-					obj "mapnode_front" "#57444"
+					obj "mapnode_front" "#60020"
 					{
-						obj "mapnode_back" "#57487"
+						obj "mapnode_back" "#60090"
 						{
-							obj "mapnode_back" "#57504"
+							obj "mapnode_back" "#60124"
 							{
-								obj "mapnode_back" "#57506"
+								obj "mapnode_back" "#60141"
 								{
-									obj "mapnode_back" "#57508"
+									obj "mapnode_back" "#60143"
 									{
-										obj "mapnode_back" "#57510"
+										obj "mapnode_back" "#60156"
 										{
-											obj "mapnode_back" "#57519"
-											{
-												"vec3d" "max" "-156 24 156 "
-												"vec3d" "min" "-228 0 -156 "
-												"vec3d" "center" "-201 12 -32 "
-												"ref" "touchleaf" "#57511"
-												"ref" "touchleaf" "#57581"
-												"ref" "touchleaf" "#57812"
-												"int" "bitpos" "28"
-												"ref" "visleaf" "#59484"
-											}
-											obj "mapnode_front" "#57511"
-											{
-												"ref" "brush" "#57512"
-											}
-											"ref" "plane" "#50267"
+											"vec3d" "max" "156 25 156 "
+											"vec3d" "min" "-128 0 -224 "
+											"vec3d" "center" "9 12.062500 -47.958328 "
+											"ref" "touchleaf" "#60148"
+											"ref" "touchleaf" "#60170"
+											"ref" "touchleaf" "#60233"
+											"ref" "touchleaf" "#60251"
+											"ref" "touchleaf" "#60293"
+											"ref" "touchleaf" "#60268"
+											"int" "bitpos" "81"
+											"ref" "visleaf" "#63107"
 										}
-										obj "mapnode_front" "#57509"
+										obj "mapnode_front" "#60144"
 										{
-											"vec3d" "max" "-156 24 352 "
-											"vec3d" "min" "-228 0 228 "
-											"vec3d" "center" "-192 12 290 "
-											"ref" "touchleaf" "#57511"
-											"ref" "touchleaf" "#57812"
-											"int" "bitpos" "29"
-											"ref" "visleaf" "#59477"
+											obj "mapnode_back" "#60146"
+											{
+												obj "mapnode_back" "#60148"
+												{
+													"ref" "brush" "#60149"
+												}
+												obj "mapnode_front" "#60147"
+												{
+													"vec3d" "max" "228 24 156 "
+													"vec3d" "min" "156 0 -156 "
+													"vec3d" "center" "192 12 0 "
+													"ref" "touchleaf" "#60148"
+													"ref" "touchleaf" "#60115"
+													"ref" "touchleaf" "#60251"
+													"int" "bitpos" "82"
+													"ref" "visleaf" "#63100"
+												}
+												"ref" "plane" "#50578"
+											}
+											obj "mapnode_front" "#60145"
+											{
+												"vec3d" "max" "228 25 156 "
+												"vec3d" "min" "156 24 -224 "
+												"vec3d" "center" "192 24.636364 -73.818184 "
+												"ref" "touchleaf" "#60131"
+												"ref" "touchleaf" "#60148"
+												"ref" "touchleaf" "#60170"
+												"int" "bitpos" "83"
+												"ref" "visleaf" "#63088"
+											}
+											"ref" "plane" "#50546"
 										}
-										"ref" "plane" "#50270"
+										"ref" "plane" "#50536"
 									}
-									obj "mapnode_front" "#57507"
+									obj "mapnode_front" "#60142"
 									{
-										"vec3d" "max" "-156 25 352 "
-										"vec3d" "min" "-228 24 -156 "
-										"vec3d" "center" "-197.142868 24.571430 92.571434 "
-										"ref" "touchleaf" "#57494"
-										"ref" "touchleaf" "#57511"
-										"int" "bitpos" "30"
-										"ref" "visleaf" "#59462"
+										"vec3d" "max" "376 25 156 "
+										"vec3d" "min" "228 0 -224 "
+										"vec3d" "center" "319.076935 14.923078 -50.923080 "
+										"ref" "touchleaf" "#60080"
+										"ref" "touchleaf" "#60067"
+										"ref" "touchleaf" "#60148"
+										"ref" "touchleaf" "#60170"
+										"ref" "touchleaf" "#60251"
+										"int" "bitpos" "84"
+										"ref" "visleaf" "#63074"
 									}
-									"ref" "plane" "#50287"
+									"ref" "plane" "#50539"
 								}
-								obj "mapnode_front" "#57505"
+								obj "mapnode_front" "#60125"
 								{
-									"vec3d" "max" "156 25 352 "
-									"vec3d" "min" "-156 0 -156 "
-									"vec3d" "center" "0 11.050000 157.800003 "
-									"ref" "touchleaf" "#56924"
-									"ref" "touchleaf" "#56737"
-									"ref" "touchleaf" "#57478"
-									"ref" "touchleaf" "#57511"
-									"ref" "touchleaf" "#57754"
-									"ref" "touchleaf" "#57812"
-									"ref" "touchleaf" "#57797"
-									"ref" "touchleaf" "#57772"
-									"int" "bitpos" "31"
-									"ref" "visleaf" "#59441"
+									obj "mapnode_back" "#60127"
+									{
+										obj "mapnode_back" "#60140"
+										{
+											"vec3d" "max" "176.600006 256 156 "
+											"vec3d" "min" "-128 25 -224 "
+											"vec3d" "center" "29.500004 172.314285 -99.447617 "
+											"ref" "touchleaf" "#59986"
+											"ref" "touchleaf" "#59908"
+											"ref" "touchleaf" "#59874"
+											"ref" "touchleaf" "#60131"
+											"ref" "touchleaf" "#60170"
+											"ref" "touchleaf" "#60233"
+											"int" "bitpos" "85"
+											"ref" "visleaf" "#63038"
+										}
+										obj "mapnode_front" "#60128"
+										{
+											obj "mapnode_back" "#60130"
+											{
+												obj "mapnode_back" "#60139"
+												{
+													"vec3d" "max" "207.399994 256 -207.399994 "
+													"vec3d" "min" "176.600006 25 -224 "
+													"vec3d" "center" "192 149.375000 -215.774994 "
+													"ref" "touchleaf" "#60131"
+													"ref" "touchleaf" "#59986"
+													"ref" "touchleaf" "#60170"
+													"int" "bitpos" "86"
+													"ref" "visleaf" "#63029"
+												}
+												obj "mapnode_front" "#60131"
+												{
+													"ref" "brush" "#60132"
+												}
+												"ref" "plane" "#50593"
+											}
+											obj "mapnode_front" "#60129"
+											{
+												"vec3d" "max" "207.399994 256 156 "
+												"vec3d" "min" "176.600006 25 -176.600006 "
+												"vec3d" "center" "192 179 -26.422222 "
+												"ref" "touchleaf" "#59874"
+												"ref" "touchleaf" "#59986"
+												"ref" "touchleaf" "#60131"
+												"int" "bitpos" "87"
+												"ref" "visleaf" "#63019"
+											}
+											"ref" "plane" "#50596"
+										}
+										"ref" "plane" "#50567"
+									}
+									obj "mapnode_front" "#60126"
+									{
+										"vec3d" "max" "376 256 156 "
+										"vec3d" "min" "207.399994 25 -224 "
+										"vec3d" "center" "294.642883 161.333344 -86.190475 "
+										"ref" "touchleaf" "#60067"
+										"ref" "touchleaf" "#60043"
+										"ref" "touchleaf" "#59874"
+										"ref" "touchleaf" "#59986"
+										"ref" "touchleaf" "#60131"
+										"ref" "touchleaf" "#60170"
+										"int" "bitpos" "88"
+										"ref" "visleaf" "#62997"
+									}
+									"ref" "plane" "#50571"
 								}
-								"ref" "plane" "#50352"
+								"ref" "plane" "#50560"
 							}
-							obj "mapnode_front" "#57488"
+							obj "mapnode_front" "#60091"
 							{
-								obj "mapnode_back" "#57490"
+								obj "mapnode_back" "#60108"
 								{
-									obj "mapnode_back" "#57503"
+									obj "mapnode_back" "#60110"
 									{
-										"vec3d" "max" "-207.399994 256 352 "
-										"vec3d" "min" "-228 25 -156 "
-										"vec3d" "center" "-217.699997 179.000015 83.733337 "
-										"ref" "touchleaf" "#57257"
-										"ref" "touchleaf" "#57148"
-										"ref" "touchleaf" "#57494"
-										"int" "bitpos" "32"
-										"ref" "visleaf" "#59425"
+										obj "mapnode_back" "#60123"
+										{
+											"vec3d" "max" "156 25 352 "
+											"vec3d" "min" "-128 0 156 "
+											"vec3d" "center" "40.307693 12.653847 274.615387 "
+											"ref" "touchleaf" "#59571"
+											"ref" "touchleaf" "#59750"
+											"ref" "touchleaf" "#60115"
+											"ref" "touchleaf" "#60251"
+											"ref" "touchleaf" "#60268"
+											"int" "bitpos" "89"
+											"ref" "visleaf" "#62983"
+										}
+										obj "mapnode_front" "#60111"
+										{
+											obj "mapnode_back" "#60113"
+											{
+												obj "mapnode_back" "#60115"
+												{
+													"ref" "brush" "#60116"
+												}
+												obj "mapnode_front" "#60114"
+												{
+													"vec3d" "max" "228 24 352 "
+													"vec3d" "min" "156 0 228 "
+													"vec3d" "center" "192 12 290 "
+													"ref" "touchleaf" "#60115"
+													"ref" "touchleaf" "#60251"
+													"int" "bitpos" "90"
+													"ref" "visleaf" "#62976"
+												}
+												"ref" "plane" "#50529"
+											}
+											obj "mapnode_front" "#60112"
+											{
+												"vec3d" "max" "228 25 352 "
+												"vec3d" "min" "156 24 156 "
+												"vec3d" "center" "192 24.636364 240.363647 "
+												"ref" "touchleaf" "#60098"
+												"ref" "touchleaf" "#60115"
+												"int" "bitpos" "91"
+												"ref" "visleaf" "#62964"
+											}
+											"ref" "plane" "#50546"
+										}
+										"ref" "plane" "#50536"
 									}
-									obj "mapnode_front" "#57491"
+									obj "mapnode_front" "#60109"
 									{
-										obj "mapnode_back" "#57493"
-										{
-											obj "mapnode_back" "#57502"
-											{
-												"vec3d" "max" "-176.600006 256 176.600006 "
-												"vec3d" "min" "-207.399994 25 -156 "
-												"vec3d" "center" "-192 186.699997 39.380001 "
-												"ref" "touchleaf" "#57494"
-												"ref" "touchleaf" "#57257"
-												"ref" "touchleaf" "#57148"
-												"int" "bitpos" "33"
-												"ref" "visleaf" "#59414"
-											}
-											obj "mapnode_front" "#57494"
-											{
-												"ref" "brush" "#57495"
-											}
-											"ref" "plane" "#50293"
-										}
-										obj "mapnode_front" "#57492"
-										{
-											"vec3d" "max" "-176.600006 256 352 "
-											"vec3d" "min" "-207.399994 25 207.399994 "
-											"vec3d" "center" "-192.000015 157 269.457184 "
-											"ref" "touchleaf" "#57148"
-											"ref" "touchleaf" "#57494"
-											"int" "bitpos" "34"
-											"ref" "visleaf" "#59406"
-										}
-										"ref" "plane" "#50298"
+										"vec3d" "max" "376 25 352 "
+										"vec3d" "min" "228 0 156 "
+										"vec3d" "center" "319.076935 14.923078 238.307709 "
+										"ref" "touchleaf" "#60080"
+										"ref" "touchleaf" "#60056"
+										"ref" "touchleaf" "#60115"
+										"ref" "touchleaf" "#60251"
+										"int" "bitpos" "92"
+										"ref" "visleaf" "#62950"
 									}
-									"ref" "plane" "#50367"
+									"ref" "plane" "#50539"
 								}
-								obj "mapnode_front" "#57489"
+								obj "mapnode_front" "#60092"
 								{
-									"vec3d" "max" "156 256 352 "
-									"vec3d" "min" "-176.600006 25 -156 "
-									"vec3d" "center" "-37.140625 195.968750 161.562500 "
-									"ref" "touchleaf" "#56924"
-									"ref" "touchleaf" "#56857"
-									"ref" "touchleaf" "#56737"
-									"ref" "touchleaf" "#57117"
-									"ref" "touchleaf" "#57148"
-									"ref" "touchleaf" "#57200"
-									"ref" "touchleaf" "#57233"
-									"ref" "touchleaf" "#57257"
-									"ref" "touchleaf" "#57494"
-									"int" "bitpos" "35"
-									"ref" "visleaf" "#59373"
-								}
-								"ref" "plane" "#50370"
-							}
-							"ref" "plane" "#50301"
-						}
-						obj "mapnode_front" "#57445"
-						{
-							obj "mapnode_back" "#57456"
-							{
-								obj "mapnode_back" "#57473"
-								{
-									obj "mapnode_back" "#57475"
+									obj "mapnode_back" "#60094"
 									{
-										obj "mapnode_back" "#57477"
-										{
-											obj "mapnode_back" "#57486"
-											{
-												"vec3d" "max" "228 24 156 "
-												"vec3d" "min" "156 0 -156 "
-												"vec3d" "center" "192 12 0 "
-												"ref" "touchleaf" "#57478"
-												"ref" "touchleaf" "#57552"
-												"ref" "touchleaf" "#57754"
-												"int" "bitpos" "36"
-												"ref" "visleaf" "#59366"
-											}
-											obj "mapnode_front" "#57478"
-											{
-												"ref" "brush" "#57479"
-											}
-											"ref" "plane" "#50267"
-										}
-										obj "mapnode_front" "#57476"
-										{
-											"vec3d" "max" "228 24 352 "
-											"vec3d" "min" "156 0 228 "
-											"vec3d" "center" "192 12 290 "
-											"ref" "touchleaf" "#57478"
-											"ref" "touchleaf" "#57754"
-											"int" "bitpos" "37"
-											"ref" "visleaf" "#59359"
-										}
-										"ref" "plane" "#50270"
-									}
-									obj "mapnode_front" "#57474"
-									{
-										"vec3d" "max" "228 25 352 "
-										"vec3d" "min" "156 24 -156 "
-										"vec3d" "center" "192 24.583334 129.333344 "
-										"ref" "touchleaf" "#57463"
-										"ref" "touchleaf" "#57478"
-										"int" "bitpos" "38"
-										"ref" "visleaf" "#59346"
-									}
-									"ref" "plane" "#50287"
-								}
-								obj "mapnode_front" "#57457"
-								{
-									obj "mapnode_back" "#57459"
-									{
-										obj "mapnode_back" "#57472"
+										obj "mapnode_back" "#60107"
 										{
 											"vec3d" "max" "176.600006 256 352 "
-											"vec3d" "min" "156 25 -156 "
-											"vec3d" "center" "167.884628 184.923080 116.307693 "
-											"ref" "touchleaf" "#57117"
-											"ref" "touchleaf" "#57200"
-											"ref" "touchleaf" "#57463"
-											"int" "bitpos" "39"
-											"ref" "visleaf" "#59332"
+											"vec3d" "min" "-128 25 156 "
+											"vec3d" "center" "54.890915 173.931824 263.090912 "
+											"ref" "touchleaf" "#59832"
+											"ref" "touchleaf" "#59571"
+											"ref" "touchleaf" "#59683"
+											"ref" "touchleaf" "#59750"
+											"ref" "touchleaf" "#60098"
+											"int" "bitpos" "93"
+											"ref" "visleaf" "#62927"
 										}
-										obj "mapnode_front" "#57460"
+										obj "mapnode_front" "#60095"
 										{
-											obj "mapnode_back" "#57462"
+											obj "mapnode_back" "#60097"
 											{
-												obj "mapnode_back" "#57471"
+												obj "mapnode_back" "#60106"
 												{
 													"vec3d" "max" "207.399994 256 176.600006 "
-													"vec3d" "min" "176.600006 25 -156 "
-													"vec3d" "center" "192 186.699997 39.380001 "
-													"ref" "touchleaf" "#57463"
-													"ref" "touchleaf" "#57117"
-													"ref" "touchleaf" "#57200"
-													"int" "bitpos" "40"
-													"ref" "visleaf" "#59321"
+													"vec3d" "min" "176.600006 25 156 "
+													"vec3d" "center" "192.000015 157 167.685730 "
+													"ref" "touchleaf" "#60098"
+													"ref" "touchleaf" "#59832"
+													"int" "bitpos" "94"
+													"ref" "visleaf" "#62919"
 												}
-												obj "mapnode_front" "#57463"
+												obj "mapnode_front" "#60098"
 												{
-													"ref" "brush" "#57464"
+													"ref" "brush" "#60099"
 												}
-												"ref" "plane" "#50293"
+												"ref" "plane" "#50552"
 											}
-											obj "mapnode_front" "#57461"
+											obj "mapnode_front" "#60096"
 											{
 												"vec3d" "max" "207.399994 256 352 "
 												"vec3d" "min" "176.600006 25 207.399994 "
 												"vec3d" "center" "192.000015 157 269.457184 "
-												"ref" "touchleaf" "#57117"
-												"ref" "touchleaf" "#57463"
-												"int" "bitpos" "41"
-												"ref" "visleaf" "#59313"
+												"ref" "touchleaf" "#59832"
+												"ref" "touchleaf" "#60098"
+												"int" "bitpos" "95"
+												"ref" "visleaf" "#62911"
 											}
-											"ref" "plane" "#50298"
+											"ref" "plane" "#50557"
 										}
-										"ref" "plane" "#50308"
+										"ref" "plane" "#50567"
 									}
-									obj "mapnode_front" "#57458"
+									obj "mapnode_front" "#60093"
 									{
-										"vec3d" "max" "228 256 352 "
-										"vec3d" "min" "207.399994 25 -156 "
-										"vec3d" "center" "216.115372 184.923080 116.307693 "
-										"ref" "touchleaf" "#57200"
-										"ref" "touchleaf" "#57117"
-										"ref" "touchleaf" "#57463"
-										"int" "bitpos" "42"
-										"ref" "visleaf" "#59299"
+										"vec3d" "max" "376 256 352 "
+										"vec3d" "min" "207.399994 25 156 "
+										"vec3d" "center" "295.133331 154.444443 226.888885 "
+										"ref" "touchleaf" "#60056"
+										"ref" "touchleaf" "#60043"
+										"ref" "touchleaf" "#59832"
+										"ref" "touchleaf" "#60098"
+										"int" "bitpos" "96"
+										"ref" "visleaf" "#62892"
 									}
-									"ref" "plane" "#50312"
+									"ref" "plane" "#50571"
 								}
-								"ref" "plane" "#50301"
+								"ref" "plane" "#50560"
 							}
-							obj "mapnode_front" "#57446"
-							{
-								obj "mapnode_back" "#57455"
-								{
-									"vec3d" "max" "384 256 352 "
-									"vec3d" "min" "228 0 -156 "
-									"vec3d" "center" "285.200012 141.400009 113.866676 "
-									"ref" "touchleaf" "#57447"
-									"ref" "touchleaf" "#57117"
-									"ref" "touchleaf" "#57200"
-									"ref" "touchleaf" "#57478"
-									"ref" "touchleaf" "#57754"
-									"int" "bitpos" "43"
-									"ref" "visleaf" "#59283"
-								}
-								obj "mapnode_front" "#57447"
-								{
-									"ref" "brush" "#57448"
-								}
-								"ref" "plane" "#50241"
-							}
-							"ref" "plane" "#50280"
+							"ref" "plane" "#50526"
 						}
-						"ref" "plane" "#50277"
+						obj "mapnode_front" "#60021"
+						{
+							obj "mapnode_back" "#60037"
+							{
+								obj "mapnode_back" "#60052"
+								{
+									obj "mapnode_back" "#60076"
+									{
+										obj "mapnode_back" "#60089"
+										{
+											"vec3d" "max" "384 12 352 "
+											"vec3d" "min" "376 0 -224 "
+											"vec3d" "center" "379.555573 7.333333 74.222221 "
+											"ref" "touchleaf" "#60022"
+											"ref" "touchleaf" "#60080"
+											"ref" "touchleaf" "#60170"
+											"ref" "touchleaf" "#60251"
+											"int" "bitpos" "97"
+											"ref" "visleaf" "#62882"
+										}
+										obj "mapnode_front" "#60077"
+										{
+											obj "mapnode_back" "#60079"
+											{
+												obj "mapnode_back" "#60088"
+												{
+													"vec3d" "max" "384 16 -68 "
+													"vec3d" "min" "376 12 -224 "
+													"vec3d" "center" "380 14 -146 "
+													"ref" "touchleaf" "#60080"
+													"ref" "touchleaf" "#60022"
+													"ref" "touchleaf" "#60170"
+													"int" "bitpos" "98"
+													"ref" "visleaf" "#62875"
+												}
+												obj "mapnode_front" "#60080"
+												{
+													"ref" "brush" "#60081"
+												}
+												"ref" "plane" "#50437"
+											}
+											obj "mapnode_front" "#60078"
+											{
+												"vec3d" "max" "384 16 352 "
+												"vec3d" "min" "376 12 196 "
+												"vec3d" "center" "380 14 274 "
+												"ref" "touchleaf" "#60022"
+												"ref" "touchleaf" "#60080"
+												"int" "bitpos" "99"
+												"ref" "visleaf" "#62868"
+											}
+											"ref" "plane" "#50423"
+										}
+										"ref" "plane" "#50459"
+									}
+									obj "mapnode_front" "#60053"
+									{
+										obj "mapnode_back" "#60064"
+										{
+											obj "mapnode_back" "#60066"
+											{
+												obj "mapnode_back" "#60075"
+												{
+													"vec3d" "max" "384 144 -68 "
+													"vec3d" "min" "376 16 -224 "
+													"vec3d" "center" "379.500000 75.125000 -155.750000 "
+													"ref" "touchleaf" "#60067"
+													"ref" "touchleaf" "#60022"
+													"ref" "touchleaf" "#60170"
+													"int" "bitpos" "100"
+													"ref" "visleaf" "#62859"
+												}
+												obj "mapnode_front" "#60067"
+												{
+													"ref" "brush" "#60068"
+												}
+												"ref" "plane" "#50437"
+											}
+											obj "mapnode_front" "#60065"
+											{
+												"vec3d" "max" "384 144 192 "
+												"vec3d" "min" "376 16 -64 "
+												"vec3d" "center" "378.666656 67.777779 84.444443 "
+												"ref" "touchleaf" "#60056"
+												"ref" "touchleaf" "#60043"
+												"ref" "touchleaf" "#60022"
+												"ref" "touchleaf" "#60067"
+												"ref" "touchleaf" "#60080"
+												"int" "bitpos" "101"
+												"ref" "visleaf" "#62849"
+											}
+											"ref" "plane" "#50440"
+										}
+										obj "mapnode_front" "#60054"
+										{
+											obj "mapnode_back" "#60056"
+											{
+												"ref" "brush" "#60057"
+											}
+											obj "mapnode_front" "#60055"
+											{
+												"vec3d" "max" "384 144 352 "
+												"vec3d" "min" "376 16 196 "
+												"vec3d" "center" "379.428589 72.142860 274 "
+												"ref" "touchleaf" "#60056"
+												"ref" "touchleaf" "#60022"
+												"int" "bitpos" "102"
+												"ref" "visleaf" "#62841"
+											}
+											"ref" "plane" "#50423"
+										}
+										"ref" "plane" "#50420"
+									}
+									"ref" "plane" "#50426"
+								}
+								obj "mapnode_front" "#60038"
+								{
+									obj "mapnode_back" "#60040"
+									{
+										obj "mapnode_back" "#60042"
+										{
+											obj "mapnode_back" "#60051"
+											{
+												"vec3d" "max" "384 148 -68 "
+												"vec3d" "min" "376 144 -224 "
+												"vec3d" "center" "380 146 -146 "
+												"ref" "touchleaf" "#60043"
+												"ref" "touchleaf" "#60022"
+												"int" "bitpos" "103"
+												"ref" "visleaf" "#62834"
+											}
+											obj "mapnode_front" "#60043"
+											{
+												"ref" "brush" "#60044"
+											}
+											"ref" "plane" "#50437"
+										}
+										obj "mapnode_front" "#60041"
+										{
+											"vec3d" "max" "384 148 352 "
+											"vec3d" "min" "376 144 196 "
+											"vec3d" "center" "380 146 274 "
+											"ref" "touchleaf" "#60022"
+											"ref" "touchleaf" "#60043"
+											"int" "bitpos" "104"
+											"ref" "visleaf" "#62827"
+										}
+										"ref" "plane" "#50423"
+									}
+									obj "mapnode_front" "#60039"
+									{
+										"vec3d" "max" "384 256 352 "
+										"vec3d" "min" "376 148 -224 "
+										"vec3d" "center" "379.750000 218.875000 51.500000 "
+										"ref" "touchleaf" "#60022"
+										"ref" "touchleaf" "#59832"
+										"ref" "touchleaf" "#59874"
+										"ref" "touchleaf" "#59986"
+										"ref" "touchleaf" "#60043"
+										"int" "bitpos" "105"
+										"ref" "visleaf" "#62810"
+									}
+									"ref" "plane" "#50451"
+								}
+								"ref" "plane" "#50429"
+							}
+							obj "mapnode_front" "#60022"
+							{
+								"ref" "brush" "#60030"
+								"ref" "brush" "#60023"
+							}
+							"ref" "plane" "#50339"
+						}
+						"ref" "plane" "#50432"
 					}
-					"ref" "plane" "#50319"
+					"ref" "plane" "#50654"
 				}
-				"ref" "plane" "#50349"
+				"ref" "plane" "#50028"
 			}
-			"ref" "plane" "#50028"
-		}
-		obj "mapnode_front" "#57072"
-		{
-			obj "mapnode_back" "#57273"
+			obj "mapnode_front" "#59795"
 			{
-				obj "mapnode_back" "#57374"
+				obj "mapnode_back" "#59916"
 				{
-					obj "mapnode_back" "#57383"
+					obj "mapnode_back" "#59966"
 					{
-						obj "mapnode_back" "#57433"
+						obj "mapnode_back" "#59975"
 						{
-							"ref" "brush" "#57434"
-						}
-						obj "mapnode_front" "#57384"
-						{
-							obj "mapnode_back" "#57408"
+							obj "mapnode_back" "#60010"
 							{
-								obj "mapnode_back" "#57423"
-								{
-									obj "mapnode_back" "#57425"
-									{
-										"ref" "brush" "#57426"
-									}
-									obj "mapnode_front" "#57424"
-									{
-										"vec3d" "max" "-228 288 -208 "
-										"vec3d" "min" "-384 256 -384 "
-										"vec3d" "center" "-285.399994 268.399994 -274 "
-										"ref" "touchleaf" "#57425"
-										"ref" "touchleaf" "#57413"
-										"ref" "touchleaf" "#57375"
-										"ref" "touchleaf" "#57358"
-										"ref" "touchleaf" "#57433"
-										"int" "bitpos" "44"
-										"ref" "visleaf" "#59272"
-									}
-									"ref" "plane" "#50238"
-								}
-								obj "mapnode_front" "#57409"
-								{
-									obj "mapnode_back" "#57411"
-									{
-										obj "mapnode_back" "#57422"
-										{
-											"vec3d" "max" "-156 264 -208 "
-											"vec3d" "min" "-228 256 -384 "
-											"vec3d" "center" "-192 259.200012 -266 "
-											"ref" "touchleaf" "#57433"
-											"ref" "touchleaf" "#57358"
-											"ref" "touchleaf" "#57413"
-											"int" "bitpos" "45"
-											"ref" "visleaf" "#59261"
-										}
-										obj "mapnode_front" "#57412"
-										{
-											obj "mapnode_back" "#57421"
-											{
-												"vec3d" "max" "-156 288 -228 "
-												"vec3d" "min" "-228 264 -384 "
-												"vec3d" "center" "-192 276 -306 "
-												"ref" "touchleaf" "#57413"
-												"ref" "touchleaf" "#57375"
-												"ref" "touchleaf" "#57433"
-												"int" "bitpos" "46"
-												"ref" "visleaf" "#59254"
-											}
-											obj "mapnode_front" "#57413"
-											{
-												"ref" "brush" "#57414"
-											}
-											"ref" "plane" "#50316"
-										}
-										"ref" "plane" "#50273"
-									}
-									obj "mapnode_front" "#57410"
-									{
-										"vec3d" "max" "156 288 -208 "
-										"vec3d" "min" "-156 256 -384 "
-										"vec3d" "center" "4 270 -271.333344 "
-										"ref" "touchleaf" "#57375"
-										"ref" "touchleaf" "#57358"
-										"ref" "touchleaf" "#57310"
-										"ref" "touchleaf" "#57433"
-										"ref" "touchleaf" "#57398"
-										"ref" "touchleaf" "#57413"
-										"int" "bitpos" "47"
-										"ref" "visleaf" "#59241"
-									}
-									"ref" "plane" "#50352"
-								}
-								"ref" "plane" "#50349"
+								"ref" "brush" "#60011"
 							}
-							obj "mapnode_front" "#57385"
+							obj "mapnode_front" "#59976"
 							{
-								obj "mapnode_back" "#57396"
+								obj "mapnode_back" "#59985"
 								{
-									obj "mapnode_back" "#57407"
+									obj "mapnode_back" "#59994"
 									{
-										"vec3d" "max" "228 264 -208 "
-										"vec3d" "min" "156 256 -384 "
-										"vec3d" "center" "192 259.200012 -266 "
-										"ref" "touchleaf" "#57310"
-										"ref" "touchleaf" "#57433"
-										"ref" "touchleaf" "#57398"
-										"int" "bitpos" "48"
-										"ref" "visleaf" "#59230"
-									}
-									obj "mapnode_front" "#57397"
-									{
-										obj "mapnode_back" "#57406"
+										obj "mapnode_back" "#59996"
 										{
-											"vec3d" "max" "228 288 -228 "
-											"vec3d" "min" "156 264 -384 "
-											"vec3d" "center" "192 276 -306 "
-											"ref" "touchleaf" "#57398"
-											"ref" "touchleaf" "#57433"
-											"ref" "touchleaf" "#57375"
-											"int" "bitpos" "49"
-											"ref" "visleaf" "#59223"
-										}
-										obj "mapnode_front" "#57398"
-										{
-											"ref" "brush" "#57399"
-										}
-										"ref" "plane" "#50316"
-									}
-									"ref" "plane" "#50273"
-								}
-								obj "mapnode_front" "#57386"
-								{
-									obj "mapnode_back" "#57395"
-									{
-										"vec3d" "max" "384 288 -208 "
-										"vec3d" "min" "228 256 -384 "
-										"vec3d" "center" "288.666656 269.777771 -280.444458 "
-										"ref" "touchleaf" "#57387"
-										"ref" "touchleaf" "#57375"
-										"ref" "touchleaf" "#57310"
-										"ref" "touchleaf" "#57433"
-										"ref" "touchleaf" "#57398"
-										"int" "bitpos" "50"
-										"ref" "visleaf" "#59213"
-									}
-									obj "mapnode_front" "#57387"
-									{
-										"ref" "brush" "#57388"
-									}
-									"ref" "plane" "#50241"
-								}
-								"ref" "plane" "#50280"
-							}
-							"ref" "plane" "#50277"
-						}
-						"ref" "plane" "#50461"
-					}
-					obj "mapnode_front" "#57375"
-					{
-						"ref" "brush" "#57376"
-					}
-					"ref" "plane" "#50219"
-				}
-				obj "mapnode_front" "#57274"
-				{
-					obj "mapnode_back" "#57318"
-					{
-						obj "mapnode_back" "#57327"
-						{
-							obj "mapnode_back" "#57366"
-							{
-								"ref" "brush" "#57367"
-							}
-							obj "mapnode_front" "#57328"
-							{
-								obj "mapnode_back" "#57343"
-								{
-									obj "mapnode_back" "#57358"
-									{
-										"ref" "brush" "#57359"
-									}
-									obj "mapnode_front" "#57344"
-									{
-										obj "mapnode_back" "#57346"
-										{
-											obj "mapnode_back" "#57357"
+											obj "mapnode_back" "#60009"
 											{
-												"vec3d" "max" "-228 288 -156 "
-												"vec3d" "min" "-384 256 -176 "
-												"vec3d" "center" "-288.200012 266.399994 -164.800003 "
-												"ref" "touchleaf" "#57358"
-												"ref" "touchleaf" "#57366"
-												"ref" "touchleaf" "#57319"
-												"ref" "touchleaf" "#57348"
-												"int" "bitpos" "51"
-												"ref" "visleaf" "#59202"
+												"vec3d" "max" "156 288 -208 "
+												"vec3d" "min" "-128 256 -384 "
+												"vec3d" "center" "23.833334 269 -286 "
+												"ref" "touchleaf" "#59986"
+												"ref" "touchleaf" "#60010"
+												"ref" "touchleaf" "#59967"
+												"ref" "touchleaf" "#59999"
+												"int" "bitpos" "106"
+												"ref" "visleaf" "#62797"
 											}
-											obj "mapnode_front" "#57347"
+											obj "mapnode_front" "#59997"
 											{
-												obj "mapnode_back" "#57356"
+												obj "mapnode_back" "#60008"
 												{
-													"vec3d" "max" "-156 264 -156 "
-													"vec3d" "min" "-228 256 -176 "
-													"vec3d" "center" "-192 259 -166 "
-													"ref" "touchleaf" "#57348"
-													"ref" "touchleaf" "#57358"
-													"int" "bitpos" "52"
-													"ref" "visleaf" "#59193"
+													"vec3d" "max" "228 264 -208 "
+													"vec3d" "min" "156 256 -384 "
+													"vec3d" "center" "192 259.200012 -266 "
+													"ref" "touchleaf" "#60010"
+													"ref" "touchleaf" "#59986"
+													"ref" "touchleaf" "#59999"
+													"int" "bitpos" "107"
+													"ref" "visleaf" "#62786"
 												}
-												obj "mapnode_front" "#57348"
+												obj "mapnode_front" "#59998"
 												{
-													"ref" "brush" "#57349"
+													obj "mapnode_back" "#60007"
+													{
+														"vec3d" "max" "228 288 -228 "
+														"vec3d" "min" "156 264 -384 "
+														"vec3d" "center" "192 276 -306 "
+														"ref" "touchleaf" "#59999"
+														"ref" "touchleaf" "#60010"
+														"ref" "touchleaf" "#59967"
+														"int" "bitpos" "108"
+														"ref" "visleaf" "#62779"
+													}
+													obj "mapnode_front" "#59999"
+													{
+														"ref" "brush" "#60000"
+													}
+													"ref" "plane" "#50575"
 												}
-												"ref" "plane" "#50273"
+												"ref" "plane" "#50532"
 											}
-											"ref" "plane" "#50349"
+											"ref" "plane" "#50536"
 										}
-										obj "mapnode_front" "#57345"
+										obj "mapnode_front" "#59995"
 										{
-											"vec3d" "max" "48 288 -156 "
-											"vec3d" "min" "-156 256 -176 "
-											"vec3d" "center" "-58.666668 272 -163.777786 "
-											"ref" "touchleaf" "#57319"
-											"ref" "touchleaf" "#57358"
-											"ref" "touchleaf" "#57348"
-											"int" "bitpos" "53"
-											"ref" "visleaf" "#59183"
+											"vec3d" "max" "384 288 -208 "
+											"vec3d" "min" "228 256 -384 "
+											"vec3d" "center" "297.399994 268.399994 -274 "
+											"ref" "touchleaf" "#59977"
+											"ref" "touchleaf" "#59967"
+											"ref" "touchleaf" "#60010"
+											"ref" "touchleaf" "#59986"
+											"ref" "touchleaf" "#59999"
+											"int" "bitpos" "109"
+											"ref" "visleaf" "#62768"
 										}
-										"ref" "plane" "#50352"
+										"ref" "plane" "#50539"
 									}
-									"ref" "plane" "#50259"
+									obj "mapnode_front" "#59986"
+									{
+										"ref" "brush" "#59987"
+									}
+									"ref" "plane" "#50354"
 								}
-								obj "mapnode_front" "#57329"
+								obj "mapnode_front" "#59977"
 								{
-									obj "mapnode_back" "#57342"
+									"ref" "brush" "#59978"
+								}
+								"ref" "plane" "#50339"
+							}
+							"ref" "plane" "#50365"
+						}
+						obj "mapnode_front" "#59967"
+						{
+							"ref" "brush" "#59968"
+						}
+						"ref" "plane" "#50317"
+					}
+					obj "mapnode_front" "#59917"
+					{
+						obj "mapnode_back" "#59926"
+						{
+							obj "mapnode_back" "#59950"
+							{
+								obj "mapnode_back" "#59952"
+								{
+									obj "mapnode_back" "#59965"
 									{
 										"vec3d" "max" "-48 288 -16 "
-										"vec3d" "min" "-384 256 -156 "
-										"vec3d" "center" "-205.800003 266.200012 -99.500000 "
-										"ref" "touchleaf" "#57366"
-										"ref" "touchleaf" "#57233"
-										"ref" "touchleaf" "#57257"
-										"ref" "touchleaf" "#57319"
-										"ref" "touchleaf" "#57332"
-										"ref" "touchleaf" "#57348"
-										"int" "bitpos" "54"
-										"ref" "visleaf" "#59162"
+										"vec3d" "min" "-128 256 -176 "
+										"vec3d" "center" "-83.555557 274.222229 -95.407402 "
+										"ref" "touchleaf" "#59908"
+										"ref" "touchleaf" "#59918"
+										"ref" "touchleaf" "#59955"
+										"ref" "touchleaf" "#59986"
+										"int" "bitpos" "110"
+										"ref" "visleaf" "#62758"
 									}
-									obj "mapnode_front" "#57330"
+									obj "mapnode_front" "#59953"
 									{
-										obj "mapnode_back" "#57341"
+										obj "mapnode_back" "#59964"
 										{
 											"vec3d" "max" "48 280 -16 "
-											"vec3d" "min" "-48 256 -156 "
-											"vec3d" "center" "0 269.714294 -80.571434 "
-											"ref" "touchleaf" "#57233"
-											"ref" "touchleaf" "#57332"
-											"int" "bitpos" "55"
-											"ref" "visleaf" "#59154"
+											"vec3d" "min" "-48 256 -176 "
+											"vec3d" "center" "0 269.714294 -89.142860 "
+											"ref" "touchleaf" "#59908"
+											"ref" "touchleaf" "#59955"
+											"ref" "touchleaf" "#59986"
+											"int" "bitpos" "111"
+											"ref" "visleaf" "#62750"
 										}
-										obj "mapnode_front" "#57331"
+										obj "mapnode_front" "#59954"
 										{
-											obj "mapnode_back" "#57340"
+											obj "mapnode_back" "#59963"
 											{
 												"vec3d" "max" "48 288 -48 "
-												"vec3d" "min" "-48 280 -156 "
-												"vec3d" "center" "0 284 -102 "
-												"ref" "touchleaf" "#57332"
-												"ref" "touchleaf" "#57319"
-												"int" "bitpos" "56"
-												"ref" "visleaf" "#59147"
+												"vec3d" "min" "-48 280 -176 "
+												"vec3d" "center" "0 284 -112 "
+												"ref" "touchleaf" "#59955"
+												"ref" "touchleaf" "#59918"
+												"ref" "touchleaf" "#59986"
+												"int" "bitpos" "112"
+												"ref" "visleaf" "#62743"
 											}
-											obj "mapnode_front" "#57332"
+											obj "mapnode_front" "#59955"
 											{
-												"ref" "brush" "#57333"
+												"ref" "brush" "#59956"
 											}
-											"ref" "plane" "#50207"
+											"ref" "plane" "#50305"
 										}
-										"ref" "plane" "#50215"
+										"ref" "plane" "#50313"
 									}
-									"ref" "plane" "#50222"
+									"ref" "plane" "#50320"
 								}
-								"ref" "plane" "#50319"
+								obj "mapnode_front" "#59951"
+								{
+									"vec3d" "max" "156 288 -16 "
+									"vec3d" "min" "48 256 -176 "
+									"vec3d" "center" "102 273.600006 -97.200005 "
+									"ref" "touchleaf" "#59941"
+									"ref" "touchleaf" "#59918"
+									"ref" "touchleaf" "#59908"
+									"ref" "touchleaf" "#59955"
+									"ref" "touchleaf" "#59986"
+									"int" "bitpos" "113"
+									"ref" "visleaf" "#62732"
+								}
+								"ref" "plane" "#50324"
 							}
-							"ref" "plane" "#50238"
-						}
-						obj "mapnode_front" "#57319"
-						{
-							"ref" "brush" "#57320"
-						}
-						"ref" "plane" "#50219"
-					}
-					obj "mapnode_front" "#57275"
-					{
-						obj "mapnode_back" "#57284"
-						{
-							obj "mapnode_back" "#57293"
+							obj "mapnode_front" "#59927"
 							{
-								obj "mapnode_back" "#57310"
+								obj "mapnode_back" "#59938"
 								{
-									"ref" "brush" "#57311"
-								}
-								obj "mapnode_front" "#57294"
-								{
-									obj "mapnode_back" "#57296"
+									obj "mapnode_back" "#59949"
 									{
-										obj "mapnode_back" "#57309"
-										{
-											"vec3d" "max" "156 288 -16 "
-											"vec3d" "min" "48 256 -176 "
-											"vec3d" "center" "97.500000 272 -106.166672 "
-											"ref" "touchleaf" "#57310"
-											"ref" "touchleaf" "#57276"
-											"ref" "touchleaf" "#57200"
-											"ref" "touchleaf" "#57300"
-											"ref" "touchleaf" "#57332"
-											"int" "bitpos" "57"
-											"ref" "visleaf" "#59134"
-										}
-										obj "mapnode_front" "#57297"
-										{
-											obj "mapnode_back" "#57308"
-											{
-												"vec3d" "max" "228 264 -16 "
-												"vec3d" "min" "156 256 -176 "
-												"vec3d" "center" "192 258.666687 -116 "
-												"ref" "touchleaf" "#57200"
-												"ref" "touchleaf" "#57310"
-												"ref" "touchleaf" "#57300"
-												"int" "bitpos" "58"
-												"ref" "visleaf" "#59121"
-											}
-											obj "mapnode_front" "#57298"
-											{
-												obj "mapnode_back" "#57300"
-												{
-													"ref" "brush" "#57301"
-												}
-												obj "mapnode_front" "#57299"
-												{
-													"vec3d" "max" "228 288 -16 "
-													"vec3d" "min" "156 264 -156 "
-													"vec3d" "center" "192 276 -86 "
-													"ref" "touchleaf" "#57300"
-													"ref" "touchleaf" "#57276"
-													"ref" "touchleaf" "#57200"
-													"int" "bitpos" "59"
-													"ref" "visleaf" "#59114"
-												}
-												"ref" "plane" "#50319"
-											}
-											"ref" "plane" "#50273"
-										}
-										"ref" "plane" "#50277"
+										"vec3d" "max" "228 264 -16 "
+										"vec3d" "min" "156 256 -176 "
+										"vec3d" "center" "192 259.555573 -102.666664 "
+										"ref" "touchleaf" "#59874"
+										"ref" "touchleaf" "#59941"
+										"ref" "touchleaf" "#59986"
+										"int" "bitpos" "114"
+										"ref" "visleaf" "#62722"
 									}
-									obj "mapnode_front" "#57295"
+									obj "mapnode_front" "#59939"
+									{
+										obj "mapnode_back" "#59941"
+										{
+											"ref" "brush" "#59942"
+										}
+										obj "mapnode_front" "#59940"
+										{
+											"vec3d" "max" "228 288 -16 "
+											"vec3d" "min" "156 264 -156 "
+											"vec3d" "center" "192 276 -86 "
+											"ref" "touchleaf" "#59941"
+											"ref" "touchleaf" "#59918"
+											"ref" "touchleaf" "#59874"
+											"int" "bitpos" "115"
+											"ref" "visleaf" "#62715"
+										}
+										"ref" "plane" "#50578"
+									}
+									"ref" "plane" "#50532"
+								}
+								obj "mapnode_front" "#59928"
+								{
+									obj "mapnode_back" "#59937"
 									{
 										"vec3d" "max" "384 288 -16 "
 										"vec3d" "min" "228 256 -176 "
-										"vec3d" "center" "288.666656 269.777771 -109.333336 "
-										"ref" "touchleaf" "#57285"
-										"ref" "touchleaf" "#57200"
-										"ref" "touchleaf" "#57276"
-										"ref" "touchleaf" "#57310"
-										"ref" "touchleaf" "#57300"
-										"int" "bitpos" "60"
-										"ref" "visleaf" "#59104"
+										"vec3d" "center" "296.444458 269.777771 -102.666664 "
+										"ref" "touchleaf" "#59929"
+										"ref" "touchleaf" "#59874"
+										"ref" "touchleaf" "#59918"
+										"ref" "touchleaf" "#59941"
+										"ref" "touchleaf" "#59986"
+										"int" "bitpos" "116"
+										"ref" "visleaf" "#62705"
 									}
-									"ref" "plane" "#50280"
+									obj "mapnode_front" "#59929"
+									{
+										"ref" "brush" "#59930"
+									}
+									"ref" "plane" "#50339"
 								}
-								"ref" "plane" "#50259"
+								"ref" "plane" "#50539"
 							}
-							obj "mapnode_front" "#57285"
-							{
-								"ref" "brush" "#57286"
-							}
-							"ref" "plane" "#50241"
+							"ref" "plane" "#50536"
 						}
-						obj "mapnode_front" "#57276"
+						obj "mapnode_front" "#59918"
 						{
-							"ref" "brush" "#57277"
+							"ref" "brush" "#59919"
 						}
-						"ref" "plane" "#50219"
+						"ref" "plane" "#50317"
 					}
-					"ref" "plane" "#50226"
+					"ref" "plane" "#50357"
 				}
-				"ref" "plane" "#50256"
-			}
-			obj "mapnode_front" "#57073"
-			{
-				obj "mapnode_back" "#57164"
+				obj "mapnode_front" "#59796"
 				{
-					obj "mapnode_back" "#57208"
+					obj "mapnode_back" "#59840"
 					{
-						obj "mapnode_back" "#57217"
+						obj "mapnode_back" "#59882"
 						{
-							obj "mapnode_back" "#57241"
+							obj "mapnode_back" "#59891"
 							{
-								obj "mapnode_back" "#57265"
+								obj "mapnode_back" "#59908"
 								{
-									"ref" "brush" "#57266"
+									"ref" "brush" "#59909"
 								}
-								obj "mapnode_front" "#57242"
+								obj "mapnode_front" "#59892"
 								{
-									obj "mapnode_back" "#57255"
+									obj "mapnode_back" "#59894"
 									{
-										obj "mapnode_back" "#57257"
+										obj "mapnode_back" "#59907"
 										{
-											"ref" "brush" "#57258"
+											"vec3d" "max" "-48 288 176 "
+											"vec3d" "min" "-128 256 16 "
+											"vec3d" "center" "-84 272.399994 103.200005 "
+											"ref" "touchleaf" "#59908"
+											"ref" "touchleaf" "#59832"
+											"ref" "touchleaf" "#59883"
+											"ref" "touchleaf" "#59898"
+											"int" "bitpos" "117"
+											"ref" "visleaf" "#62694"
 										}
-										obj "mapnode_front" "#57256"
+										obj "mapnode_front" "#59895"
 										{
-											"vec3d" "max" "-156 288 156 "
-											"vec3d" "min" "-384 256 16 "
-											"vec3d" "center" "-242.333344 266 97.666672 "
-											"ref" "touchleaf" "#57257"
-											"ref" "touchleaf" "#57245"
-											"ref" "touchleaf" "#57265"
-											"ref" "touchleaf" "#57209"
-											"int" "bitpos" "61"
-											"ref" "visleaf" "#59091"
-										}
-										"ref" "plane" "#50248"
-									}
-									obj "mapnode_front" "#57243"
-									{
-										obj "mapnode_back" "#57254"
-										{
-											"vec3d" "max" "-228 288 176 "
-											"vec3d" "min" "-384 256 156 "
-											"vec3d" "center" "-290 269 166 "
-											"ref" "touchleaf" "#57265"
-											"ref" "touchleaf" "#57209"
-											"ref" "touchleaf" "#57148"
-											"ref" "touchleaf" "#57245"
-											"int" "bitpos" "62"
-											"ref" "visleaf" "#59082"
-										}
-										obj "mapnode_front" "#57244"
-										{
-											obj "mapnode_back" "#57253"
+											obj "mapnode_back" "#59906"
 											{
-												"vec3d" "max" "-156 264 176 "
-												"vec3d" "min" "-228 256 156 "
-												"vec3d" "center" "-192 259 166 "
-												"ref" "touchleaf" "#57245"
-												"ref" "touchleaf" "#57148"
-												"int" "bitpos" "63"
-												"ref" "visleaf" "#59073"
+												"vec3d" "max" "48 280 176 "
+												"vec3d" "min" "-48 256 16 "
+												"vec3d" "center" "0 268 97.500000 "
+												"ref" "touchleaf" "#59832"
+												"ref" "touchleaf" "#59908"
+												"ref" "touchleaf" "#59898"
+												"int" "bitpos" "118"
+												"ref" "visleaf" "#62685"
 											}
-											obj "mapnode_front" "#57245"
+											obj "mapnode_front" "#59896"
 											{
-												"ref" "brush" "#57246"
+												obj "mapnode_back" "#59898"
+												{
+													"ref" "brush" "#59899"
+												}
+												obj "mapnode_front" "#59897"
+												{
+													"vec3d" "max" "48 288 176 "
+													"vec3d" "min" "-48 280 48 "
+													"vec3d" "center" "0 284 112 "
+													"ref" "touchleaf" "#59898"
+													"ref" "touchleaf" "#59832"
+													"ref" "touchleaf" "#59883"
+													"int" "bitpos" "119"
+													"ref" "visleaf" "#62678"
+												}
+												"ref" "plane" "#50310"
 											}
-											"ref" "plane" "#50273"
+											"ref" "plane" "#50313"
 										}
-										"ref" "plane" "#50349"
+										"ref" "plane" "#50320"
 									}
-									"ref" "plane" "#50267"
-								}
-								"ref" "plane" "#50238"
-							}
-							obj "mapnode_front" "#57218"
-							{
-								obj "mapnode_back" "#57233"
-								{
-									"ref" "brush" "#57234"
-								}
-								obj "mapnode_front" "#57219"
-								{
-									obj "mapnode_back" "#57232"
+									obj "mapnode_front" "#59893"
 									{
-										"vec3d" "max" "-48 288 176 "
-										"vec3d" "min" "-156 256 16 "
-										"vec3d" "center" "-102 273.200012 104.200005 "
-										"ref" "touchleaf" "#57117"
-										"ref" "touchleaf" "#57209"
-										"ref" "touchleaf" "#57233"
-										"ref" "touchleaf" "#57223"
-										"ref" "touchleaf" "#57245"
-										"int" "bitpos" "64"
-										"ref" "visleaf" "#59062"
-									}
-									obj "mapnode_front" "#57220"
-									{
-										obj "mapnode_back" "#57231"
-										{
-											"vec3d" "max" "48 280 176 "
-											"vec3d" "min" "-48 256 16 "
-											"vec3d" "center" "6 269.500000 97.500000 "
-											"ref" "touchleaf" "#57233"
-											"ref" "touchleaf" "#57117"
-											"ref" "touchleaf" "#57223"
-											"int" "bitpos" "65"
-											"ref" "visleaf" "#59053"
-										}
-										obj "mapnode_front" "#57221"
-										{
-											obj "mapnode_back" "#57223"
-											{
-												"ref" "brush" "#57224"
-											}
-											obj "mapnode_front" "#57222"
-											{
-												"vec3d" "max" "48 288 176 "
-												"vec3d" "min" "-48 280 48 "
-												"vec3d" "center" "6.857143 284 118.285721 "
-												"ref" "touchleaf" "#57223"
-												"ref" "touchleaf" "#57117"
-												"ref" "touchleaf" "#57209"
-												"int" "bitpos" "66"
-												"ref" "visleaf" "#59045"
-											}
-											"ref" "plane" "#50212"
-										}
-										"ref" "plane" "#50215"
-									}
-									"ref" "plane" "#50222"
-								}
-								"ref" "plane" "#50248"
-							}
-							"ref" "plane" "#50352"
-						}
-						obj "mapnode_front" "#57209"
-						{
-							"ref" "brush" "#57210"
-						}
-						"ref" "plane" "#50219"
-					}
-					obj "mapnode_front" "#57165"
-					{
-						obj "mapnode_back" "#57174"
-						{
-							obj "mapnode_back" "#57183"
-							{
-								obj "mapnode_back" "#57198"
-								{
-									obj "mapnode_back" "#57200"
-									{
-										"ref" "brush" "#57201"
-									}
-									obj "mapnode_front" "#57199"
-									{
-										"vec3d" "max" "384 288 156 "
+										"vec3d" "max" "156 288 176 "
 										"vec3d" "min" "48 256 16 "
-										"vec3d" "center" "182.400009 268.533356 97.466675 "
-										"ref" "touchleaf" "#57200"
-										"ref" "touchleaf" "#57188"
-										"ref" "touchleaf" "#57175"
-										"ref" "touchleaf" "#57166"
-										"ref" "touchleaf" "#57223"
-										"int" "bitpos" "67"
-										"ref" "visleaf" "#59029"
+										"vec3d" "center" "102 271.636383 108.909096 "
+										"ref" "touchleaf" "#59883"
+										"ref" "touchleaf" "#59863"
+										"ref" "touchleaf" "#59832"
+										"ref" "touchleaf" "#59908"
+										"ref" "touchleaf" "#59898"
+										"int" "bitpos" "120"
+										"ref" "visleaf" "#62666"
 									}
-									"ref" "plane" "#50248"
+									"ref" "plane" "#50324"
 								}
-								obj "mapnode_front" "#57184"
+								"ref" "plane" "#50346"
+							}
+							obj "mapnode_front" "#59883"
+							{
+								"ref" "brush" "#59884"
+							}
+							"ref" "plane" "#50317"
+						}
+						obj "mapnode_front" "#59841"
+						{
+							obj "mapnode_back" "#59850"
+							{
+								obj "mapnode_back" "#59859"
 								{
-									obj "mapnode_back" "#57186"
+									obj "mapnode_back" "#59872"
 									{
-										obj "mapnode_back" "#57197"
+										obj "mapnode_back" "#59874"
 										{
-											"vec3d" "max" "156 288 176 "
-											"vec3d" "min" "48 256 156 "
-											"vec3d" "center" "102 272 166 "
-											"ref" "touchleaf" "#57166"
-											"ref" "touchleaf" "#57117"
-											"ref" "touchleaf" "#57188"
-											"int" "bitpos" "68"
-											"ref" "visleaf" "#59020"
+											"ref" "brush" "#59875"
 										}
-										obj "mapnode_front" "#57187"
+										obj "mapnode_front" "#59873"
 										{
-											obj "mapnode_back" "#57196"
+											"vec3d" "max" "384 288 156 "
+											"vec3d" "min" "156 256 16 "
+											"vec3d" "center" "254.545456 266.909088 98.727272 "
+											"ref" "touchleaf" "#59874"
+											"ref" "touchleaf" "#59863"
+											"ref" "touchleaf" "#59851"
+											"ref" "touchleaf" "#59842"
+											"int" "bitpos" "121"
+											"ref" "visleaf" "#62654"
+										}
+										"ref" "plane" "#50346"
+									}
+									obj "mapnode_front" "#59860"
+									{
+										obj "mapnode_back" "#59862"
+										{
+											obj "mapnode_back" "#59871"
 											{
 												"vec3d" "max" "228 264 176 "
 												"vec3d" "min" "156 256 156 "
 												"vec3d" "center" "192 259 166 "
-												"ref" "touchleaf" "#57188"
-												"ref" "touchleaf" "#57117"
-												"int" "bitpos" "69"
-												"ref" "visleaf" "#59011"
+												"ref" "touchleaf" "#59863"
+												"ref" "touchleaf" "#59832"
+												"int" "bitpos" "122"
+												"ref" "visleaf" "#62645"
 											}
-											obj "mapnode_front" "#57188"
+											obj "mapnode_front" "#59863"
 											{
-												"ref" "brush" "#57189"
+												"ref" "brush" "#59864"
 											}
-											"ref" "plane" "#50273"
+											"ref" "plane" "#50532"
 										}
-										"ref" "plane" "#50277"
+										obj "mapnode_front" "#59861"
+										{
+											"vec3d" "max" "384 288 176 "
+											"vec3d" "min" "228 256 156 "
+											"vec3d" "center" "305 269 166 "
+											"ref" "touchleaf" "#59851"
+											"ref" "touchleaf" "#59832"
+											"ref" "touchleaf" "#59842"
+											"ref" "touchleaf" "#59863"
+											"int" "bitpos" "123"
+											"ref" "visleaf" "#62636"
+										}
+										"ref" "plane" "#50539"
 									}
-									obj "mapnode_front" "#57185"
-									{
-										"vec3d" "max" "384 288 176 "
-										"vec3d" "min" "228 256 156 "
-										"vec3d" "center" "294.857147 270.857147 166 "
-										"ref" "touchleaf" "#57175"
-										"ref" "touchleaf" "#57117"
-										"ref" "touchleaf" "#57166"
-										"ref" "touchleaf" "#57188"
-										"int" "bitpos" "70"
-										"ref" "visleaf" "#59003"
-									}
-									"ref" "plane" "#50280"
+									"ref" "plane" "#50526"
 								}
-								"ref" "plane" "#50267"
+								obj "mapnode_front" "#59851"
+								{
+									"ref" "brush" "#59852"
+								}
+								"ref" "plane" "#50339"
 							}
-							obj "mapnode_front" "#57175"
+							obj "mapnode_front" "#59842"
 							{
-								"ref" "brush" "#57176"
+								"ref" "brush" "#59843"
 							}
-							"ref" "plane" "#50241"
+							"ref" "plane" "#50317"
 						}
-						obj "mapnode_front" "#57166"
-						{
-							"ref" "brush" "#57167"
-						}
-						"ref" "plane" "#50219"
+						"ref" "plane" "#50536"
 					}
-					"ref" "plane" "#50226"
-				}
-				obj "mapnode_front" "#57074"
-				{
-					obj "mapnode_back" "#57090"
+					obj "mapnode_front" "#59797"
 					{
-						obj "mapnode_back" "#57132"
+						obj "mapnode_back" "#59806"
 						{
-							obj "mapnode_back" "#57156"
+							obj "mapnode_back" "#59815"
 							{
-								"ref" "brush" "#57157"
-							}
-							obj "mapnode_front" "#57133"
-							{
-								obj "mapnode_back" "#57148"
+								obj "mapnode_back" "#59832"
 								{
-									"ref" "brush" "#57149"
+									"ref" "brush" "#59833"
 								}
-								obj "mapnode_front" "#57134"
+								obj "mapnode_front" "#59816"
 								{
-									obj "mapnode_back" "#57147"
+									obj "mapnode_back" "#59818"
 									{
-										"vec3d" "max" "-228 288 352 "
-										"vec3d" "min" "-384 256 208 "
-										"vec3d" "center" "-283.111115 269.777771 274.222229 "
-										"ref" "touchleaf" "#57156"
-										"ref" "touchleaf" "#57075"
-										"ref" "touchleaf" "#57148"
-										"ref" "touchleaf" "#57138"
-										"int" "bitpos" "71"
-										"ref" "visleaf" "#58993"
-									}
-									obj "mapnode_front" "#57135"
-									{
-										obj "mapnode_back" "#57146"
-										{
-											"vec3d" "max" "-156 264 352 "
-											"vec3d" "min" "-228 256 208 "
-											"vec3d" "center" "-192 259.555573 274.222229 "
-											"ref" "touchleaf" "#57148"
-											"ref" "touchleaf" "#57138"
-											"int" "bitpos" "72"
-											"ref" "visleaf" "#58983"
-										}
-										obj "mapnode_front" "#57136"
-										{
-											obj "mapnode_back" "#57138"
-											{
-												"ref" "brush" "#57139"
-											}
-											obj "mapnode_front" "#57137"
-											{
-												"vec3d" "max" "-156 288 352 "
-												"vec3d" "min" "-228 264 228 "
-												"vec3d" "center" "-192 276 290 "
-												"ref" "touchleaf" "#57138"
-												"ref" "touchleaf" "#57075"
-												"int" "bitpos" "73"
-												"ref" "visleaf" "#58976"
-											}
-											"ref" "plane" "#50270"
-										}
-										"ref" "plane" "#50273"
-									}
-									"ref" "plane" "#50349"
-								}
-								"ref" "plane" "#50233"
-							}
-							"ref" "plane" "#50238"
-						}
-						obj "mapnode_front" "#57091"
-						{
-							obj "mapnode_back" "#57100"
-							{
-								obj "mapnode_back" "#57117"
-								{
-									"ref" "brush" "#57125"
-									"ref" "brush" "#57118"
-								}
-								obj "mapnode_front" "#57101"
-								{
-									obj "mapnode_back" "#57103"
-									{
-										obj "mapnode_back" "#57116"
+										obj "mapnode_back" "#59831"
 										{
 											"vec3d" "max" "156 288 352 "
-											"vec3d" "min" "-156 256 208 "
-											"vec3d" "center" "7.384616 271.384613 288.615387 "
-											"ref" "touchleaf" "#57117"
-											"ref" "touchleaf" "#57075"
-											"ref" "touchleaf" "#57107"
-											"ref" "touchleaf" "#57138"
-											"int" "bitpos" "74"
-											"ref" "visleaf" "#58962"
+											"vec3d" "min" "-128 256 208 "
+											"vec3d" "center" "62 271.600006 289.200012 "
+											"ref" "touchleaf" "#59832"
+											"ref" "touchleaf" "#59798"
+											"ref" "touchleaf" "#59822"
+											"int" "bitpos" "124"
+											"ref" "visleaf" "#62625"
 										}
-										obj "mapnode_front" "#57104"
+										obj "mapnode_front" "#59819"
 										{
-											obj "mapnode_back" "#57115"
+											obj "mapnode_back" "#59830"
 											{
 												"vec3d" "max" "228 264 352 "
 												"vec3d" "min" "156 256 208 "
 												"vec3d" "center" "192 259.555573 274.222229 "
-												"ref" "touchleaf" "#57117"
-												"ref" "touchleaf" "#57107"
-												"int" "bitpos" "75"
-												"ref" "visleaf" "#58952"
+												"ref" "touchleaf" "#59832"
+												"ref" "touchleaf" "#59822"
+												"int" "bitpos" "125"
+												"ref" "visleaf" "#62615"
 											}
-											obj "mapnode_front" "#57105"
+											obj "mapnode_front" "#59820"
 											{
-												obj "mapnode_back" "#57107"
+												obj "mapnode_back" "#59822"
 												{
-													"ref" "brush" "#57108"
+													"ref" "brush" "#59823"
 												}
-												obj "mapnode_front" "#57106"
+												obj "mapnode_front" "#59821"
 												{
 													"vec3d" "max" "228 288 352 "
 													"vec3d" "min" "156 264 228 "
 													"vec3d" "center" "192 276 290 "
-													"ref" "touchleaf" "#57107"
-													"ref" "touchleaf" "#57075"
-													"int" "bitpos" "76"
-													"ref" "visleaf" "#58945"
+													"ref" "touchleaf" "#59822"
+													"ref" "touchleaf" "#59798"
+													"int" "bitpos" "126"
+													"ref" "visleaf" "#62608"
 												}
-												"ref" "plane" "#50270"
+												"ref" "plane" "#50529"
 											}
-											"ref" "plane" "#50273"
+											"ref" "plane" "#50532"
 										}
-										"ref" "plane" "#50277"
+										"ref" "plane" "#50536"
 									}
-									obj "mapnode_front" "#57102"
+									obj "mapnode_front" "#59817"
 									{
 										"vec3d" "max" "384 288 352 "
 										"vec3d" "min" "228 256 208 "
-										"vec3d" "center" "286.500000 271.500000 273.500000 "
-										"ref" "touchleaf" "#57092"
-										"ref" "touchleaf" "#57075"
-										"ref" "touchleaf" "#57117"
-										"ref" "touchleaf" "#57107"
-										"int" "bitpos" "77"
-										"ref" "visleaf" "#58936"
+										"vec3d" "center" "296.444458 269.777771 274.222229 "
+										"ref" "touchleaf" "#59807"
+										"ref" "touchleaf" "#59798"
+										"ref" "touchleaf" "#59832"
+										"ref" "touchleaf" "#59822"
+										"int" "bitpos" "127"
+										"ref" "visleaf" "#62598"
 									}
-									"ref" "plane" "#50280"
+									"ref" "plane" "#50539"
 								}
-								"ref" "plane" "#50233"
+								"ref" "plane" "#50331"
 							}
-							obj "mapnode_front" "#57092"
+							obj "mapnode_front" "#59807"
 							{
-								"ref" "brush" "#57093"
+								"ref" "brush" "#59808"
 							}
-							"ref" "plane" "#50241"
+							"ref" "plane" "#50339"
 						}
-						"ref" "plane" "#50352"
+						obj "mapnode_front" "#59798"
+						{
+							"ref" "brush" "#59799"
+						}
+						"ref" "plane" "#50317"
 					}
-					obj "mapnode_front" "#57075"
-					{
-						"ref" "brush" "#57083"
-						"ref" "brush" "#57076"
-					}
-					"ref" "plane" "#50219"
+					"ref" "plane" "#50328"
 				}
-				"ref" "plane" "#50230"
+				"ref" "plane" "#50343"
 			}
-			"ref" "plane" "#50245"
+			"ref" "plane" "#50213"
 		}
-		"ref" "plane" "#50115"
-	}
-	obj "mapnode_front" "#56618"
-	{
-		obj "mapnode_back" "#56767"
+		obj "mapnode_front" "#59369"
 		{
-			obj "mapnode_back" "#56968"
+			obj "mapnode_back" "#59594"
 			{
-				obj "mapnode_back" "#57013"
+				obj "mapnode_back" "#59698"
 				{
-					obj "mapnode_back" "#57056"
+					obj "mapnode_back" "#59747"
 					{
-						"ref" "brush" "#57064"
-						"ref" "brush" "#57057"
-					}
-					obj "mapnode_front" "#57014"
-					{
-						obj "mapnode_back" "#57023"
+						obj "mapnode_back" "#59779"
 						{
-							obj "mapnode_back" "#57046"
-							{
-								obj "mapnode_back" "#57048"
-								{
-									"ref" "brush" "#57049"
-								}
-								obj "mapnode_front" "#57047"
-								{
-									"vec3d" "max" "-128 288 384 "
-									"vec3d" "min" "-384 0 352 "
-									"vec3d" "center" "-212.666672 148.500000 358.857147 "
-									"ref" "touchleaf" "#57048"
-									"ref" "touchleaf" "#57015"
-									"ref" "touchleaf" "#56924"
-									"ref" "touchleaf" "#56857"
-									"ref" "touchleaf" "#57056"
-									"ref" "touchleaf" "#57024"
-									"int" "bitpos" "78"
-									"ref" "visleaf" "#58914"
-								}
-								"ref" "plane" "#50238"
-							}
-							obj "mapnode_front" "#57024"
-							{
-								"ref" "brush" "#57039"
-								"ref" "brush" "#57032"
-								"ref" "brush" "#57025"
-							}
-							"ref" "plane" "#50135"
+							"ref" "brush" "#59787"
+							"ref" "brush" "#59780"
 						}
-						obj "mapnode_front" "#57015"
+						obj "mapnode_front" "#59748"
 						{
-							"ref" "brush" "#57016"
-						}
-						"ref" "plane" "#50219"
-					}
-					"ref" "plane" "#50028"
-				}
-				obj "mapnode_front" "#56969"
-				{
-					obj "mapnode_back" "#56978"
-					{
-						obj "mapnode_back" "#57005"
-						{
-							"ref" "brush" "#57006"
-						}
-						obj "mapnode_front" "#56979"
-						{
-							obj "mapnode_back" "#56988"
+							obj "mapnode_back" "#59750"
 							{
-								obj "mapnode_back" "#56990"
-								{
-									"ref" "brush" "#56998"
-									"ref" "brush" "#56991"
-								}
-								obj "mapnode_front" "#56989"
-								{
-									"vec3d" "max" "-128 224 832 "
-									"vec3d" "min" "-256 0 512 "
-									"vec3d" "center" "-157.538467 103.384621 660.923035 "
-									"ref" "touchleaf" "#56990"
-									"ref" "touchleaf" "#57005"
-									"ref" "touchleaf" "#56924"
-									"ref" "touchleaf" "#56857"
-									"ref" "touchleaf" "#56970"
-									"ref" "touchleaf" "#56980"
-									"ref" "touchleaf" "#57024"
-									"int" "bitpos" "79"
-									"ref" "visleaf" "#58900"
-								}
-								"ref" "plane" "#50065"
+								"ref" "brush" "#59772"
+								"ref" "brush" "#59765"
+								"ref" "brush" "#59758"
+								"ref" "brush" "#59751"
 							}
-							obj "mapnode_front" "#56980"
-							{
-								"ref" "brush" "#56981"
-							}
-							"ref" "plane" "#50041"
-						}
-						"ref" "plane" "#50028"
-					}
-					obj "mapnode_front" "#56970"
-					{
-						"ref" "brush" "#56971"
-					}
-					"ref" "plane" "#50046"
-				}
-				"ref" "plane" "#50036"
-			}
-			obj "mapnode_front" "#56768"
-			{
-				obj "mapnode_back" "#56872"
-				{
-					obj "mapnode_back" "#56921"
-					{
-						obj "mapnode_back" "#56953"
-						{
-							"ref" "brush" "#56961"
-							"ref" "brush" "#56954"
-						}
-						obj "mapnode_front" "#56922"
-						{
-							obj "mapnode_back" "#56924"
-							{
-								"ref" "brush" "#56946"
-								"ref" "brush" "#56939"
-								"ref" "brush" "#56932"
-								"ref" "brush" "#56925"
-							}
-							obj "mapnode_front" "#56923"
+							obj "mapnode_front" "#59749"
 							{
 								"vec3d" "max" "96 160 544 "
 								"vec3d" "min" "-96 0 352 "
 								"vec3d" "center" "17.910873 64.818184 456.727295 "
-								"ref" "touchleaf" "#56924"
-								"ref" "touchleaf" "#56857"
-								"ref" "touchleaf" "#56737"
-								"ref" "touchleaf" "#56688"
-								"ref" "touchleaf" "#56654"
-								"ref" "touchleaf" "#56953"
-								"int" "bitpos" "80"
-								"ref" "visleaf" "#58888"
+								"ref" "touchleaf" "#59750"
+								"ref" "touchleaf" "#59683"
+								"ref" "touchleaf" "#59488"
+								"ref" "touchleaf" "#59522"
+								"ref" "touchleaf" "#59571"
+								"ref" "touchleaf" "#59779"
+								"int" "bitpos" "128"
+								"ref" "visleaf" "#62586"
 							}
-							"ref" "plane" "#50088"
+							"ref" "plane" "#50186"
 						}
 						"ref" "plane" "#50028"
 					}
-					obj "mapnode_front" "#56873"
+					obj "mapnode_front" "#59699"
 					{
-						obj "mapnode_back" "#56913"
+						obj "mapnode_back" "#59739"
 						{
-							"ref" "brush" "#56914"
+							"ref" "brush" "#59740"
 						}
-						obj "mapnode_front" "#56874"
+						obj "mapnode_front" "#59700"
 						{
-							obj "mapnode_back" "#56883"
+							obj "mapnode_back" "#59709"
 							{
-								obj "mapnode_back" "#56885"
+								obj "mapnode_back" "#59711"
 								{
-									obj "mapnode_back" "#56887"
+									obj "mapnode_back" "#59713"
 									{
-										obj "mapnode_back" "#56889"
+										obj "mapnode_back" "#59715"
 										{
-											obj "mapnode_back" "#56891"
+											obj "mapnode_back" "#59717"
 											{
-												obj "mapnode_back" "#56912"
+												obj "mapnode_back" "#59738"
 												{
 													"vec3d" "max" "-33.941383 32 705.941284 "
 													"vec3d" "min" "-128 0 544 "
-													"vec3d" "center" "-90.634476 16 623.340454 "
-													"ref" "touchleaf" "#56913"
-													"ref" "touchleaf" "#56897"
-													"ref" "touchleaf" "#56924"
-													"int" "bitpos" "81"
-													"ref" "visleaf" "#58880"
+													"vec3d" "center" "-98.937920 15.555555 616.096985 "
+													"ref" "touchleaf" "#59739"
+													"ref" "touchleaf" "#59723"
+													"ref" "touchleaf" "#59750"
+													"int" "bitpos" "129"
+													"ref" "visleaf" "#62576"
 												}
-												obj "mapnode_front" "#56892"
+												obj "mapnode_front" "#59718"
 												{
-													obj "mapnode_back" "#56911"
+													obj "mapnode_back" "#59737"
 													{
 														"vec3d" "max" "5.019592 32 672.000732 "
 														"vec3d" "min" "-101.019562 0 544 "
 														"vec3d" "center" "-52.848732 16 587.913269 "
-														"ref" "touchleaf" "#56913"
-														"ref" "touchleaf" "#56897"
-														"ref" "touchleaf" "#56924"
-														"int" "bitpos" "82"
-														"ref" "visleaf" "#58872"
+														"ref" "touchleaf" "#59739"
+														"ref" "touchleaf" "#59723"
+														"ref" "touchleaf" "#59750"
+														"int" "bitpos" "130"
+														"ref" "visleaf" "#62568"
 													}
-													obj "mapnode_front" "#56893"
+													obj "mapnode_front" "#59719"
 													{
-														obj "mapnode_back" "#56910"
+														obj "mapnode_back" "#59736"
 														{
 															"vec3d" "max" "96 32 638.058655 "
 															"vec3d" "min" "-33.941166 0 544 "
 															"vec3d" "center" "42.878597 16 580.641296 "
-															"ref" "touchleaf" "#56913"
-															"ref" "touchleaf" "#56897"
-															"int" "bitpos" "83"
-															"ref" "visleaf" "#58863"
+															"ref" "touchleaf" "#59739"
+															"ref" "touchleaf" "#59723"
+															"int" "bitpos" "131"
+															"ref" "visleaf" "#62559"
 														}
-														obj "mapnode_front" "#56894"
+														obj "mapnode_front" "#59720"
 														{
-															obj "mapnode_back" "#56909"
+															obj "mapnode_back" "#59735"
 															{
 																"vec3d" "max" "81.942276 32 648 "
 																"vec3d" "min" "-0.000046 0 590.058167 "
 																"vec3d" "center" "44.513268 16 623.581482 "
-																"ref" "touchleaf" "#56913"
-																"ref" "touchleaf" "#56897"
-																"int" "bitpos" "84"
-																"ref" "visleaf" "#58856"
+																"ref" "touchleaf" "#59739"
+																"ref" "touchleaf" "#59723"
+																"int" "bitpos" "132"
+																"ref" "visleaf" "#62552"
 															}
-															obj "mapnode_front" "#56895"
+															obj "mapnode_front" "#59721"
 															{
-																obj "mapnode_back" "#56897"
+																obj "mapnode_back" "#59723"
 																{
-																	"ref" "brush" "#56898"
+																	"ref" "brush" "#59724"
 																}
-																obj "mapnode_front" "#56896"
+																obj "mapnode_front" "#59722"
 																{
 																	"vec3d" "max" "57.941948 32 672.001343 "
 																	"vec3d" "min" "33.940613 0 638.058411 "
 																	"vec3d" "center" "46.627510 16 652.686401 "
-																	"ref" "touchleaf" "#56897"
-																	"ref" "touchleaf" "#56913"
-																	"int" "bitpos" "85"
-																	"ref" "visleaf" "#58850"
+																	"ref" "touchleaf" "#59723"
+																	"ref" "touchleaf" "#59739"
+																	"int" "bitpos" "133"
+																	"ref" "visleaf" "#62546"
 																}
 																"ref" "plane" "#50001"
 															}
@@ -1942,344 +2830,551 @@ obj "mapnodes" "topnode"
 												}
 												"ref" "plane" "#50016"
 											}
-											obj "mapnode_front" "#56890"
+											obj "mapnode_front" "#59716"
 											{
 												"vec3d" "max" "0.000504 32 773.019531 "
 												"vec3d" "min" "-128 0 666.980408 "
-												"vec3d" "center" "-76.768051 16 717.656677 "
-												"ref" "touchleaf" "#56913"
-												"ref" "touchleaf" "#56897"
-												"int" "bitpos" "86"
-												"ref" "visleaf" "#58843"
+												"vec3d" "center" "-84.086899 14.857143 717.991394 "
+												"ref" "touchleaf" "#59739"
+												"ref" "touchleaf" "#59723"
+												"int" "bitpos" "134"
+												"ref" "visleaf" "#62538"
 											}
 											"ref" "plane" "#50019"
 										}
-										obj "mapnode_front" "#56888"
+										obj "mapnode_front" "#59714"
 										{
 											"vec3d" "max" "33.942272 32 832 "
 											"vec3d" "min" "-128 0 705.940308 "
-											"vec3d" "center" "-51.499626 16 776.348450 "
-											"ref" "touchleaf" "#56913"
-											"ref" "touchleaf" "#56875"
-											"ref" "touchleaf" "#56897"
-											"int" "bitpos" "87"
-											"ref" "visleaf" "#58835"
+											"vec3d" "center" "-61.062172 15 779.618530 "
+											"ref" "touchleaf" "#59739"
+											"ref" "touchleaf" "#59701"
+											"ref" "touchleaf" "#59723"
+											"int" "bitpos" "135"
+											"ref" "visleaf" "#62529"
 										}
 										"ref" "plane" "#50022"
 									}
-									obj "mapnode_front" "#56886"
+									obj "mapnode_front" "#59712"
 									{
 										"vec3d" "max" "96 32 832 "
-										"vec3d" "min" "-18.273781 0 556.118347 "
-										"vec3d" "center" "56.818958 16 701.799744 "
-										"ref" "touchleaf" "#56875"
-										"ref" "touchleaf" "#56913"
-										"ref" "touchleaf" "#56897"
-										"int" "bitpos" "88"
-										"ref" "visleaf" "#58825"
+										"vec3d" "min" "-18.273781 0 556.118286 "
+										"vec3d" "center" "66.614212 15.666667 696.516541 "
+										"ref" "touchleaf" "#59701"
+										"ref" "touchleaf" "#59739"
+										"ref" "touchleaf" "#59723"
+										"int" "bitpos" "136"
+										"ref" "visleaf" "#62516"
 									}
 									"ref" "plane" "#50025"
 								}
-								obj "mapnode_front" "#56884"
+								obj "mapnode_front" "#59710"
 								{
 									"vec3d" "max" "96 160 832 "
 									"vec3d" "min" "-128 32 544 "
-									"vec3d" "center" "-17.799252 61.866669 663.433105 "
-									"ref" "touchleaf" "#56875"
-									"ref" "touchleaf" "#56897"
-									"ref" "touchleaf" "#56924"
-									"int" "bitpos" "89"
-									"ref" "visleaf" "#58809"
+									"vec3d" "center" "-11.749438 73.200005 662.874756 "
+									"ref" "touchleaf" "#59701"
+									"ref" "touchleaf" "#59723"
+									"ref" "touchleaf" "#59750"
+									"int" "bitpos" "137"
+									"ref" "visleaf" "#62495"
 								}
 								"ref" "plane" "#50032"
 							}
-							obj "mapnode_front" "#56875"
+							obj "mapnode_front" "#59701"
 							{
-								"ref" "brush" "#56876"
+								"ref" "brush" "#59702"
 							}
-							"ref" "plane" "#50041"
+							"ref" "plane" "#50145"
 						}
 						"ref" "plane" "#50028"
 					}
-					"ref" "plane" "#50156"
+					"ref" "plane" "#50254"
 				}
-				obj "mapnode_front" "#56769"
+				obj "mapnode_front" "#59595"
 				{
-					obj "mapnode_back" "#56803"
+					obj "mapnode_back" "#59629"
 					{
-						obj "mapnode_back" "#56846"
+						obj "mapnode_back" "#59672"
 						{
-							obj "mapnode_back" "#56857"
+							obj "mapnode_back" "#59683"
 							{
-								"ref" "brush" "#56865"
-								"ref" "brush" "#56858"
+								"ref" "brush" "#59691"
+								"ref" "brush" "#59684"
 							}
-							obj "mapnode_front" "#56847"
+							obj "mapnode_front" "#59673"
 							{
-								obj "mapnode_back" "#56856"
+								obj "mapnode_back" "#59682"
 								{
 									"vec3d" "max" "96 192 832 "
 									"vec3d" "min" "-128 160 544 "
-									"vec3d" "center" "-16 176 688 "
-									"ref" "touchleaf" "#56848"
-									"ref" "touchleaf" "#56857"
-									"int" "bitpos" "90"
-									"ref" "visleaf" "#58802"
+									"vec3d" "center" "0 176.000015 671.428589 "
+									"ref" "touchleaf" "#59674"
+									"ref" "touchleaf" "#59683"
+									"int" "bitpos" "138"
+									"ref" "visleaf" "#62487"
 								}
-								obj "mapnode_front" "#56848"
+								obj "mapnode_front" "#59674"
 								{
-									"ref" "brush" "#56849"
+									"ref" "brush" "#59675"
 								}
-								"ref" "plane" "#50041"
+								"ref" "plane" "#50145"
 							}
-							"ref" "plane" "#50156"
+							"ref" "plane" "#50254"
 						}
-						obj "mapnode_front" "#56804"
+						obj "mapnode_front" "#59630"
 						{
-							obj "mapnode_back" "#56815"
+							obj "mapnode_back" "#59641"
 							{
-								obj "mapnode_back" "#56845"
+								obj "mapnode_back" "#59671"
 								{
 									"vec3d" "max" "96 224 384 "
 									"vec3d" "min" "-128 192 352 "
 									"vec3d" "center" "-16 208 368 "
-									"ref" "touchleaf" "#56816"
-									"ref" "touchleaf" "#56857"
-									"int" "bitpos" "91"
-									"ref" "visleaf" "#58795"
+									"ref" "touchleaf" "#59642"
+									"ref" "touchleaf" "#59683"
+									"int" "bitpos" "139"
+									"ref" "visleaf" "#62480"
 								}
-								obj "mapnode_front" "#56816"
+								obj "mapnode_front" "#59642"
 								{
-									"ref" "brush" "#56838"
-									"ref" "brush" "#56831"
-									"ref" "brush" "#56824"
-									"ref" "brush" "#56817"
+									"ref" "brush" "#59664"
+									"ref" "brush" "#59657"
+									"ref" "brush" "#59650"
+									"ref" "brush" "#59643"
 								}
-								"ref" "plane" "#50135"
+								"ref" "plane" "#50233"
 							}
-							obj "mapnode_front" "#56805"
+							obj "mapnode_front" "#59631"
 							{
-								obj "mapnode_back" "#56814"
+								obj "mapnode_back" "#59640"
 								{
 									"vec3d" "max" "96 224 832 "
 									"vec3d" "min" "-128 192 512 "
-									"vec3d" "center" "-2 206 640 "
-									"ref" "touchleaf" "#56806"
-									"ref" "touchleaf" "#56780"
-									"ref" "touchleaf" "#56816"
-									"ref" "touchleaf" "#56857"
-									"int" "bitpos" "92"
-									"ref" "visleaf" "#58786"
+									"vec3d" "center" "8.888889 206.222229 632.444458 "
+									"ref" "touchleaf" "#59632"
+									"ref" "touchleaf" "#59606"
+									"ref" "touchleaf" "#59642"
+									"ref" "touchleaf" "#59683"
+									"int" "bitpos" "140"
+									"ref" "visleaf" "#62470"
 								}
-								obj "mapnode_front" "#56806"
+								obj "mapnode_front" "#59632"
 								{
-									"ref" "brush" "#56807"
+									"ref" "brush" "#59633"
 								}
-								"ref" "plane" "#50041"
+								"ref" "plane" "#50145"
 							}
-							"ref" "plane" "#50036"
+							"ref" "plane" "#50142"
 						}
-						"ref" "plane" "#50190"
+						"ref" "plane" "#50288"
 					}
-					obj "mapnode_front" "#56770"
+					obj "mapnode_front" "#59596"
 					{
-						obj "mapnode_back" "#56779"
+						obj "mapnode_back" "#59605"
 						{
-							obj "mapnode_back" "#56802"
+							obj "mapnode_back" "#59628"
 							{
 								"vec3d" "max" "96 288 384 "
 								"vec3d" "min" "-128 224 352 "
-								"vec3d" "center" "-16 256 365.714294 "
-								"ref" "touchleaf" "#56780"
-								"ref" "touchleaf" "#56771"
-								"int" "bitpos" "93"
-								"ref" "visleaf" "#58778"
+								"vec3d" "center" "-30 256 366 "
+								"ref" "touchleaf" "#59606"
+								"ref" "touchleaf" "#59597"
+								"int" "bitpos" "141"
+								"ref" "visleaf" "#62461"
 							}
-							obj "mapnode_front" "#56780"
+							obj "mapnode_front" "#59606"
 							{
-								"ref" "brush" "#56795"
-								"ref" "brush" "#56788"
-								"ref" "brush" "#56781"
+								"ref" "brush" "#59621"
+								"ref" "brush" "#59614"
+								"ref" "brush" "#59607"
 							}
-							"ref" "plane" "#50135"
+							"ref" "plane" "#50233"
 						}
-						obj "mapnode_front" "#56771"
+						obj "mapnode_front" "#59597"
 						{
-							"ref" "brush" "#56772"
+							"ref" "brush" "#59598"
 						}
-						"ref" "plane" "#50219"
+						"ref" "plane" "#50317"
 					}
-					"ref" "plane" "#50046"
+					"ref" "plane" "#50149"
 				}
-				"ref" "plane" "#50084"
+				"ref" "plane" "#50182"
 			}
-			"ref" "plane" "#50150"
-		}
-		obj "mapnode_front" "#56619"
-		{
-			obj "mapnode_back" "#56677"
+			obj "mapnode_front" "#59370"
 			{
-				obj "mapnode_back" "#56752"
+				obj "mapnode_back" "#59511"
 				{
-					"ref" "brush" "#56760"
-					"ref" "brush" "#56753"
-				}
-				obj "mapnode_front" "#56678"
-				{
-					obj "mapnode_back" "#56687"
+					obj "mapnode_back" "#59586"
 					{
-						obj "mapnode_back" "#56724"
-						{
-							obj "mapnode_back" "#56735"
-							{
-								obj "mapnode_back" "#56737"
-								{
-									"ref" "brush" "#56745"
-									"ref" "brush" "#56738"
-								}
-								obj "mapnode_front" "#56736"
-								{
-									"vec3d" "max" "128 288 384 "
-									"vec3d" "min" "96 192 352 "
-									"vec3d" "center" "110 240 366 "
-									"ref" "touchleaf" "#56737"
-									"ref" "touchleaf" "#56688"
-									"ref" "touchleaf" "#56679"
-									"int" "bitpos" "94"
-									"ref" "visleaf" "#58769"
-								}
-								"ref" "plane" "#50190"
-							}
-							obj "mapnode_front" "#56725"
-							{
-								obj "mapnode_back" "#56734"
-								{
-									"vec3d" "max" "384 288 384 "
-									"vec3d" "min" "128 0 352 "
-									"vec3d" "center" "210.555557 151.722229 358.222229 "
-									"ref" "touchleaf" "#56726"
-									"ref" "touchleaf" "#56688"
-									"ref" "touchleaf" "#56752"
-									"ref" "touchleaf" "#56679"
-									"ref" "touchleaf" "#56737"
-									"int" "bitpos" "95"
-									"ref" "visleaf" "#58750"
-								}
-								obj "mapnode_front" "#56726"
-								{
-									"ref" "brush" "#56727"
-								}
-								"ref" "plane" "#50241"
-							}
-							"ref" "plane" "#50142"
-						}
-						obj "mapnode_front" "#56688"
-						{
-							"ref" "brush" "#56717"
-							"ref" "brush" "#56710"
-							"ref" "brush" "#56703"
-							"ref" "brush" "#56696"
-							"ref" "brush" "#56689"
-						}
-						"ref" "plane" "#50135"
+						"ref" "brush" "#59587"
 					}
-					obj "mapnode_front" "#56679"
+					obj "mapnode_front" "#59512"
 					{
-						"ref" "brush" "#56680"
-					}
-					"ref" "plane" "#50219"
-				}
-				"ref" "plane" "#50028"
-			}
-			obj "mapnode_front" "#56620"
-			{
-				obj "mapnode_back" "#56669"
-				{
-					"ref" "brush" "#56670"
-				}
-				obj "mapnode_front" "#56621"
-				{
-					obj "mapnode_back" "#56630"
-					{
-						obj "mapnode_back" "#56639"
+						obj "mapnode_back" "#59521"
 						{
-							obj "mapnode_back" "#56650"
+							obj "mapnode_back" "#59558"
 							{
-								obj "mapnode_back" "#56652"
+								obj "mapnode_back" "#59569"
 								{
-									obj "mapnode_back" "#56654"
+									obj "mapnode_back" "#59571"
 									{
-										"ref" "brush" "#56662"
-										"ref" "brush" "#56655"
+										"ref" "brush" "#59579"
+										"ref" "brush" "#59572"
 									}
-									obj "mapnode_front" "#56653"
+									obj "mapnode_front" "#59570"
 									{
-										"vec3d" "max" "128 224 544 "
-										"vec3d" "min" "96 192 512 "
-										"vec3d" "center" "112 208 528 "
-										"ref" "touchleaf" "#56654"
-										"ref" "touchleaf" "#56622"
-										"ref" "touchleaf" "#56688"
-										"int" "bitpos" "96"
-										"ref" "visleaf" "#58743"
+										"vec3d" "max" "128 288 384 "
+										"vec3d" "min" "96 192 352 "
+										"vec3d" "center" "110 240 366 "
+										"ref" "touchleaf" "#59571"
+										"ref" "touchleaf" "#59522"
+										"ref" "touchleaf" "#59513"
+										"int" "bitpos" "142"
+										"ref" "visleaf" "#62452"
 									}
-									"ref" "plane" "#50190"
+									"ref" "plane" "#50288"
 								}
-								obj "mapnode_front" "#56651"
+								obj "mapnode_front" "#59559"
 								{
-									"vec3d" "max" "128 224 832 "
-									"vec3d" "min" "96 0 544 "
-									"vec3d" "center" "106.181824 114.909096 662.919861 "
-									"ref" "touchleaf" "#56631"
-									"ref" "touchleaf" "#56669"
-									"ref" "touchleaf" "#56622"
-									"ref" "touchleaf" "#56654"
-									"int" "bitpos" "97"
-									"ref" "visleaf" "#58731"
+									obj "mapnode_back" "#59568"
+									{
+										"vec3d" "max" "384 288 384 "
+										"vec3d" "min" "128 0 352 "
+										"vec3d" "center" "254.727280 132.863647 357.090912 "
+										"ref" "touchleaf" "#59560"
+										"ref" "touchleaf" "#59522"
+										"ref" "touchleaf" "#59586"
+										"ref" "touchleaf" "#59513"
+										"ref" "touchleaf" "#59571"
+										"int" "bitpos" "143"
+										"ref" "visleaf" "#62429"
+									}
+									obj "mapnode_front" "#59560"
+									{
+										"ref" "brush" "#59561"
+									}
+									"ref" "plane" "#50339"
 								}
-								"ref" "plane" "#50156"
+								"ref" "plane" "#50240"
 							}
-							obj "mapnode_front" "#56640"
+							obj "mapnode_front" "#59522"
 							{
-								obj "mapnode_back" "#56649"
-								{
-									"vec3d" "max" "256 224 832 "
-									"vec3d" "min" "128 0 512 "
-									"vec3d" "center" "176 122 638 "
-									"ref" "touchleaf" "#56641"
-									"ref" "touchleaf" "#56631"
-									"ref" "touchleaf" "#56669"
-									"ref" "touchleaf" "#56622"
-									"ref" "touchleaf" "#56654"
-									"ref" "touchleaf" "#56688"
-									"int" "bitpos" "98"
-									"ref" "visleaf" "#58722"
-								}
-								obj "mapnode_front" "#56641"
-								{
-									"ref" "brush" "#56642"
-								}
-								"ref" "plane" "#50049"
+								"ref" "brush" "#59551"
+								"ref" "brush" "#59544"
+								"ref" "brush" "#59537"
+								"ref" "brush" "#59530"
+								"ref" "brush" "#59523"
 							}
-							"ref" "plane" "#50142"
+							"ref" "plane" "#50233"
 						}
-						obj "mapnode_front" "#56631"
+						obj "mapnode_front" "#59513"
 						{
-							"ref" "brush" "#56632"
+							"ref" "brush" "#59514"
 						}
-						"ref" "plane" "#50041"
+						"ref" "plane" "#50317"
 					}
-					obj "mapnode_front" "#56622"
-					{
-						"ref" "brush" "#56623"
-					}
-					"ref" "plane" "#50046"
+					"ref" "plane" "#50028"
 				}
-				"ref" "plane" "#50028"
+				obj "mapnode_front" "#59371"
+				{
+					obj "mapnode_back" "#59463"
+					{
+						obj "mapnode_back" "#59503"
+						{
+							"ref" "brush" "#59504"
+						}
+						obj "mapnode_front" "#59464"
+						{
+							obj "mapnode_back" "#59473"
+							{
+								obj "mapnode_back" "#59484"
+								{
+									obj "mapnode_back" "#59486"
+									{
+										obj "mapnode_back" "#59488"
+										{
+											"ref" "brush" "#59496"
+											"ref" "brush" "#59489"
+										}
+										obj "mapnode_front" "#59487"
+										{
+											"vec3d" "max" "128 224 544 "
+											"vec3d" "min" "96 192 512 "
+											"vec3d" "center" "112 208 528 "
+											"ref" "touchleaf" "#59488"
+											"ref" "touchleaf" "#59465"
+											"ref" "touchleaf" "#59522"
+											"int" "bitpos" "144"
+											"ref" "visleaf" "#62422"
+										}
+										"ref" "plane" "#50288"
+									}
+									obj "mapnode_front" "#59485"
+									{
+										"vec3d" "max" "128 224 572 "
+										"vec3d" "min" "96 0 544 "
+										"vec3d" "center" "107.076927 108.307693 558.932190 "
+										"ref" "touchleaf" "#59465"
+										"ref" "touchleaf" "#59503"
+										"ref" "touchleaf" "#59488"
+										"int" "bitpos" "145"
+										"ref" "visleaf" "#62408"
+									}
+									"ref" "plane" "#50254"
+								}
+								obj "mapnode_front" "#59474"
+								{
+									obj "mapnode_back" "#59483"
+									{
+										"vec3d" "max" "256 224 572 "
+										"vec3d" "min" "128 0 512 "
+										"vec3d" "center" "202.666672 101.333336 555.200012 "
+										"ref" "touchleaf" "#59475"
+										"ref" "touchleaf" "#59465"
+										"ref" "touchleaf" "#59406"
+										"ref" "touchleaf" "#59432"
+										"ref" "touchleaf" "#59445"
+										"ref" "touchleaf" "#59503"
+										"ref" "touchleaf" "#59488"
+										"ref" "touchleaf" "#59522"
+										"int" "bitpos" "146"
+										"ref" "visleaf" "#62392"
+									}
+									obj "mapnode_front" "#59475"
+									{
+										"ref" "brush" "#59476"
+									}
+									"ref" "plane" "#50055"
+								}
+								"ref" "plane" "#50240"
+							}
+							obj "mapnode_front" "#59465"
+							{
+								"ref" "brush" "#59466"
+							}
+							"ref" "plane" "#50149"
+						}
+						"ref" "plane" "#50028"
+					}
+					obj "mapnode_front" "#59372"
+					{
+						obj "mapnode_back" "#59381"
+						{
+							obj "mapnode_back" "#59455"
+							{
+								"ref" "brush" "#59456"
+							}
+							obj "mapnode_front" "#59382"
+							{
+								obj "mapnode_back" "#59391"
+								{
+									obj "mapnode_back" "#59400"
+									{
+										obj "mapnode_back" "#59415"
+										{
+											obj "mapnode_back" "#59441"
+											{
+												obj "mapnode_back" "#59454"
+												{
+													"vec3d" "max" "248 8 832 "
+													"vec3d" "min" "96 0 572 "
+													"vec3d" "center" "182.800003 4.600000 702.600037 "
+													"ref" "touchleaf" "#59383"
+													"ref" "touchleaf" "#59455"
+													"ref" "touchleaf" "#59445"
+													"int" "bitpos" "147"
+													"ref" "visleaf" "#62381"
+												}
+												obj "mapnode_front" "#59442"
+												{
+													obj "mapnode_back" "#59453"
+													{
+														"vec3d" "max" "256 4 832 "
+														"vec3d" "min" "248 0 572 "
+														"vec3d" "center" "252.000015 2.285714 712.000061 "
+														"ref" "touchleaf" "#59392"
+														"ref" "touchleaf" "#59455"
+														"ref" "touchleaf" "#59383"
+														"ref" "touchleaf" "#59445"
+														"int" "bitpos" "148"
+														"ref" "visleaf" "#62373"
+													}
+													obj "mapnode_front" "#59443"
+													{
+														obj "mapnode_back" "#59445"
+														{
+															"ref" "brush" "#59446"
+														}
+														obj "mapnode_front" "#59444"
+														{
+															"vec3d" "max" "256 8 832 "
+															"vec3d" "min" "248 4 772 "
+															"vec3d" "center" "252 6 802 "
+															"ref" "touchleaf" "#59445"
+															"ref" "touchleaf" "#59383"
+															"ref" "touchleaf" "#59392"
+															"int" "bitpos" "149"
+															"ref" "visleaf" "#62366"
+														}
+														"ref" "plane" "#50041"
+													}
+													"ref" "plane" "#50081"
+												}
+												"ref" "plane" "#50051"
+											}
+											obj "mapnode_front" "#59416"
+											{
+												obj "mapnode_back" "#59429"
+												{
+													obj "mapnode_back" "#59440"
+													{
+														"vec3d" "max" "248 136 768 "
+														"vec3d" "min" "96 8 572 "
+														"vec3d" "center" "167.111115 67.555557 648.666687 "
+														"ref" "touchleaf" "#59432"
+														"int" "bitpos" "150"
+														"ref" "visleaf" "#62356"
+													}
+													obj "mapnode_front" "#59430"
+													{
+														obj "mapnode_back" "#59432"
+														{
+															"ref" "brush" "#59433"
+														}
+														obj "mapnode_front" "#59431"
+														{
+															"vec3d" "max" "256 136 768 "
+															"vec3d" "min" "248 8 576 "
+															"vec3d" "center" "252 72 672 "
+															"ref" "touchleaf" "#59432"
+															"ref" "touchleaf" "#59392"
+															"ref" "touchleaf" "#59406"
+															"ref" "touchleaf" "#59420"
+															"ref" "touchleaf" "#59445"
+															"int" "bitpos" "151"
+															"ref" "visleaf" "#62349"
+														}
+														"ref" "plane" "#50062"
+													}
+													"ref" "plane" "#50051"
+												}
+												obj "mapnode_front" "#59417"
+												{
+													obj "mapnode_back" "#59428"
+													{
+														"vec3d" "max" "248 136 832 "
+														"vec3d" "min" "96 8 768 "
+														"vec3d" "center" "172 67 796.500000 "
+														"ref" "touchleaf" "#59383"
+														"ref" "touchleaf" "#59420"
+														"int" "bitpos" "152"
+														"ref" "visleaf" "#62340"
+													}
+													obj "mapnode_front" "#59418"
+													{
+														obj "mapnode_back" "#59420"
+														{
+															"ref" "brush" "#59421"
+														}
+														obj "mapnode_front" "#59419"
+														{
+															"vec3d" "max" "256 136 832 "
+															"vec3d" "min" "248 8 772 "
+															"vec3d" "center" "252 72 802 "
+															"ref" "touchleaf" "#59420"
+															"ref" "touchleaf" "#59383"
+															"ref" "touchleaf" "#59392"
+															"int" "bitpos" "153"
+															"ref" "visleaf" "#62333"
+														}
+														"ref" "plane" "#50041"
+													}
+													"ref" "plane" "#50051"
+												}
+												"ref" "plane" "#50036"
+											}
+											"ref" "plane" "#50044"
+										}
+										obj "mapnode_front" "#59401"
+										{
+											obj "mapnode_back" "#59414"
+											{
+												"vec3d" "max" "248 224 832 "
+												"vec3d" "min" "96 136 572 "
+												"vec3d" "center" "168.333344 168.833344 702.500000 "
+												"ref" "touchleaf" "#59373"
+												"ref" "touchleaf" "#59383"
+												"ref" "touchleaf" "#59406"
+												"int" "bitpos" "154"
+												"ref" "visleaf" "#62320"
+											}
+											obj "mapnode_front" "#59402"
+											{
+												obj "mapnode_back" "#59404"
+												{
+													obj "mapnode_back" "#59406"
+													{
+														"ref" "brush" "#59407"
+													}
+													obj "mapnode_front" "#59405"
+													{
+														"vec3d" "max" "256 140 832 "
+														"vec3d" "min" "248 136 772 "
+														"vec3d" "center" "252 138 802 "
+														"ref" "touchleaf" "#59406"
+														"ref" "touchleaf" "#59392"
+														"ref" "touchleaf" "#59383"
+														"int" "bitpos" "155"
+														"ref" "visleaf" "#62313"
+													}
+													"ref" "plane" "#50041"
+												}
+												obj "mapnode_front" "#59403"
+												{
+													"vec3d" "max" "256 224 832 "
+													"vec3d" "min" "248 140 572 "
+													"vec3d" "center" "252.000015 176.000015 712.000061 "
+													"ref" "touchleaf" "#59383"
+													"ref" "touchleaf" "#59373"
+													"ref" "touchleaf" "#59392"
+													"ref" "touchleaf" "#59406"
+													"int" "bitpos" "156"
+													"ref" "visleaf" "#62305"
+												}
+												"ref" "plane" "#50073"
+											}
+											"ref" "plane" "#50051"
+										}
+										"ref" "plane" "#50048"
+									}
+									obj "mapnode_front" "#59392"
+									{
+										"ref" "brush" "#59393"
+									}
+									"ref" "plane" "#50055"
+								}
+								obj "mapnode_front" "#59383"
+								{
+									"ref" "brush" "#59384"
+								}
+								"ref" "plane" "#50145"
+							}
+							"ref" "plane" "#50028"
+						}
+						obj "mapnode_front" "#59373"
+						{
+							"ref" "brush" "#59374"
+						}
+						"ref" "plane" "#50149"
+					}
+					"ref" "plane" "#50059"
+				}
+				"ref" "plane" "#50142"
 			}
-			"ref" "plane" "#50036"
+			"ref" "plane" "#50189"
 		}
-		"ref" "plane" "#50091"
+		"ref" "plane" "#50269"
 	}
-	"ref" "plane" "#50171"
+	"ref" "plane" "#50248"
 }

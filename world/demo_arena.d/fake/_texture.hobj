@@ -1,40 +1,60 @@
 obj "textures" "textures0"
 {
-	obj "texture" "#50541"
+	obj "texture" "#50792"
 	{
 		"string" "ident" "wall/con1_2"
 	}
-	obj "texture" "#50524"
+	obj "texture" "#50775"
 	{
 		"string" "ident" "stone/rock2_1"
 	}
-	obj "texture" "#50473"
+	obj "texture" "#50726"
 	{
 		"string" "ident" "env/lava2_1"
 	}
-	obj "texture" "#50296"
+	obj "texture" "#50555"
 	{
 		"string" "ident" "metal/metal11_1"
 	}
-	obj "texture" "#50210"
+	obj "texture" "#50516"
+	{
+		"string" "ident" "metal/metal5_1"
+	}
+	obj "texture" "#50467"
+	{
+		"string" "ident" "metal/metal11_8"
+	}
+	obj "texture" "#50410"
+	{
+		"string" "ident" "metal/metal8_3"
+	}
+	obj "texture" "#50308"
 	{
 		"string" "ident" "light/lamp4_1"
 	}
-	obj "texture" "#50197"
+	obj "texture" "#50295"
 	{
 		"string" "ident" "floor/floor1"
 	}
-	obj "texture" "#50123"
+	obj "texture" "#50221"
 	{
 		"string" "ident" "floor/penta1_1"
 	}
-	obj "texture" "#50110"
+	obj "texture" "#50208"
 	{
 		"string" "ident" "metal/metal13_1"
 	}
-	obj "texture" "#50052"
+	obj "texture" "#50153"
 	{
 		"string" "ident" "wall/con2_1"
+	}
+	obj "texture" "#50132"
+	{
+		"string" "ident" "brick/brick53_1"
+	}
+	obj "texture" "#50089"
+	{
+		"string" "ident" "wall/wall5_2"
 	}
 	obj "texture" "#50039"
 	{
