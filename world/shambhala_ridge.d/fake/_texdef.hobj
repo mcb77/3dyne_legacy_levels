@@ -1,0 +1,453 @@
+obj "texdefs" "texdefs0"
+{
+	obj "texdef" "#54885"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "0"
+		"ref" "texture" "#50529"
+	}
+	obj "texdef" "#54878"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "2"
+		"ref" "texture" "#50529"
+	}
+	obj "texdef" "#54834"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "0"
+		"ref" "texture" "#54821"
+	}
+	obj "texdef" "#54827"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "1"
+		"ref" "texture" "#54821"
+	}
+	obj "texdef" "#54822"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "2"
+		"ref" "texture" "#54821"
+	}
+	obj "texdef" "#53208"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "0"
+		"ref" "texture" "#53197"
+	}
+	obj "texdef" "#53205"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "1"
+		"ref" "texture" "#53197"
+	}
+	obj "texdef" "#53198"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "2"
+		"ref" "texture" "#53197"
+	}
+	obj "texdef" "#52081"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "0"
+		"ref" "texture" "#50532"
+	}
+	obj "texdef" "#52072"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "2"
+		"ref" "texture" "#50532"
+	}
+	obj "texdef" "#51177"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "1"
+		"ref" "texture" "#51168"
+	}
+	obj "texdef" "#51171"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "2"
+		"ref" "texture" "#51168"
+	}
+	obj "texdef" "#51169"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "0"
+		"ref" "texture" "#51168"
+	}
+	obj "texdef" "#51108"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "1"
+		"ref" "texture" "#51097"
+	}
+	obj "texdef" "#51102"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "0"
+		"ref" "texture" "#51097"
+	}
+	obj "texdef" "#51098"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "2"
+		"ref" "texture" "#51097"
+	}
+	obj "texdef" "#50989"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "0"
+		"ref" "texture" "#50976"
+	}
+	obj "texdef" "#50984"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "1"
+		"ref" "texture" "#50976"
+	}
+	obj "texdef" "#50977"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "2"
+		"ref" "texture" "#50976"
+	}
+	obj "texdef" "#50968"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "0"
+		"ref" "texture" "#50953"
+	}
+	obj "texdef" "#50961"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "1"
+		"ref" "texture" "#50953"
+	}
+	obj "texdef" "#50954"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "2"
+		"ref" "texture" "#50953"
+	}
+	obj "texdef" "#50602"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "0"
+		"ref" "texture" "#50591"
+	}
+	obj "texdef" "#50597"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "1"
+		"ref" "texture" "#50591"
+	}
+	obj "texdef" "#50592"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "2"
+		"ref" "texture" "#50591"
+	}
+	obj "texdef" "#50533"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "1"
+		"ref" "texture" "#50532"
+	}
+	obj "texdef" "#50530"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "1"
+		"ref" "texture" "#50529"
+	}
+	obj "texdef" "#50499"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "0"
+		"ref" "texture" "#50492"
+	}
+	obj "texdef" "#50496"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "1"
+		"ref" "texture" "#50492"
+	}
+	obj "texdef" "#50493"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "2"
+		"ref" "texture" "#50492"
+	}
+	obj "texdef" "#50477"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "0"
+		"ref" "texture" "#50462"
+	}
+	obj "texdef" "#50470"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "1"
+		"ref" "texture" "#50462"
+	}
+	obj "texdef" "#50463"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "2"
+		"ref" "texture" "#50462"
+	}
+	obj "texdef" "#50379"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "0"
+		"ref" "texture" "#50364"
+	}
+	obj "texdef" "#50372"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "1"
+		"ref" "texture" "#50364"
+	}
+	obj "texdef" "#50365"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "2"
+		"ref" "texture" "#50364"
+	}
+	obj "texdef" "#50225"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "0"
+		"ref" "texture" "#50210"
+	}
+	obj "texdef" "#50218"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "1"
+		"ref" "texture" "#50210"
+	}
+	obj "texdef" "#50211"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "2"
+		"ref" "texture" "#50210"
+	}
+	obj "texdef" "#50136"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "1"
+		"ref" "texture" "#50025"
+	}
+	obj "texdef" "#50030"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "2"
+		"ref" "texture" "#50025"
+	}
+	obj "texdef" "#50026"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "0"
+		"ref" "texture" "#50025"
+	}
+	obj "texdef" "#50019"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "1"
+		"ref" "texture" "#50004"
+	}
+	obj "texdef" "#50009"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "2"
+		"ref" "texture" "#50004"
+	}
+	obj "texdef" "#50005"
+	{
+		"float" "rotate" "0.000000"
+		"vec2d" "scale" "1.000000 1.000000"
+		"vec2d" "shift" "0.000000 0.000000"
+		"vec2d" "vec1" "0.000000 0.000000"
+		"vec2d" "vec0" "0.000000 0.000000"
+		"int" "flags" "0"
+		"ref" "texture" "#50004"
+	}
+}
