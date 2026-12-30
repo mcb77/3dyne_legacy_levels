@@ -1,343 +1,718 @@
 obj "lightsources" "lightsources0"
 {
-	obj "lightsource" "#95236"
+	obj "lightsource" "#136516"
 	{
-		"string" "any_light" "#90487"
+		"string" "any_light" "#125343"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#95187"
+	obj "lightsource" "#136464"
 	{
-		"string" "any_light" "#90489"
+		"string" "any_light" "#125345"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#95125"
+	obj "lightsource" "#136401"
 	{
-		"string" "any_light" "#90491"
+		"string" "any_light" "#125347"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#95112"
+	obj "lightsource" "#136385"
 	{
-		"string" "any_light" "#90493"
+		"string" "any_light" "#125349"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#95055"
+	obj "lightsource" "#136325"
 	{
-		"string" "any_light" "#90495"
+		"string" "any_light" "#125351"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#95042"
+	obj "lightsource" "#136309"
 	{
-		"string" "any_light" "#90497"
+		"string" "any_light" "#125353"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#94974"
+	obj "lightsource" "#136239"
 	{
-		"string" "any_light" "#90499"
+		"string" "any_light" "#125355"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#94923"
+	obj "lightsource" "#136186"
 	{
-		"string" "any_light" "#90501"
+		"string" "any_light" "#125357"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#94859"
+	obj "lightsource" "#136118"
 	{
-		"string" "any_light" "#90503"
+		"string" "any_light" "#125359"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#94810"
+	obj "lightsource" "#136068"
 	{
-		"string" "any_light" "#90505"
+		"string" "any_light" "#125361"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#94751"
+	obj "lightsource" "#136006"
 	{
-		"string" "any_light" "#90507"
+		"string" "any_light" "#125363"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#94720"
+	obj "lightsource" "#135975"
 	{
-		"string" "any_light" "#90509"
+		"string" "any_light" "#125365"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#94651"
+	obj "lightsource" "#135903"
 	{
-		"string" "any_light" "#90511"
+		"string" "any_light" "#125367"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#94592"
+	obj "lightsource" "#135841"
 	{
-		"string" "any_light" "#90513"
+		"string" "any_light" "#125369"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#94518"
+	obj "lightsource" "#135765"
 	{
-		"string" "any_light" "#90555"
+		"string" "any_light" "#125375"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#94448"
+	obj "lightsource" "#135691"
 	{
-		"string" "any_light" "#90557"
+		"string" "any_light" "#125377"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#94395"
+	obj "lightsource" "#135669"
 	{
-		"string" "any_light" "#90605"
-		"vec3d" "color" "0.500000 0.500000 0.400000"
-	}
-	obj "lightsource" "#94342"
-	{
-		"string" "any_light" "#90607"
-		"vec3d" "color" "0.500000 0.500000 0.400000"
-	}
-	obj "lightsource" "#94242"
-	{
-		"string" "any_light" "#90609"
-		"vec3d" "color" "0.500000 0.500000 0.400000"
-	}
-	obj "lightsource" "#94212"
-	{
-		"string" "any_light" "#90611"
-		"vec3d" "color" "0.500000 0.500000 0.400000"
-	}
-	obj "lightsource" "#94182"
-	{
-		"string" "any_light" "#90613"
-		"vec3d" "color" "0.500000 0.500000 0.400000"
-	}
-	obj "lightsource" "#94147"
-	{
-		"string" "any_light" "#90646"
-		"vec3d" "color" "0.500000 0.500000 0.400000"
-	}
-	obj "lightsource" "#94112"
-	{
-		"string" "any_light" "#90652"
-		"vec3d" "color" "0.500000 0.500000 0.400000"
-	}
-	obj "lightsource" "#94109"
-	{
-		"string" "any_light" "#90654"
-		"vec3d" "color" "0.500000 0.500000 0.400000"
-	}
-	obj "lightsource" "#94091"
-	{
-		"string" "any_light" "#90656"
-		"vec3d" "color" "0.500000 0.500000 0.400000"
-	}
-	obj "lightsource" "#94076"
-	{
-		"string" "any_light" "#90658"
-		"vec3d" "color" "0.500000 0.500000 0.400000"
-	}
-	obj "lightsource" "#94059"
-	{
-		"string" "any_light" "#90660"
-		"vec3d" "color" "0.500000 0.500000 0.400000"
-	}
-	obj "lightsource" "#94035"
-	{
-		"string" "any_light" "#90789"
+		"string" "any_light" "#125655"
 		"vec3d" "color" "0.000000 0.200000 1.000000"
 	}
-	obj "lightsource" "#93991"
+	obj "lightsource" "#135626"
 	{
-		"string" "any_light" "#90791"
+		"string" "any_light" "#125657"
 		"vec3d" "color" "0.000000 0.200000 1.000000"
 	}
-	obj "lightsource" "#93960"
+	obj "lightsource" "#135596"
 	{
-		"string" "any_light" "#90793"
+		"string" "any_light" "#125659"
 		"vec3d" "color" "0.000000 0.200000 1.000000"
 	}
-	obj "lightsource" "#93930"
+	obj "lightsource" "#135567"
 	{
-		"string" "any_light" "#90795"
+		"string" "any_light" "#125661"
 		"vec3d" "color" "0.000000 0.200000 1.000000"
 	}
-	obj "lightsource" "#93891"
+	obj "lightsource" "#135529"
 	{
-		"string" "any_light" "#90797"
+		"string" "any_light" "#125663"
 		"vec3d" "color" "0.000000 0.200000 1.000000"
 	}
-	obj "lightsource" "#93857"
+	obj "lightsource" "#135495"
 	{
-		"string" "any_light" "#90799"
+		"string" "any_light" "#125665"
 		"vec3d" "color" "0.000000 0.200000 1.000000"
 	}
-	obj "lightsource" "#93847"
+	obj "lightsource" "#135486"
 	{
-		"string" "any_light" "#90809"
+		"string" "any_light" "#125675"
 		"vec3d" "color" "0.000000 0.200000 1.000000"
 	}
-	obj "lightsource" "#93836"
+	obj "lightsource" "#135477"
 	{
-		"string" "any_light" "#90811"
+		"string" "any_light" "#125677"
 		"vec3d" "color" "0.000000 0.200000 1.000000"
 	}
-	obj "lightsource" "#93792"
+	obj "lightsource" "#135404"
 	{
-		"string" "any_light" "#90915"
-		"vec3d" "color" "1.000000 0.000000 0.000000"
-	}
-	obj "lightsource" "#93775"
-	{
-		"string" "any_light" "#90917"
-		"vec3d" "color" "1.000000 0.000000 0.000000"
-	}
-	obj "lightsource" "#93755"
-	{
-		"string" "any_light" "#90919"
-		"vec3d" "color" "1.000000 0.000000 0.000000"
-	}
-	obj "lightsource" "#93730"
-	{
-		"string" "any_light" "#90921"
-		"vec3d" "color" "1.000000 0.000000 0.000000"
-	}
-	obj "lightsource" "#93716"
-	{
-		"string" "any_light" "#90923"
-		"vec3d" "color" "1.000000 0.000000 0.000000"
-	}
-	obj "lightsource" "#93681"
-	{
-		"string" "any_light" "#90925"
-		"vec3d" "color" "1.000000 0.000000 0.000000"
-	}
-	obj "lightsource" "#93645"
-	{
-		"string" "any_light" "#90927"
-		"vec3d" "color" "1.000000 0.000000 0.000000"
-	}
-	obj "lightsource" "#93634"
-	{
-		"string" "any_light" "#90967"
-		"vec3d" "color" "1.000000 0.000000 0.000000"
-	}
-	obj "lightsource" "#93562"
-	{
-		"string" "any_light" "#90975"
+		"string" "any_light" "#125687"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#93504"
+	obj "lightsource" "#135344"
 	{
-		"string" "any_light" "#90977"
+		"string" "any_light" "#125689"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#93439"
+	obj "lightsource" "#135279"
 	{
-		"string" "any_light" "#90979"
+		"string" "any_light" "#125691"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#93402"
+	obj "lightsource" "#135243"
 	{
-		"string" "any_light" "#90981"
+		"string" "any_light" "#125693"
 		"vec3d" "color" "0.500000 0.500000 0.400000"
 	}
-	obj "lightsource" "#93379"
+	obj "lightsource" "#135188"
 	{
-		"string" "any_light" "#91098"
+		"string" "any_light" "#125699"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#135086"
+	{
+		"string" "any_light" "#125701"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#135055"
+	{
+		"string" "any_light" "#125703"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#135024"
+	{
+		"string" "any_light" "#125705"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#134970"
+	{
+		"string" "any_light" "#125717"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#134935"
+	{
+		"string" "any_light" "#125791"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#134900"
+	{
+		"string" "any_light" "#125797"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#134897"
+	{
+		"string" "any_light" "#125799"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#134879"
+	{
+		"string" "any_light" "#125801"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#134865"
+	{
+		"string" "any_light" "#125803"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#134848"
+	{
+		"string" "any_light" "#125805"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#134798"
+	{
+		"string" "any_light" "#125928"
+		"vec3d" "color" "1.000000 0.000000 0.000000"
+	}
+	obj "lightsource" "#134776"
+	{
+		"string" "any_light" "#125930"
+		"vec3d" "color" "1.000000 0.000000 0.000000"
+	}
+	obj "lightsource" "#134757"
+	{
+		"string" "any_light" "#125932"
+		"vec3d" "color" "1.000000 0.000000 0.000000"
+	}
+	obj "lightsource" "#134728"
+	{
+		"string" "any_light" "#125934"
+		"vec3d" "color" "1.000000 0.000000 0.000000"
+	}
+	obj "lightsource" "#134712"
+	{
+		"string" "any_light" "#125936"
+		"vec3d" "color" "1.000000 0.000000 0.000000"
+	}
+	obj "lightsource" "#134678"
+	{
+		"string" "any_light" "#125938"
+		"vec3d" "color" "1.000000 0.000000 0.000000"
+	}
+	obj "lightsource" "#134636"
+	{
+		"string" "any_light" "#125940"
+		"vec3d" "color" "1.000000 0.000000 0.000000"
+	}
+	obj "lightsource" "#134627"
+	{
+		"string" "any_light" "#126018"
+		"vec3d" "color" "1.000000 0.000000 0.000000"
+	}
+	obj "lightsource" "#134608"
+	{
+		"string" "any_light" "#126089"
 		"vec3d" "color" "0.000000 1.000000 0.000000"
 	}
-	obj "lightsource" "#93365"
+	obj "lightsource" "#134588"
 	{
-		"string" "any_light" "#91100"
+		"string" "any_light" "#126091"
 		"vec3d" "color" "0.000000 1.000000 0.000000"
 	}
-	obj "lightsource" "#93346"
+	obj "lightsource" "#134572"
 	{
-		"string" "any_light" "#91102"
+		"string" "any_light" "#126093"
 		"vec3d" "color" "0.000000 1.000000 0.000000"
 	}
-	obj "lightsource" "#93330"
+	obj "lightsource" "#134524"
 	{
-		"string" "any_light" "#91104"
+		"string" "any_light" "#126095"
 		"vec3d" "color" "0.000000 1.000000 0.000000"
 	}
-	obj "lightsource" "#93292"
+	obj "lightsource" "#134510"
 	{
-		"string" "any_light" "#91106"
+		"string" "any_light" "#126097"
 		"vec3d" "color" "0.000000 1.000000 0.000000"
 	}
-	obj "lightsource" "#93180"
+	obj "lightsource" "#134484"
 	{
-		"string" "any_light" "#682"
+		"string" "any_light" "#126099"
+		"vec3d" "color" "0.000000 1.000000 0.000000"
+	}
+	obj "lightsource" "#134468"
+	{
+		"string" "any_light" "#126119"
+		"vec3d" "color" "0.000000 1.000000 0.000000"
+	}
+	obj "lightsource" "#134389"
+	{
+		"string" "any_light" "#126121"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#134346"
+	{
+		"string" "any_light" "#126123"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#134317"
+	{
+		"string" "any_light" "#126125"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#134279"
+	{
+		"string" "any_light" "#126127"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#134227"
+	{
+		"string" "any_light" "#126129"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#134184"
+	{
+		"string" "any_light" "#126131"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#134143"
+	{
+		"string" "any_light" "#126133"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#134076"
+	{
+		"string" "any_light" "#126135"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#134020"
+	{
+		"string" "any_light" "#126137"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#133946"
+	{
+		"string" "any_light" "#126139"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#133878"
+	{
+		"string" "any_light" "#126141"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#133812"
+	{
+		"string" "any_light" "#126143"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#133743"
+	{
+		"string" "any_light" "#126145"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#133672"
+	{
+		"string" "any_light" "#126147"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#133619"
+	{
+		"string" "any_light" "#126149"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#133559"
+	{
+		"string" "any_light" "#126151"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#133500"
+	{
+		"string" "any_light" "#126153"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#133426"
+	{
+		"string" "any_light" "#126181"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#133405"
+	{
+		"string" "any_light" "#126196"
+		"vec3d" "color" "0.000000 1.000000 0.000000"
+	}
+	obj "lightsource" "#133386"
+	{
+		"string" "any_light" "#126228"
+		"vec3d" "color" "0.000000 1.000000 0.000000"
+	}
+	obj "lightsource" "#133378"
+	{
+		"string" "any_light" "#126230"
+		"vec3d" "color" "0.000000 1.000000 0.000000"
+	}
+	obj "lightsource" "#133369"
+	{
+		"string" "any_light" "#126232"
+		"vec3d" "color" "0.000000 1.000000 0.000000"
+	}
+	obj "lightsource" "#133290"
+	{
+		"string" "any_light" "#126304"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#133233"
+	{
+		"string" "any_light" "#126306"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#133183"
+	{
+		"string" "any_light" "#126308"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#133146"
+	{
+		"string" "any_light" "#126310"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#133082"
+	{
+		"string" "any_light" "#126312"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#133001"
+	{
+		"string" "any_light" "#126334"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#132949"
+	{
+		"string" "any_light" "#126336"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#132901"
+	{
+		"string" "any_light" "#126338"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#132843"
+	{
+		"string" "any_light" "#126340"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#132773"
+	{
+		"string" "any_light" "#126342"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#132705"
+	{
+		"string" "any_light" "#126356"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#132626"
+	{
+		"string" "any_light" "#126366"
+		"vec3d" "color" "0.500000 0.500000 0.400000"
+	}
+	obj "lightsource" "#132620"
+	{
+		"string" "any_light" "#126536"
+		"vec3d" "color" "0.000000 0.200000 1.000000"
+	}
+	obj "lightsource" "#132613"
+	{
+		"string" "any_light" "#126538"
+		"vec3d" "color" "0.000000 0.200000 1.000000"
+	}
+	obj "lightsource" "#132607"
+	{
+		"string" "any_light" "#126540"
+		"vec3d" "color" "0.000000 0.200000 1.000000"
+	}
+	obj "lightsource" "#132601"
+	{
+		"string" "any_light" "#126542"
+		"vec3d" "color" "0.000000 0.200000 1.000000"
+	}
+	obj "lightsource" "#132594"
+	{
+		"string" "any_light" "#126544"
+		"vec3d" "color" "0.000000 0.200000 1.000000"
+	}
+	obj "lightsource" "#132586"
+	{
+		"string" "any_light" "#126546"
+		"vec3d" "color" "0.000000 0.200000 1.000000"
+	}
+	obj "lightsource" "#132581"
+	{
+		"string" "any_light" "#126548"
+		"vec3d" "color" "0.000000 0.200000 1.000000"
+	}
+	obj "lightsource" "#132574"
+	{
+		"string" "any_light" "#126550"
+		"vec3d" "color" "0.000000 0.200000 1.000000"
+	}
+	obj "lightsource" "#132565"
+	{
+		"string" "any_light" "#126552"
+		"vec3d" "color" "0.000000 0.200000 1.000000"
+	}
+	obj "lightsource" "#132557"
+	{
+		"string" "any_light" "#126616"
+		"vec3d" "color" "0.000000 0.200000 1.000000"
+	}
+	obj "lightsource" "#132550"
+	{
+		"string" "any_light" "#126620"
+		"vec3d" "color" "1.000000 0.000000 0.000000"
+	}
+	obj "lightsource" "#132543"
+	{
+		"string" "any_light" "#126622"
+		"vec3d" "color" "1.000000 0.000000 0.000000"
+	}
+	obj "lightsource" "#132538"
+	{
+		"string" "any_light" "#126624"
+		"vec3d" "color" "1.000000 0.000000 0.000000"
+	}
+	obj "lightsource" "#132531"
+	{
+		"string" "any_light" "#126626"
+		"vec3d" "color" "1.000000 0.000000 0.000000"
+	}
+	obj "lightsource" "#132524"
+	{
+		"string" "any_light" "#126628"
+		"vec3d" "color" "1.000000 0.000000 0.000000"
+	}
+	obj "lightsource" "#132414"
+	{
+		"string" "any_light" "#1184"
 		"vec3d" "color" "1.000000 0.720000 0.360000"
 	}
-	obj "lightsource" "#93052"
+	obj "lightsource" "#132273"
 	{
-		"string" "any_light" "#683"
+		"string" "any_light" "#1185"
 		"vec3d" "color" "1.000000 0.720000 0.360000"
 	}
-	obj "lightsource" "#92924"
+	obj "lightsource" "#132140"
 	{
-		"string" "any_light" "#684"
+		"string" "any_light" "#1186"
 		"vec3d" "color" "1.000000 0.800000 0.500000"
 	}
-	obj "lightsource" "#92885"
+	obj "lightsource" "#132103"
 	{
-		"string" "any_light" "#685"
+		"string" "any_light" "#1187"
 		"vec3d" "color" "0.350000 0.620000 1.000000"
 	}
-	obj "lightsource" "#92848"
+	obj "lightsource" "#132046"
 	{
-		"string" "any_light" "#686"
+		"string" "any_light" "#1188"
 		"vec3d" "color" "0.350000 0.620000 1.000000"
 	}
-	obj "lightsource" "#92784"
+	obj "lightsource" "#131974"
 	{
-		"string" "any_light" "#687"
+		"string" "any_light" "#1189"
 		"vec3d" "color" "1.000000 0.780000 0.480000"
 	}
-	obj "lightsource" "#92741"
+	obj "lightsource" "#131911"
 	{
-		"string" "any_light" "#688"
+		"string" "any_light" "#1190"
 		"vec3d" "color" "1.000000 0.260000 0.200000"
 	}
-	obj "lightsource" "#92636"
+	obj "lightsource" "#131720"
 	{
-		"string" "any_light" "#689"
+		"string" "any_light" "#1191"
 		"vec3d" "color" "0.240000 1.000000 0.300000"
 	}
-	obj "lightsource" "#92547"
+	obj "lightsource" "#131533"
 	{
-		"string" "any_light" "#690"
+		"string" "any_light" "#1192"
 		"vec3d" "color" "0.220000 1.000000 0.280000"
 	}
-	obj "lightsource" "#92500"
+	obj "lightsource" "#131381"
 	{
-		"string" "any_light" "#691"
+		"string" "any_light" "#1193"
 		"vec3d" "color" "0.260000 1.000000 0.320000"
 	}
-	obj "lightsource" "#92295"
+	obj "lightsource" "#131165"
 	{
-		"string" "any_light" "#692"
+		"string" "any_light" "#1194"
 		"vec3d" "color" "1.000000 0.840000 0.580000"
 	}
-	obj "lightsource" "#92115"
+	obj "lightsource" "#130983"
 	{
-		"string" "any_light" "#693"
+		"string" "any_light" "#1195"
 		"vec3d" "color" "0.220000 0.540000 1.000000"
 	}
-	obj "lightsource" "#91938"
+	obj "lightsource" "#130799"
 	{
-		"string" "any_light" "#694"
+		"string" "any_light" "#1196"
 		"vec3d" "color" "0.880000 0.920000 1.000000"
 	}
-	obj "lightsource" "#91775"
+	obj "lightsource" "#130630"
 	{
-		"string" "any_light" "#695"
+		"string" "any_light" "#1197"
 		"vec3d" "color" "1.000000 0.820000 0.560000"
 	}
-	obj "lightsource" "#91602"
+	obj "lightsource" "#130386"
 	{
-		"string" "any_light" "#696"
+		"string" "any_light" "#1198"
 		"vec3d" "color" "1.000000 0.240000 0.180000"
 	}
-	obj "lightsource" "#91601"
+	obj "lightsource" "#130195"
 	{
-		"string" "any_light" "#697"
+		"string" "any_light" "#1199"
+		"vec3d" "color" "1.000000 0.740000 0.380000"
+	}
+	obj "lightsource" "#129973"
+	{
+		"string" "any_light" "#1200"
+		"vec3d" "color" "1.000000 0.740000 0.380000"
+	}
+	obj "lightsource" "#129735"
+	{
+		"string" "any_light" "#1201"
+		"vec3d" "color" "1.000000 0.740000 0.380000"
+	}
+	obj "lightsource" "#129577"
+	{
+		"string" "any_light" "#1202"
+		"vec3d" "color" "0.280000 0.580000 1.000000"
+	}
+	obj "lightsource" "#129422"
+	{
+		"string" "any_light" "#1203"
+		"vec3d" "color" "1.000000 0.260000 0.180000"
+	}
+	obj "lightsource" "#129230"
+	{
+		"string" "any_light" "#1204"
+		"vec3d" "color" "1.000000 0.800000 0.480000"
+	}
+	obj "lightsource" "#129011"
+	{
+		"string" "any_light" "#1205"
+		"vec3d" "color" "1.000000 0.820000 0.520000"
+	}
+	obj "lightsource" "#128808"
+	{
+		"string" "any_light" "#1206"
+		"vec3d" "color" "0.240000 0.560000 1.000000"
+	}
+	obj "lightsource" "#128612"
+	{
+		"string" "any_light" "#1207"
+		"vec3d" "color" "1.000000 0.780000 0.460000"
+	}
+	obj "lightsource" "#128517"
+	{
+		"string" "any_light" "#1208"
+		"vec3d" "color" "1.000000 0.260000 0.200000"
+	}
+	obj "lightsource" "#128413"
+	{
+		"string" "any_light" "#1209"
+		"vec3d" "color" "1.000000 0.800000 0.500000"
+	}
+	obj "lightsource" "#128353"
+	{
+		"string" "any_light" "#1210"
+		"vec3d" "color" "0.220000 1.000000 0.300000"
+	}
+	obj "lightsource" "#128352"
+	{
+		"string" "any_light" "#1211"
 		"vec3d" "color" "0.250000 0.340000 0.500000"
+	}
+	obj "lightsource" "#128265"
+	{
+		"string" "any_light" "#1212"
+		"vec3d" "color" "1.000000 0.320000 0.060000"
+	}
+	obj "lightsource" "#128157"
+	{
+		"string" "any_light" "#1213"
+		"vec3d" "color" "1.000000 0.320000 0.060000"
+	}
+	obj "lightsource" "#128082"
+	{
+		"string" "any_light" "#1214"
+		"vec3d" "color" "1.000000 0.320000 0.060000"
+	}
+	obj "lightsource" "#128041"
+	{
+		"string" "any_light" "#1215"
+		"vec3d" "color" "1.000000 0.320000 0.060000"
+	}
+	obj "lightsource" "#128019"
+	{
+		"string" "any_light" "#1216"
+		"vec3d" "color" "1.000000 0.320000 0.060000"
+	}
+	obj "lightsource" "#127903"
+	{
+		"string" "any_light" "#1217"
+		"vec3d" "color" "1.000000 0.300000 0.050000"
+	}
+	obj "lightsource" "#127788"
+	{
+		"string" "any_light" "#1218"
+		"vec3d" "color" "1.000000 0.300000 0.050000"
+	}
+	obj "lightsource" "#127698"
+	{
+		"string" "any_light" "#1219"
+		"vec3d" "color" "1.000000 0.300000 0.050000"
+	}
+	obj "lightsource" "#127645"
+	{
+		"string" "any_light" "#1220"
+		"vec3d" "color" "1.000000 0.300000 0.050000"
+	}
+	obj "lightsource" "#127587"
+	{
+		"string" "any_light" "#1221"
+		"vec3d" "color" "1.000000 0.300000 0.050000"
+	}
+	obj "lightsource" "#127562"
+	{
+		"string" "any_light" "#1222"
+		"vec3d" "color" "1.000000 0.320000 0.060000"
+	}
+	obj "lightsource" "#127545"
+	{
+		"string" "any_light" "#1223"
+		"vec3d" "color" "1.000000 0.320000 0.060000"
 	}
 }
