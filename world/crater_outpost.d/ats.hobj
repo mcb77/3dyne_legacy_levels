@@ -1,6 +1,6 @@
 obj "archetypes" "archetypes0"
 {
-	obj "static_mesh" "#1163"
+	obj "static_mesh" "#1482"
 	{
 		"VEC3D" "origin" "0.000 0.000 0.000"
 		"STRING" "model" "models/static/crater_playable.obj"
@@ -11,7 +11,7 @@ obj "archetypes" "archetypes0"
 		"INT" "receive_sky_light" "1"
 		"INT" "emissive" "0"
 	}
-	obj "static_mesh" "#1164"
+	obj "static_mesh" "#1483"
 	{
 		"VEC3D" "origin" "0.000 0.000 0.000"
 		"STRING" "model" "models/static/crater_lava.obj"
@@ -22,14 +22,14 @@ obj "archetypes" "archetypes0"
 		"INT" "receive_sky_light" "0"
 		"INT" "emissive" "1"
 	}
-	obj "sky_mesh" "#1165"
+	obj "sky_mesh" "#1484"
 	{
 		"VEC3D" "origin" "0.000 0.000 0.000"
 		"STRING" "model" "models/static/crater_horizon.obj"
 		"VEC3D" "angles" "0.000 0.000 0.000"
 		"VEC3D" "scale" "1.000 1.000 1.000"
 	}
-	obj "static_mesh" "#1166"
+	obj "static_mesh" "#1485"
 	{
 		"VEC3D" "origin" "-188.000 0.000 -288.000"
 		"STRING" "model" "models/static/fence1.obj"
@@ -40,7 +40,7 @@ obj "archetypes" "archetypes0"
 		"INT" "receive_sky_light" "1"
 		"INT" "emissive" "0"
 	}
-	obj "static_mesh" "#1167"
+	obj "static_mesh" "#1486"
 	{
 		"VEC3D" "origin" "188.000 0.000 -288.000"
 		"STRING" "model" "models/static/fence1.obj"
@@ -51,7 +51,7 @@ obj "archetypes" "archetypes0"
 		"INT" "receive_sky_light" "1"
 		"INT" "emissive" "0"
 	}
-	obj "static_mesh" "#1168"
+	obj "static_mesh" "#1487"
 	{
 		"VEC3D" "origin" "-188.000 0.000 -224.000"
 		"STRING" "model" "models/static/fence1.obj"
@@ -62,7 +62,7 @@ obj "archetypes" "archetypes0"
 		"INT" "receive_sky_light" "1"
 		"INT" "emissive" "0"
 	}
-	obj "static_mesh" "#1169"
+	obj "static_mesh" "#1488"
 	{
 		"VEC3D" "origin" "188.000 0.000 -224.000"
 		"STRING" "model" "models/static/fence1.obj"
@@ -73,7 +73,7 @@ obj "archetypes" "archetypes0"
 		"INT" "receive_sky_light" "1"
 		"INT" "emissive" "0"
 	}
-	obj "static_mesh" "#1170"
+	obj "static_mesh" "#1489"
 	{
 		"VEC3D" "origin" "464.000 8.000 0.000"
 		"STRING" "model" "models/static/fence1.obj"
@@ -84,7 +84,7 @@ obj "archetypes" "archetypes0"
 		"INT" "receive_sky_light" "1"
 		"INT" "emissive" "0"
 	}
-	obj "static_mesh" "#1171"
+	obj "static_mesh" "#1490"
 	{
 		"VEC3D" "origin" "464.000 8.000 80.000"
 		"STRING" "model" "models/static/fence1.obj"
@@ -95,7 +95,7 @@ obj "archetypes" "archetypes0"
 		"INT" "receive_sky_light" "1"
 		"INT" "emissive" "0"
 	}
-	obj "static_mesh" "#1172"
+	obj "static_mesh" "#1491"
 	{
 		"VEC3D" "origin" "464.000 8.000 160.000"
 		"STRING" "model" "models/static/fence1.obj"
@@ -106,7 +106,7 @@ obj "archetypes" "archetypes0"
 		"INT" "receive_sky_light" "1"
 		"INT" "emissive" "0"
 	}
-	obj "static_mesh" "#1173"
+	obj "static_mesh" "#1492"
 	{
 		"VEC3D" "origin" "464.000 8.000 240.000"
 		"STRING" "model" "models/static/fence1.obj"
@@ -117,7 +117,7 @@ obj "archetypes" "archetypes0"
 		"INT" "receive_sky_light" "1"
 		"INT" "emissive" "0"
 	}
-	obj "static_mesh" "#1174"
+	obj "static_mesh" "#1493"
 	{
 		"VEC3D" "origin" "464.000 8.000 320.000"
 		"STRING" "model" "models/static/fence1.obj"
@@ -128,9 +128,9 @@ obj "archetypes" "archetypes0"
 		"INT" "receive_sky_light" "1"
 		"INT" "emissive" "0"
 	}
-	obj "static_mesh" "#1175"
+	obj "static_mesh" "#1494"
 	{
-		"VEC3D" "origin" "580.000 0.000 704.000"
+		"VEC3D" "origin" "668.000 0.000 820.000"
 		"STRING" "model" "models/static/fence1.obj"
 		"VEC3D" "angles" "0.000 0.000 0.000"
 		"VEC3D" "scale" "80.000 52.000 48.000"
@@ -139,9 +139,9 @@ obj "archetypes" "archetypes0"
 		"INT" "receive_sky_light" "1"
 		"INT" "emissive" "0"
 	}
-	obj "static_mesh" "#1176"
+	obj "static_mesh" "#1495"
 	{
-		"VEC3D" "origin" "660.000 0.000 704.000"
+		"VEC3D" "origin" "748.000 0.000 820.000"
 		"STRING" "model" "models/static/fence1.obj"
 		"VEC3D" "angles" "0.000 0.000 0.000"
 		"VEC3D" "scale" "80.000 52.000 48.000"
@@ -150,9 +150,9 @@ obj "archetypes" "archetypes0"
 		"INT" "receive_sky_light" "1"
 		"INT" "emissive" "0"
 	}
-	obj "static_mesh" "#1177"
+	obj "static_mesh" "#1496"
 	{
-		"VEC3D" "origin" "740.000 0.000 704.000"
+		"VEC3D" "origin" "828.000 0.000 820.000"
 		"STRING" "model" "models/static/fence1.obj"
 		"VEC3D" "angles" "0.000 0.000 0.000"
 		"VEC3D" "scale" "80.000 52.000 48.000"
@@ -161,9 +161,9 @@ obj "archetypes" "archetypes0"
 		"INT" "receive_sky_light" "1"
 		"INT" "emissive" "0"
 	}
-	obj "static_mesh" "#1178"
+	obj "static_mesh" "#1497"
 	{
-		"VEC3D" "origin" "820.000 0.000 704.000"
+		"VEC3D" "origin" "908.000 0.000 820.000"
 		"STRING" "model" "models/static/fence1.obj"
 		"VEC3D" "angles" "0.000 0.000 0.000"
 		"VEC3D" "scale" "80.000 52.000 48.000"
@@ -172,7 +172,161 @@ obj "archetypes" "archetypes0"
 		"INT" "receive_sky_light" "1"
 		"INT" "emissive" "0"
 	}
-	obj "door" "#1179"
+	obj "static_mesh" "#1498"
+	{
+		"VEC3D" "origin" "1908.000 0.000 -424.000"
+		"STRING" "model" "models/static/fence1.obj"
+		"VEC3D" "angles" "0.000 90.000 0.000"
+		"VEC3D" "scale" "96.000 54.000 48.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+		"INT" "emissive" "0"
+	}
+	obj "static_mesh" "#1499"
+	{
+		"VEC3D" "origin" "2172.000 0.000 -424.000"
+		"STRING" "model" "models/static/fence1.obj"
+		"VEC3D" "angles" "0.000 90.000 0.000"
+		"VEC3D" "scale" "96.000 54.000 48.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+		"INT" "emissive" "0"
+	}
+	obj "static_mesh" "#1500"
+	{
+		"VEC3D" "origin" "-540.000 384.313 -955.000"
+		"STRING" "model" "models/static/tree3.obj"
+		"VEC3D" "angles" "0.000 25.000 0.000"
+		"VEC3D" "scale" "195.000 195.000 195.000"
+		"STRING" "collision" "none"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+		"INT" "emissive" "0"
+	}
+	obj "static_mesh" "#1501"
+	{
+		"VEC3D" "origin" "-455.000 -11.812 -135.000"
+		"STRING" "model" "models/static/tree3.obj"
+		"VEC3D" "angles" "0.000 -60.000 0.000"
+		"VEC3D" "scale" "225.000 225.000 225.000"
+		"STRING" "collision" "none"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+		"INT" "emissive" "0"
+	}
+	obj "static_mesh" "#1502"
+	{
+		"VEC3D" "origin" "510.000 -20.000 920.000"
+		"STRING" "model" "models/static/tree3.obj"
+		"VEC3D" "angles" "0.000 115.000 0.000"
+		"VEC3D" "scale" "240.000 240.000 240.000"
+		"STRING" "collision" "none"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+		"INT" "emissive" "0"
+	}
+	obj "static_mesh" "#1503"
+	{
+		"VEC3D" "origin" "1715.000 -4.000 -165.000"
+		"STRING" "model" "models/static/tree3.obj"
+		"VEC3D" "angles" "0.000 -125.000 0.000"
+		"VEC3D" "scale" "215.000 215.000 215.000"
+		"STRING" "collision" "none"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+		"INT" "emissive" "0"
+	}
+	obj "static_mesh" "#1504"
+	{
+		"VEC3D" "origin" "1755.000 -20.619 -455.000"
+		"STRING" "model" "models/static/tree3.obj"
+		"VEC3D" "angles" "0.000 40.000 0.000"
+		"VEC3D" "scale" "235.000 235.000 235.000"
+		"STRING" "collision" "none"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+		"INT" "emissive" "0"
+	}
+	obj "static_mesh" "#1505"
+	{
+		"VEC3D" "origin" "-875.000 550.657 -1040.000"
+		"STRING" "model" "models/static/rock1.obj"
+		"VEC3D" "angles" "0.000 15.000 0.000"
+		"VEC3D" "scale" "210.000 165.000 180.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+		"INT" "emissive" "0"
+	}
+	obj "static_mesh" "#1506"
+	{
+		"VEC3D" "origin" "-625.000 486.774 -1205.000"
+		"STRING" "model" "models/static/rock1.obj"
+		"VEC3D" "angles" "0.000 -40.000 0.000"
+		"VEC3D" "scale" "170.000 130.000 150.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+		"INT" "emissive" "0"
+	}
+	obj "static_mesh" "#1507"
+	{
+		"VEC3D" "origin" "260.000 265.075 -1080.000"
+		"STRING" "model" "models/static/rock1.obj"
+		"VEC3D" "angles" "0.000 75.000 0.000"
+		"VEC3D" "scale" "190.000 145.000 170.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+		"INT" "emissive" "0"
+	}
+	obj "static_mesh" "#1508"
+	{
+		"VEC3D" "origin" "-400.000 -19.695 -260.000"
+		"STRING" "model" "models/static/rock1.obj"
+		"VEC3D" "angles" "0.000 -25.000 0.000"
+		"VEC3D" "scale" "165.000 115.000 150.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+		"INT" "emissive" "0"
+	}
+	obj "static_mesh" "#1509"
+	{
+		"VEC3D" "origin" "-360.000 -20.000 480.000"
+		"STRING" "model" "models/static/rock1.obj"
+		"VEC3D" "angles" "0.000 110.000 0.000"
+		"VEC3D" "scale" "185.000 130.000 165.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+		"INT" "emissive" "0"
+	}
+	obj "static_mesh" "#1510"
+	{
+		"VEC3D" "origin" "720.000 -35.152 650.000"
+		"STRING" "model" "models/static/rock1.obj"
+		"VEC3D" "angles" "0.000 50.000 0.000"
+		"VEC3D" "scale" "220.000 160.000 190.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+		"INT" "emissive" "0"
+	}
+	obj "static_mesh" "#1511"
+	{
+		"VEC3D" "origin" "1835.000 -41.206 -395.000"
+		"STRING" "model" "models/static/rock1.obj"
+		"VEC3D" "angles" "0.000 30.000 0.000"
+		"VEC3D" "scale" "165.000 115.000 145.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+		"INT" "emissive" "0"
+	}
+	obj "door" "#1512"
 	{
 		"VEC3D" "origin" "0.000 64.000 -208.000"
 		"VEC3D" "size" "96.000 128.000 16.000"
@@ -183,7 +337,7 @@ obj "archetypes" "archetypes0"
 		"STRING" "key" "none"
 		"STRING" "style" "metal"
 	}
-	obj "door" "#1180"
+	obj "door" "#1513"
 	{
 		"VEC3D" "origin" "-48.000 64.000 400.000"
 		"VEC3D" "size" "96.000 128.000 16.000"
@@ -194,9 +348,9 @@ obj "archetypes" "archetypes0"
 		"STRING" "key" "none"
 		"STRING" "style" "metal"
 	}
-	obj "door" "#1181"
+	obj "door" "#1514"
 	{
-		"VEC3D" "origin" "864.000 68.000 792.000"
+		"VEC3D" "origin" "1008.000 68.000 920.000"
 		"VEC3D" "size" "16.000 136.000 112.000"
 		"VEC3D" "move_dir" "0.000 1.000 0.000"
 		"FLOAT" "speed" "130.00"
@@ -205,374 +359,500 @@ obj "archetypes" "archetypes0"
 		"STRING" "key" "none"
 		"STRING" "style" "metal"
 	}
-	obj "pos_player" "#1182"
+	obj "door" "#1515"
 	{
-		"VEC3D" "origin" "-640.000 524.000 -960.000"
-		"VEC3D" "dir" "0.562 -0.321 0.762"
+		"VEC3D" "origin" "2064.000 76.000 -464.000"
+		"VEC3D" "size" "96.000 152.000 16.000"
+		"VEC3D" "move_dir" "0.000 1.000 0.000"
+		"FLOAT" "speed" "120.00"
+		"FLOAT" "wait" "5.00"
+		"STRING" "trigger" "auto"
+		"STRING" "key" "none"
+		"STRING" "style" "metal"
 	}
-	obj "sector" "#1183"
+	obj "pos_player" "#1516"
+	{
+		"VEC3D" "origin" "-760.000 544.000 -1120.000"
+		"VEC3D" "dir" "0.561 -0.301 0.771"
+	}
+	obj "sector" "#1517"
 	{
 		"VEC3D" "origin" "0.000 128.000 0.000"
 		"VEC3D" "ambient" "0.028 0.036 0.052"
 		"VEC3D" "fog" "0.000 0.000 0.000"
 		"FLOAT" "fog_dense" "0.000"
 		"STRING" "sky" "sky4_dark"
-		"FLOAT" "gloom" "0.180"
-		"FLOAT" "gloom_dist" "3400.0"
+		"FLOAT" "gloom" "0.160"
+		"FLOAT" "gloom_dist" "4000.0"
 		"VEC3D" "sky_light_dir" "-0.4800 -0.5200 -0.7000"
 		"VEC3D" "sky_light_color" "0.150 0.200 0.300"
 		"VEC3D" "horizon_color" "0.022 0.030 0.048"
-		"FLOAT" "horizon_dist" "15000.0"
+		"FLOAT" "horizon_dist" "16800.0"
 	}
-	obj "light" "#1184"
+	obj "light" "#1518"
 	{
 		"VEC3D" "origin" "-168.000 108.000 -328.000"
 		"FLOAT" "value" "210.00"
 		"VEC3D" "color" "1.000 0.720 0.360"
 		"STRING" "style" "pulse_soft"
 	}
-	obj "light" "#1185"
+	obj "light" "#1519"
 	{
 		"VEC3D" "origin" "168.000 108.000 -328.000"
 		"FLOAT" "value" "210.00"
 		"VEC3D" "color" "1.000 0.720 0.360"
 		"STRING" "style" "pulse_soft"
 	}
-	obj "light" "#1186"
+	obj "light" "#1520"
 	{
 		"VEC3D" "origin" "0.000 136.000 -248.000"
 		"FLOAT" "value" "230.00"
 		"VEC3D" "color" "1.000 0.800 0.500"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1187"
+	obj "light" "#1521"
 	{
 		"VEC3D" "origin" "-152.000 272.000 96.000"
 		"FLOAT" "value" "210.00"
 		"VEC3D" "color" "0.350 0.620 1.000"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1188"
+	obj "light" "#1522"
 	{
 		"VEC3D" "origin" "152.000 272.000 96.000"
 		"FLOAT" "value" "210.00"
 		"VEC3D" "color" "0.350 0.620 1.000"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1189"
+	obj "light" "#1523"
 	{
 		"VEC3D" "origin" "0.000 310.000 -136.000"
 		"FLOAT" "value" "185.00"
 		"VEC3D" "color" "1.000 0.780 0.480"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1190"
+	obj "light" "#1524"
 	{
 		"VEC3D" "origin" "0.000 268.000 528.000"
 		"FLOAT" "value" "200.00"
 		"VEC3D" "color" "1.000 0.260 0.200"
 		"STRING" "style" "pulse_soft"
 	}
-	obj "light" "#1191"
+	obj "light" "#1525"
 	{
 		"VEC3D" "origin" "384.000 36.000 40.000"
 		"FLOAT" "value" "220.00"
 		"VEC3D" "color" "0.240 1.000 0.300"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1192"
+	obj "light" "#1526"
 	{
 		"VEC3D" "origin" "384.000 36.000 200.000"
 		"FLOAT" "value" "240.00"
 		"VEC3D" "color" "0.220 1.000 0.280"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1193"
+	obj "light" "#1527"
 	{
 		"VEC3D" "origin" "384.000 36.000 340.000"
 		"FLOAT" "value" "200.00"
 		"VEC3D" "color" "0.260 1.000 0.320"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1194"
+	obj "light" "#1528"
 	{
 		"VEC3D" "origin" "0.000 144.000 -64.000"
 		"FLOAT" "value" "240.00"
 		"VEC3D" "color" "1.000 0.840 0.580"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1195"
+	obj "light" "#1529"
 	{
 		"VEC3D" "origin" "-196.000 108.000 252.000"
 		"FLOAT" "value" "210.00"
 		"VEC3D" "color" "0.220 0.540 1.000"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1196"
+	obj "light" "#1530"
 	{
 		"VEC3D" "origin" "168.000 128.000 96.000"
 		"FLOAT" "value" "190.00"
 		"VEC3D" "color" "0.880 0.920 1.000"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1197"
+	obj "light" "#1531"
 	{
 		"VEC3D" "origin" "-168.000 128.000 48.000"
 		"FLOAT" "value" "185.00"
 		"VEC3D" "color" "1.000 0.820 0.560"
 		"STRING" "style" "neon_broken"
 	}
-	obj "light" "#1198"
+	obj "light" "#1532"
 	{
 		"VEC3D" "origin" "0.000 112.000 520.000"
 		"FLOAT" "value" "230.00"
 		"VEC3D" "color" "1.000 0.240 0.180"
 		"STRING" "style" "pulse_soft"
 	}
-	obj "light" "#1199"
+	obj "light" "#1533"
 	{
-		"VEC3D" "origin" "340.000 112.000 560.000"
-		"FLOAT" "value" "210.00"
+		"VEC3D" "origin" "380.000 112.000 620.000"
+		"FLOAT" "value" "220.00"
 		"VEC3D" "color" "1.000 0.740 0.380"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1200"
+	obj "light" "#1534"
 	{
-		"VEC3D" "origin" "560.000 112.000 700.000"
-		"FLOAT" "value" "220.00"
+		"VEC3D" "origin" "650.000 112.000 836.000"
+		"FLOAT" "value" "225.00"
 		"VEC3D" "color" "1.000 0.740 0.380"
 		"STRING" "style" "pulse_soft"
 	}
-	obj "light" "#1201"
+	obj "light" "#1535"
 	{
-		"VEC3D" "origin" "760.000 112.000 736.000"
+		"VEC3D" "origin" "880.000 112.000 848.000"
 		"FLOAT" "value" "225.00"
 		"VEC3D" "color" "1.000 0.740 0.380"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1202"
+	obj "light" "#1536"
 	{
-		"VEC3D" "origin" "1120.000 396.000 832.000"
-		"FLOAT" "value" "320.00"
+		"VEC3D" "origin" "1264.000 396.000 960.000"
+		"FLOAT" "value" "330.00"
 		"VEC3D" "color" "0.280 0.580 1.000"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1203"
+	obj "light" "#1537"
 	{
-		"VEC3D" "origin" "1120.000 412.000 832.000"
-		"FLOAT" "value" "240.00"
+		"VEC3D" "origin" "1264.000 412.000 960.000"
+		"FLOAT" "value" "250.00"
 		"VEC3D" "color" "1.000 0.260 0.180"
 		"STRING" "style" "pulse_soft"
 	}
-	obj "light" "#1204"
+	obj "light" "#1538"
 	{
-		"VEC3D" "origin" "1040.000 136.000 592.000"
+		"VEC3D" "origin" "1184.000 136.000 720.000"
 		"FLOAT" "value" "240.00"
 		"VEC3D" "color" "1.000 0.800 0.480"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1205"
+	obj "light" "#1539"
 	{
-		"VEC3D" "origin" "1040.000 156.000 780.000"
+		"VEC3D" "origin" "1184.000 156.000 908.000"
 		"FLOAT" "value" "270.00"
 		"VEC3D" "color" "1.000 0.820 0.520"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1206"
+	obj "light" "#1540"
 	{
-		"VEC3D" "origin" "1240.000 156.000 880.000"
+		"VEC3D" "origin" "1384.000 156.000 1008.000"
 		"FLOAT" "value" "240.00"
 		"VEC3D" "color" "0.240 0.560 1.000"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1207"
+	obj "light" "#1541"
 	{
-		"VEC3D" "origin" "1140.000 156.000 688.000"
+		"VEC3D" "origin" "1284.000 156.000 816.000"
 		"FLOAT" "value" "220.00"
 		"VEC3D" "color" "1.000 0.780 0.460"
 		"STRING" "style" "neon_broken"
 	}
-	obj "light" "#1208"
+	obj "light" "#1542"
 	{
-		"VEC3D" "origin" "1560.000 144.000 544.000"
+		"VEC3D" "origin" "1704.000 144.000 672.000"
 		"FLOAT" "value" "260.00"
 		"VEC3D" "color" "1.000 0.260 0.200"
 		"STRING" "style" "pulse_soft"
 	}
-	obj "light" "#1209"
+	obj "light" "#1543"
 	{
-		"VEC3D" "origin" "1680.000 128.000 420.000"
+		"VEC3D" "origin" "1780.000 128.000 500.000"
 		"FLOAT" "value" "220.00"
 		"VEC3D" "color" "1.000 0.800 0.500"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1210"
+	obj "light" "#1544"
 	{
-		"VEC3D" "origin" "1780.000 48.000 180.000"
-		"FLOAT" "value" "280.00"
-		"VEC3D" "color" "0.220 1.000 0.300"
+		"VEC3D" "origin" "1810.000 48.000 75.000"
+		"FLOAT" "value" "250.00"
+		"VEC3D" "color" "1.000 0.340 0.060"
+		"STRING" "style" "fire1"
+	}
+	obj "light" "#1545"
+	{
+		"VEC3D" "origin" "1975.000 104.000 -85.000"
+		"FLOAT" "value" "300.00"
+		"VEC3D" "color" "1.000 0.420 0.100"
+		"STRING" "style" "pulse_soft"
+	}
+	obj "light" "#1546"
+	{
+		"VEC3D" "origin" "2165.000 52.000 -110.000"
+		"FLOAT" "value" "250.00"
+		"VEC3D" "color" "1.000 0.320 0.050"
+		"STRING" "style" "fire1"
+	}
+	obj "light" "#1547"
+	{
+		"VEC3D" "origin" "1730.000 64.000 -170.000"
+		"FLOAT" "value" "240.00"
+		"VEC3D" "color" "1.000 0.300 0.050"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1211"
+	obj "light" "#1548"
 	{
-		"VEC3D" "origin" "-640.000 560.000 -940.000"
-		"FLOAT" "value" "115.00"
+		"VEC3D" "origin" "1985.000 48.000 -295.000"
+		"FLOAT" "value" "260.00"
+		"VEC3D" "color" "1.000 0.340 0.060"
+		"STRING" "style" "pulse_soft"
+	}
+	obj "light" "#1549"
+	{
+		"VEC3D" "origin" "2064.000 140.000 -420.000"
+		"FLOAT" "value" "280.00"
+		"VEC3D" "color" "1.000 0.780 0.440"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1550"
+	{
+		"VEC3D" "origin" "1896.000 412.000 -520.000"
+		"FLOAT" "value" "280.00"
+		"VEC3D" "color" "1.000 0.220 0.140"
+		"STRING" "style" "pulse_soft"
+	}
+	obj "light" "#1551"
+	{
+		"VEC3D" "origin" "2232.000 412.000 -520.000"
+		"FLOAT" "value" "280.00"
+		"VEC3D" "color" "1.000 0.220 0.140"
+		"STRING" "style" "pulse_soft"
+	}
+	obj "light" "#1552"
+	{
+		"VEC3D" "origin" "2064.000 384.000 -752.000"
+		"FLOAT" "value" "310.00"
+		"VEC3D" "color" "0.300 0.580 1.000"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1553"
+	{
+		"VEC3D" "origin" "2064.000 176.000 -640.000"
+		"FLOAT" "value" "280.00"
+		"VEC3D" "color" "1.000 0.800 0.520"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1554"
+	{
+		"VEC3D" "origin" "2064.000 144.000 -848.000"
+		"FLOAT" "value" "300.00"
+		"VEC3D" "color" "1.000 0.200 0.140"
+		"STRING" "style" "pulse_soft"
+	}
+	obj "light" "#1555"
+	{
+		"VEC3D" "origin" "1900.000 144.000 -768.000"
+		"FLOAT" "value" "220.00"
+		"VEC3D" "color" "0.240 0.560 1.000"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1556"
+	{
+		"VEC3D" "origin" "2228.000 144.000 -768.000"
+		"FLOAT" "value" "220.00"
+		"VEC3D" "color" "0.240 0.560 1.000"
+		"STRING" "style" "default"
+	}
+	obj "light" "#1557"
+	{
+		"VEC3D" "origin" "-1040.000 599.430 -210.000"
+		"FLOAT" "value" "185.00"
+		"VEC3D" "color" "1.000 0.320 0.060"
+		"STRING" "style" "fire1"
+	}
+	obj "light" "#1558"
+	{
+		"VEC3D" "origin" "-740.000 250.808 -110.000"
+		"FLOAT" "value" "185.00"
+		"VEC3D" "color" "1.000 0.320 0.060"
+		"STRING" "style" "fire1"
+	}
+	obj "light" "#1559"
+	{
+		"VEC3D" "origin" "-530.000 27.172 140.000"
+		"FLOAT" "value" "185.00"
+		"VEC3D" "color" "1.000 0.320 0.060"
+		"STRING" "style" "fire1"
+	}
+	obj "light" "#1560"
+	{
+		"VEC3D" "origin" "-510.000 47.717 420.000"
+		"FLOAT" "value" "185.00"
+		"VEC3D" "color" "1.000 0.320 0.060"
+		"STRING" "style" "fire1"
+	}
+	obj "light" "#1561"
+	{
+		"VEC3D" "origin" "-310.000 75.973 780.000"
+		"FLOAT" "value" "185.00"
+		"VEC3D" "color" "1.000 0.320 0.060"
+		"STRING" "style" "fire1"
+	}
+	obj "light" "#1562"
+	{
+		"VEC3D" "origin" "600.000 0.000 680.000"
+		"FLOAT" "value" "190.00"
+		"VEC3D" "color" "1.000 0.300 0.050"
+		"STRING" "style" "pulse_soft"
+	}
+	obj "light" "#1563"
+	{
+		"VEC3D" "origin" "860.000 0.000 740.000"
+		"FLOAT" "value" "190.00"
+		"VEC3D" "color" "1.000 0.300 0.050"
+		"STRING" "style" "pulse_soft"
+	}
+	obj "light" "#1564"
+	{
+		"VEC3D" "origin" "1180.000 0.000 670.000"
+		"FLOAT" "value" "190.00"
+		"VEC3D" "color" "1.000 0.300 0.050"
+		"STRING" "style" "pulse_soft"
+	}
+	obj "light" "#1565"
+	{
+		"VEC3D" "origin" "1460.000 0.000 460.000"
+		"FLOAT" "value" "190.00"
+		"VEC3D" "color" "1.000 0.300 0.050"
+		"STRING" "style" "pulse_soft"
+	}
+	obj "light" "#1566"
+	{
+		"VEC3D" "origin" "1640.000 -4.057 200.000"
+		"FLOAT" "value" "190.00"
+		"VEC3D" "color" "1.000 0.300 0.050"
+		"STRING" "style" "pulse_soft"
+	}
+	obj "light" "#1567"
+	{
+		"VEC3D" "origin" "1600.000 129.051 1480.000"
+		"FLOAT" "value" "185.00"
+		"VEC3D" "color" "1.000 0.320 0.060"
+		"STRING" "style" "fire1"
+	}
+	obj "light" "#1568"
+	{
+		"VEC3D" "origin" "1600.000 2.000 1180.000"
+		"FLOAT" "value" "185.00"
+		"VEC3D" "color" "1.000 0.320 0.060"
+		"STRING" "style" "fire1"
+	}
+	obj "light" "#1569"
+	{
+		"VEC3D" "origin" "-760.000 580.000 -1100.000"
+		"FLOAT" "value" "120.00"
 		"VEC3D" "color" "0.250 0.340 0.500"
 		"STRING" "style" "default"
 	}
-	obj "light" "#1212"
+	obj "item" "#1570"
 	{
-		"VEC3D" "origin" "-840.000 498.651 -180.000"
-		"FLOAT" "value" "175.00"
-		"VEC3D" "color" "1.000 0.320 0.060"
-		"STRING" "style" "fire1"
-	}
-	obj "light" "#1213"
-	{
-		"VEC3D" "origin" "-600.000 237.033 -95.000"
-		"FLOAT" "value" "175.00"
-		"VEC3D" "color" "1.000 0.320 0.060"
-		"STRING" "style" "fire1"
-	}
-	obj "light" "#1214"
-	{
-		"VEC3D" "origin" "-430.000 17.905 120.000"
-		"FLOAT" "value" "175.00"
-		"VEC3D" "color" "1.000 0.320 0.060"
-		"STRING" "style" "fire1"
-	}
-	obj "light" "#1215"
-	{
-		"VEC3D" "origin" "-420.000 25.252 380.000"
-		"FLOAT" "value" "175.00"
-		"VEC3D" "color" "1.000 0.320 0.060"
-		"STRING" "style" "fire1"
-	}
-	obj "light" "#1216"
-	{
-		"VEC3D" "origin" "-260.000 7.293 680.000"
-		"FLOAT" "value" "175.00"
-		"VEC3D" "color" "1.000 0.320 0.060"
-		"STRING" "style" "fire1"
-	}
-	obj "light" "#1217"
-	{
-		"VEC3D" "origin" "520.000 0.000 580.000"
-		"FLOAT" "value" "185.00"
-		"VEC3D" "color" "1.000 0.300 0.050"
-		"STRING" "style" "pulse_soft"
-	}
-	obj "light" "#1218"
-	{
-		"VEC3D" "origin" "720.000 0.000 630.000"
-		"FLOAT" "value" "185.00"
-		"VEC3D" "color" "1.000 0.300 0.050"
-		"STRING" "style" "pulse_soft"
-	}
-	obj "light" "#1219"
-	{
-		"VEC3D" "origin" "960.000 0.000 575.000"
-		"FLOAT" "value" "185.00"
-		"VEC3D" "color" "1.000 0.300 0.050"
-		"STRING" "style" "pulse_soft"
-	}
-	obj "light" "#1220"
-	{
-		"VEC3D" "origin" "1220.000 0.000 520.000"
-		"FLOAT" "value" "185.00"
-		"VEC3D" "color" "1.000 0.300 0.050"
-		"STRING" "style" "pulse_soft"
-	}
-	obj "light" "#1221"
-	{
-		"VEC3D" "origin" "1380.000 0.011 240.000"
-		"FLOAT" "value" "185.00"
-		"VEC3D" "color" "1.000 0.300 0.050"
-		"STRING" "style" "pulse_soft"
-	}
-	obj "light" "#1222"
-	{
-		"VEC3D" "origin" "1460.000 213.183 1300.000"
-		"FLOAT" "value" "175.00"
-		"VEC3D" "color" "1.000 0.320 0.060"
-		"STRING" "style" "fire1"
-	}
-	obj "light" "#1223"
-	{
-		"VEC3D" "origin" "1460.000 8.154 1040.000"
-		"FLOAT" "value" "175.00"
-		"VEC3D" "color" "1.000 0.320 0.060"
-		"STRING" "style" "fire1"
-	}
-	obj "item" "#1224"
-	{
-		"VEC3D" "origin" "-592.000 484.000 -912.000"
+		"VEC3D" "origin" "-708.000 504.000 -1068.000"
 		"STRING" "style" "shotgun"
 	}
-	obj "item" "#1225"
+	obj "item" "#1571"
 	{
-		"VEC3D" "origin" "-616.000 484.000 -892.000"
+		"VEC3D" "origin" "-732.000 504.000 -1048.000"
 		"STRING" "style" "shells"
 	}
-	obj "item" "#1226"
+	obj "item" "#1572"
 	{
 		"VEC3D" "origin" "-192.000 28.000 128.000"
 		"STRING" "style" "armor"
 	}
-	obj "item" "#1227"
+	obj "item" "#1573"
 	{
 		"VEC3D" "origin" "192.000 28.000 160.000"
 		"STRING" "style" "rocket"
 	}
-	obj "item" "#1228"
+	obj "item" "#1574"
 	{
-		"VEC3D" "origin" "1120.000 32.000 832.000"
+		"VEC3D" "origin" "1264.000 32.000 960.000"
 		"STRING" "style" "health"
 	}
-	obj "item" "#1229"
+	obj "item" "#1575"
 	{
-		"VEC3D" "origin" "1584.000 52.000 544.000"
+		"VEC3D" "origin" "1975.000 36.000 -125.000"
+		"STRING" "style" "armor"
+	}
+	obj "item" "#1576"
+	{
+		"VEC3D" "origin" "2165.000 32.000 -110.000"
+		"STRING" "style" "health"
+	}
+	obj "item" "#1577"
+	{
+		"VEC3D" "origin" "2064.000 58.000 -768.000"
 		"STRING" "style" "megahealth"
 	}
-	obj "monster" "#1230"
+	obj "monster" "#1578"
 	{
 		"VEC3D" "origin" "0.000 64.000 -276.000"
 		"STRING" "style" "trooper"
 		"VEC3D" "dir" "-0.503 0.000 -0.865"
 	}
-	obj "monster" "#1231"
+	obj "monster" "#1579"
 	{
 		"VEC3D" "origin" "-96.000 64.000 48.000"
 		"STRING" "style" "trooper"
 		"VEC3D" "dir" "-0.503 0.000 -0.865"
 		"INT" "ambush" "1"
 	}
-	obj "monster" "#1232"
+	obj "monster" "#1580"
 	{
 		"VEC3D" "origin" "384.000 96.000 160.000"
 		"STRING" "style" "imp"
 		"VEC3D" "dir" "-0.800 0.000 -0.600"
 		"INT" "ambush" "1"
 	}
-	obj "monster" "#1233"
+	obj "monster" "#1581"
 	{
-		"VEC3D" "origin" "680.000 64.000 780.000"
+		"VEC3D" "origin" "780.000 64.000 900.000"
 		"STRING" "style" "trooper"
 		"VEC3D" "dir" "-0.949 0.000 -0.316"
 		"INT" "ambush" "1"
 	}
-	obj "monster" "#1234"
+	obj "monster" "#1582"
 	{
-		"VEC3D" "origin" "1160.000 64.000 820.000"
+		"VEC3D" "origin" "1304.000 64.000 948.000"
 		"STRING" "style" "berserker"
 		"VEC3D" "dir" "-1.000 0.000 0.000"
 		"INT" "ambush" "1"
 	}
-	obj "monster" "#1235"
+	obj "monster" "#1583"
 	{
-		"VEC3D" "origin" "1584.000 96.000 480.000"
+		"VEC3D" "origin" "1728.000 96.000 610.000"
 		"STRING" "style" "imp"
 		"VEC3D" "dir" "-0.600 0.000 0.800"
+		"INT" "ambush" "1"
+	}
+	obj "monster" "#1584"
+	{
+		"VEC3D" "origin" "2020.000 96.000 -160.000"
+		"STRING" "style" "imp"
+		"VEC3D" "dir" "-0.200 0.000 0.980"
+		"INT" "ambush" "1"
+	}
+	obj "monster" "#1585"
+	{
+		"VEC3D" "origin" "2064.000 64.000 -640.000"
+		"STRING" "style" "berserker"
+		"VEC3D" "dir" "0.000 0.000 1.000"
+		"INT" "ambush" "1"
+	}
+	obj "monster" "#1586"
+	{
+		"VEC3D" "origin" "1952.000 64.000 -840.000"
+		"STRING" "style" "trooper"
+		"VEC3D" "dir" "0.301 0.000 0.954"
 		"INT" "ambush" "1"
 	}
 }

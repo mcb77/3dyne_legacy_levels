@@ -1,79 +1,83 @@
 obj "textures" "textures0"
 {
-	obj "texture" "#51844"
+	obj "texture" "#52333"
 	{
 		"string" "ident" "stone/rock6_1"
 	}
-	obj "texture" "#51785"
+	obj "texture" "#52274"
 	{
 		"string" "ident" "sky/sky1"
 	}
-	obj "texture" "#51309"
+	obj "texture" "#51798"
 	{
 		"string" "ident" "metal/metal11_8"
 	}
-	obj "texture" "#50700"
+	obj "texture" "#51311"
+	{
+		"string" "ident" "env/slimeb"
+	}
+	obj "texture" "#51185"
 	{
 		"string" "ident" "light/lamp4_1"
 	}
-	obj "texture" "#50694"
-	{
-		"string" "ident" "stone/mar1_1"
-	}
-	obj "texture" "#50619"
+	obj "texture" "#51106"
 	{
 		"string" "ident" "wall/wall5_1"
 	}
-	obj "texture" "#50394"
-	{
-		"string" "ident" "metal/metal11_1"
-	}
-	obj "texture" "#50317"
+	obj "texture" "#50819"
 	{
 		"string" "ident" "light/blue1_2"
 	}
-	obj "texture" "#50296"
+	obj "texture" "#50543"
 	{
-		"string" "ident" "light/red1_3"
+		"string" "ident" "env/lavaa"
 	}
-	obj "texture" "#50290"
+	obj "texture" "#50524"
 	{
-		"string" "ident" "floor/floor1"
+		"string" "ident" "wall/dirty1_1"
 	}
-	obj "texture" "#50278"
+	obj "texture" "#50520"
+	{
+		"string" "ident" "stone/mar1_1"
+	}
+	obj "texture" "#50506"
 	{
 		"string" "ident" "metal/metal13_1"
 	}
-	obj "texture" "#50203"
+	obj "texture" "#50316"
 	{
 		"string" "ident" "wall/con1_4"
 	}
-	obj "texture" "#50154"
-	{
-		"string" "ident" "metal/metal8_3"
-	}
-	obj "texture" "#50138"
+	obj "texture" "#50278"
 	{
 		"string" "ident" "brick/brick53_1"
 	}
-	obj "texture" "#50122"
+	obj "texture" "#50258"
 	{
 		"string" "ident" "metal/metal5_1"
 	}
-	obj "texture" "#50079"
+	obj "texture" "#50252"
+	{
+		"string" "ident" "floor/floor1"
+	}
+	obj "texture" "#50237"
 	{
 		"string" "ident" "floor/penta1_1"
 	}
-	obj "texture" "#50048"
+	obj "texture" "#50131"
+	{
+		"string" "ident" "metal/metal11_1"
+	}
+	obj "texture" "#50039"
 	{
 		"string" "ident" "metal/metal11_3"
 	}
 	obj "texture" "#50027"
 	{
-		"string" "ident" "wall/dirty1_1"
+		"string" "ident" "metal/metal8_3"
 	}
 	obj "texture" "#50004"
 	{
-		"string" "ident" "env/slimeb"
+		"string" "ident" "light/red1_3"
 	}
 }
