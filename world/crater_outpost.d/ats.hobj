@@ -1,0 +1,308 @@
+obj "archetypes" "archetypes0"
+{
+	obj "static_mesh" "#667"
+	{
+		"VEC3D" "origin" "0.000 0.000 0.000"
+		"STRING" "model" "models/static/crater_playable.obj"
+		"VEC3D" "angles" "0.000 0.000 0.000"
+		"VEC3D" "scale" "1.000 1.000 1.000"
+		"STRING" "collision" "tri_prism"
+		"INT" "cast_shadows" "0"
+		"INT" "receive_sky_light" "1"
+	}
+	obj "sky_mesh" "#668"
+	{
+		"VEC3D" "origin" "0.000 0.000 0.000"
+		"STRING" "model" "models/static/crater_horizon.obj"
+		"VEC3D" "angles" "0.000 0.000 0.000"
+		"VEC3D" "scale" "1.000 1.000 1.000"
+	}
+	obj "static_mesh" "#669"
+	{
+		"VEC3D" "origin" "-188.000 0.000 -288.000"
+		"STRING" "model" "models/static/fence1.obj"
+		"VEC3D" "angles" "0.000 90.000 0.000"
+		"VEC3D" "scale" "64.000 52.000 48.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+	}
+	obj "static_mesh" "#670"
+	{
+		"VEC3D" "origin" "188.000 0.000 -288.000"
+		"STRING" "model" "models/static/fence1.obj"
+		"VEC3D" "angles" "0.000 90.000 0.000"
+		"VEC3D" "scale" "64.000 52.000 48.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+	}
+	obj "static_mesh" "#671"
+	{
+		"VEC3D" "origin" "-188.000 0.000 -224.000"
+		"STRING" "model" "models/static/fence1.obj"
+		"VEC3D" "angles" "0.000 90.000 0.000"
+		"VEC3D" "scale" "64.000 52.000 48.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+	}
+	obj "static_mesh" "#672"
+	{
+		"VEC3D" "origin" "188.000 0.000 -224.000"
+		"STRING" "model" "models/static/fence1.obj"
+		"VEC3D" "angles" "0.000 90.000 0.000"
+		"VEC3D" "scale" "64.000 52.000 48.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+	}
+	obj "static_mesh" "#673"
+	{
+		"VEC3D" "origin" "464.000 8.000 0.000"
+		"STRING" "model" "models/static/fence1.obj"
+		"VEC3D" "angles" "0.000 90.000 0.000"
+		"VEC3D" "scale" "80.000 52.000 48.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+	}
+	obj "static_mesh" "#674"
+	{
+		"VEC3D" "origin" "464.000 8.000 80.000"
+		"STRING" "model" "models/static/fence1.obj"
+		"VEC3D" "angles" "0.000 90.000 0.000"
+		"VEC3D" "scale" "80.000 52.000 48.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+	}
+	obj "static_mesh" "#675"
+	{
+		"VEC3D" "origin" "464.000 8.000 160.000"
+		"STRING" "model" "models/static/fence1.obj"
+		"VEC3D" "angles" "0.000 90.000 0.000"
+		"VEC3D" "scale" "80.000 52.000 48.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+	}
+	obj "static_mesh" "#676"
+	{
+		"VEC3D" "origin" "464.000 8.000 240.000"
+		"STRING" "model" "models/static/fence1.obj"
+		"VEC3D" "angles" "0.000 90.000 0.000"
+		"VEC3D" "scale" "80.000 52.000 48.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+	}
+	obj "static_mesh" "#677"
+	{
+		"VEC3D" "origin" "464.000 8.000 320.000"
+		"STRING" "model" "models/static/fence1.obj"
+		"VEC3D" "angles" "0.000 90.000 0.000"
+		"VEC3D" "scale" "80.000 52.000 48.000"
+		"STRING" "collision" "bbox"
+		"INT" "cast_shadows" "1"
+		"INT" "receive_sky_light" "1"
+	}
+	obj "door" "#678"
+	{
+		"VEC3D" "origin" "0.000 64.000 -208.000"
+		"VEC3D" "size" "96.000 128.000 16.000"
+		"VEC3D" "move_dir" "0.000 1.000 0.000"
+		"FLOAT" "speed" "130.00"
+		"FLOAT" "wait" "4.50"
+		"STRING" "trigger" "auto"
+		"STRING" "key" "none"
+		"STRING" "style" "metal"
+	}
+	obj "door" "#679"
+	{
+		"VEC3D" "origin" "-48.000 64.000 400.000"
+		"VEC3D" "size" "96.000 128.000 16.000"
+		"VEC3D" "move_dir" "0.000 1.000 0.000"
+		"FLOAT" "speed" "130.00"
+		"FLOAT" "wait" "4.50"
+		"STRING" "trigger" "auto"
+		"STRING" "key" "none"
+		"STRING" "style" "metal"
+	}
+	obj "pos_player" "#680"
+	{
+		"VEC3D" "origin" "-640.000 524.000 -960.000"
+		"VEC3D" "dir" "0.482 -0.351 0.803"
+	}
+	obj "sector" "#681"
+	{
+		"VEC3D" "origin" "0.000 128.000 0.000"
+		"VEC3D" "ambient" "0.030 0.038 0.055"
+		"VEC3D" "fog" "0.000 0.000 0.000"
+		"FLOAT" "fog_dense" "0.000"
+		"STRING" "sky" "sky4_dark"
+		"FLOAT" "gloom" "0.220"
+		"FLOAT" "gloom_dist" "2600.0"
+		"VEC3D" "sky_light_dir" "-0.4800 -0.5200 -0.7000"
+		"VEC3D" "sky_light_color" "0.150 0.200 0.300"
+		"VEC3D" "horizon_color" "0.025 0.032 0.050"
+		"FLOAT" "horizon_dist" "12500.0"
+	}
+	obj "light" "#682"
+	{
+		"VEC3D" "origin" "-168.000 108.000 -328.000"
+		"FLOAT" "value" "210.00"
+		"VEC3D" "color" "1.000 0.720 0.360"
+		"STRING" "style" "pulse_soft"
+	}
+	obj "light" "#683"
+	{
+		"VEC3D" "origin" "168.000 108.000 -328.000"
+		"FLOAT" "value" "210.00"
+		"VEC3D" "color" "1.000 0.720 0.360"
+		"STRING" "style" "pulse_soft"
+	}
+	obj "light" "#684"
+	{
+		"VEC3D" "origin" "0.000 136.000 -248.000"
+		"FLOAT" "value" "230.00"
+		"VEC3D" "color" "1.000 0.800 0.500"
+		"STRING" "style" "default"
+	}
+	obj "light" "#685"
+	{
+		"VEC3D" "origin" "-152.000 272.000 96.000"
+		"FLOAT" "value" "210.00"
+		"VEC3D" "color" "0.350 0.620 1.000"
+		"STRING" "style" "default"
+	}
+	obj "light" "#686"
+	{
+		"VEC3D" "origin" "152.000 272.000 96.000"
+		"FLOAT" "value" "210.00"
+		"VEC3D" "color" "0.350 0.620 1.000"
+		"STRING" "style" "default"
+	}
+	obj "light" "#687"
+	{
+		"VEC3D" "origin" "0.000 296.000 -156.000"
+		"FLOAT" "value" "180.00"
+		"VEC3D" "color" "1.000 0.780 0.480"
+		"STRING" "style" "default"
+	}
+	obj "light" "#688"
+	{
+		"VEC3D" "origin" "0.000 268.000 528.000"
+		"FLOAT" "value" "200.00"
+		"VEC3D" "color" "1.000 0.260 0.200"
+		"STRING" "style" "pulse_soft"
+	}
+	obj "light" "#689"
+	{
+		"VEC3D" "origin" "384.000 36.000 40.000"
+		"FLOAT" "value" "220.00"
+		"VEC3D" "color" "0.240 1.000 0.300"
+		"STRING" "style" "default"
+	}
+	obj "light" "#690"
+	{
+		"VEC3D" "origin" "384.000 36.000 200.000"
+		"FLOAT" "value" "240.00"
+		"VEC3D" "color" "0.220 1.000 0.280"
+		"STRING" "style" "default"
+	}
+	obj "light" "#691"
+	{
+		"VEC3D" "origin" "384.000 36.000 340.000"
+		"FLOAT" "value" "200.00"
+		"VEC3D" "color" "0.260 1.000 0.320"
+		"STRING" "style" "default"
+	}
+	obj "light" "#692"
+	{
+		"VEC3D" "origin" "0.000 144.000 -64.000"
+		"FLOAT" "value" "240.00"
+		"VEC3D" "color" "1.000 0.840 0.580"
+		"STRING" "style" "default"
+	}
+	obj "light" "#693"
+	{
+		"VEC3D" "origin" "-196.000 108.000 252.000"
+		"FLOAT" "value" "210.00"
+		"VEC3D" "color" "0.220 0.540 1.000"
+		"STRING" "style" "default"
+	}
+	obj "light" "#694"
+	{
+		"VEC3D" "origin" "168.000 128.000 96.000"
+		"FLOAT" "value" "190.00"
+		"VEC3D" "color" "0.880 0.920 1.000"
+		"STRING" "style" "default"
+	}
+	obj "light" "#695"
+	{
+		"VEC3D" "origin" "-168.000 128.000 48.000"
+		"FLOAT" "value" "185.00"
+		"VEC3D" "color" "1.000 0.820 0.560"
+		"STRING" "style" "neon_broken"
+	}
+	obj "light" "#696"
+	{
+		"VEC3D" "origin" "0.000 112.000 520.000"
+		"FLOAT" "value" "230.00"
+		"VEC3D" "color" "1.000 0.240 0.180"
+		"STRING" "style" "pulse_soft"
+	}
+	obj "light" "#697"
+	{
+		"VEC3D" "origin" "-640.000 560.000 -940.000"
+		"FLOAT" "value" "115.00"
+		"VEC3D" "color" "0.250 0.340 0.500"
+		"STRING" "style" "default"
+	}
+	obj "item" "#698"
+	{
+		"VEC3D" "origin" "-592.000 484.000 -912.000"
+		"STRING" "style" "shotgun"
+	}
+	obj "item" "#699"
+	{
+		"VEC3D" "origin" "-616.000 484.000 -892.000"
+		"STRING" "style" "shells"
+	}
+	obj "item" "#700"
+	{
+		"VEC3D" "origin" "0.000 48.000 528.000"
+		"STRING" "style" "megahealth"
+	}
+	obj "item" "#701"
+	{
+		"VEC3D" "origin" "-192.000 28.000 128.000"
+		"STRING" "style" "armor"
+	}
+	obj "item" "#702"
+	{
+		"VEC3D" "origin" "192.000 28.000 160.000"
+		"STRING" "style" "rocket"
+	}
+	obj "monster" "#703"
+	{
+		"VEC3D" "origin" "0.000 64.000 -276.000"
+		"STRING" "style" "trooper"
+		"VEC3D" "dir" "-0.503 0.000 -0.865"
+	}
+	obj "monster" "#704"
+	{
+		"VEC3D" "origin" "-96.000 64.000 48.000"
+		"STRING" "style" "trooper"
+		"VEC3D" "dir" "-0.503 0.000 -0.865"
+		"INT" "ambush" "1"
+	}
+	obj "monster" "#705"
+	{
+		"VEC3D" "origin" "384.000 96.000 160.000"
+		"STRING" "style" "imp"
+		"VEC3D" "dir" "-0.800 0.000 -0.600"
+		"INT" "ambush" "1"
+	}
+}
